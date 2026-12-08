@@ -85,4 +85,37 @@
   if (msg && property && !msg.value) {
     msg.value = 'I would like more information about ' + property + '.';
   }
+
+  // Property pages: clicking a small photo shows it large
+  const gallery = document.querySelector('[data-gallery]');
+  if (gallery) {
+    const lead = gallery.querySelector('[data-lead]');
+    gallery.querySelectorAll('button[data-src]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const next = btn.getAttribute('data-src');
+        const thumb = btn.querySelector('img');
+        btn.setAttribute('data-src', lead.src);
+        thumb.src = lead.src;
+        lead.src = next;
+      });
+    });
+  }
+
+  // "Book inspection": tick the inspection box on the enquiry form
+  function wantInspection() {
+    const box = document.querySelector('input[data-intent="inspect"]');
+    if (!box) return;
+    box.checked = true;
+    const first = document.getElementById('first');
+    if (first) first.focus({ preventScroll: true });
+  }
+  if (params.get('intent') === 'inspect') wantInspection();
+  document.querySelectorAll('[data-inspect]').forEach(function (a) {
+    a.addEventListener('click', function (ev) {
+      ev.preventDefault();
+      wantInspection();
+      const target = document.getElementById('enquire');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
 })();

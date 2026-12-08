@@ -423,3 +423,98 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .quote p { font-size: 1.35rem; }
   .search-box { margin-left: 0; width: 100%; }
 }
+
+/* ==========================================================
+   Added on design-holger: property pages, listing actions,
+   sold results and the home-page appraisal form.
+   ========================================================== */
+.listing-media a { display: block; width: 100%; height: 100%; }
+.listing h3 a:hover { color: var(--brass); }
+.listing .meta b { font-weight: 600; color: var(--ink); }
+.listing-actions { display: flex; gap: 10px; margin-top: 16px; }
+.listing-actions a {
+  flex: 1; text-align: center; padding: 13px 8px; min-height: 44px;
+  font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600;
+  border: 1px solid var(--ink); color: var(--ink); transition: all .3s var(--ease);
+}
+.listing-actions a.primary { background: var(--ink); color: #fff; }
+.listing-actions a:hover { background: var(--brass); border-color: var(--brass); color: var(--ink); }
+
+.prop-top { padding: 116px 0 0; background: var(--paper); }
+.crumb { display: inline-block; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--muted); padding: 12px 0; margin-bottom: 10px; }
+.crumb:hover { color: var(--brass); }
+.gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; aspect-ratio: 16 / 7.4; }
+.gallery .lead { grid-row: 1 / 3; background: var(--paper-3); overflow: hidden; }
+.gallery button { padding: 0; border: 0; background: var(--paper-3); cursor: pointer; overflow: hidden; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
+.gallery button:hover img { transform: scale(1.04); }
+.gallery button:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+
+.prop-layout { display: grid; grid-template-columns: 1.45fr 1fr; gap: 70px; align-items: start; }
+.prop-main .eyebrow { color: var(--brass); margin-bottom: 14px; }
+.prop-main h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.1rem, 4vw, 3.2rem); line-height: 1.1; letter-spacing: -.01em; }
+.prop-price { font-size: 1.25rem; font-weight: 600; margin-top: 14px; }
+.prop-facts { display: flex; flex-wrap: wrap; gap: 8px 30px; padding: 18px 0; margin: 24px 0 34px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: .92rem; color: var(--muted); }
+.prop-facts b { color: var(--ink); font-weight: 600; }
+.prop-main h2 { font-family: var(--serif); font-weight: 400; font-size: 1.7rem; line-height: 1.25; margin-bottom: 18px; }
+.prop-desc p { color: #3d484a; margin-bottom: 1em; max-width: 62ch; }
+.prop-desc ul { margin: 0 0 1em 1.1em; color: #3d484a; }
+.prop-desc li { margin-bottom: .35em; }
+.prop-more summary { cursor: pointer; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; padding: 12px 0; border-bottom: 1px solid var(--brass); display: inline-block; margin-bottom: 18px; }
+.prop-more[open] summary { margin-bottom: 18px; }
+.prop-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 26px 0 0; }
+.inspect-box { margin-top: 40px; background: var(--paper-2); padding: 28px 30px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+.inspect-box div { flex: 1 1 300px; }
+.inspect-box strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.3rem; margin-bottom: 4px; }
+.inspect-box span { color: var(--muted); font-size: .9rem; }
+.floorplan { margin-top: 56px; }
+.floorplan img { width: 100%; background: #fff; border: 1px solid var(--line); }
+
+.enquiry { position: sticky; top: 108px; }
+.enquiry .form-card { padding: 32px; border-color: var(--ink); }
+.enquiry h2 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; line-height: 1.2; }
+.enquiry-sub { color: var(--muted); font-size: .9rem; margin: 6px 0 18px; }
+.checks { display: grid; gap: 4px; margin-bottom: 18px; }
+.checks label { display: flex; align-items: center; gap: 12px; font-size: .9rem; min-height: 40px; cursor: pointer; }
+.checks input { width: 18px; height: 18px; flex: none; accent-color: var(--ink); }
+.agent { display: flex; align-items: center; gap: 14px; padding-top: 18px; margin-top: 18px; border-top: 1px solid var(--line); }
+.agent + .agent { margin-top: 14px; padding-top: 14px; }
+.agent img { width: 58px; height: 58px; border-radius: 50%; object-fit: cover; object-position: center 20%; flex: none; }
+.agent .who { flex: 1; min-width: 0; }
+.agent strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.15rem; line-height: 1.2; }
+.agent span { color: var(--muted); font-size: .78rem; }
+.agent .tel { border: 1px solid var(--ink); padding: 12px 14px; font-size: .82rem; font-weight: 600; white-space: nowrap; transition: all .3s var(--ease); }
+.agent .tel:hover { background: var(--ink); color: #fff; }
+
+.prop-bar { display: none; }
+
+.sold-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink); }
+.sold-item { padding: 26px 24px 26px 0; border-bottom: 1px solid var(--line); }
+.sold-item .tag { display: block; font-size: .64rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--muted); margin-bottom: 8px; }
+.sold-item b { display: block; font-family: var(--serif); font-weight: 400; font-size: 2.1rem; line-height: 1.1; margin-bottom: 8px; }
+.sold-item strong { display: block; font-weight: 600; font-size: .92rem; }
+.sold-item span.meta { color: var(--muted); font-size: .84rem; }
+.sold-cta { margin-top: 34px; background: var(--paper-2); padding: 26px 30px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+.section-cream .sold-cta { background: var(--paper); }
+.sold-cta p { font-family: var(--serif); font-size: 1.25rem; }
+
+@media (max-width: 1080px) {
+  .prop-layout { grid-template-columns: 1fr; gap: 50px; }
+  .enquiry { position: static; }
+  .sold-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 880px) {
+  .gallery { grid-template-columns: 1fr 1fr; grid-template-rows: auto; aspect-ratio: auto; }
+  .gallery .lead { grid-column: 1 / -1; grid-row: auto; aspect-ratio: 3 / 2; }
+  .gallery button { aspect-ratio: 3 / 2; }
+  .prop-top { padding-top: 100px; }
+  .prop-bar { display: flex; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px 14px; background: var(--ink); }
+  .prop-bar .btn { flex: 1; padding: 14px 10px; }
+  body:has(.prop-bar) .site-footer { padding-bottom: 80px; }
+}
+@media (max-width: 620px) {
+  .sold-grid { grid-template-columns: 1fr; }
+  .enquiry .form-card { padding: 24px 20px; }
+  .agent { flex-wrap: wrap; }
+  .agent .tel { flex: 1 1 100%; text-align: center; }
+}
