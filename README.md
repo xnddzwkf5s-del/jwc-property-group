@@ -39,6 +39,32 @@ Copy an existing `<article class="listing">…</article>` block in `buy.html` or
 
 Keep the `data-category` value as one of: `south-yarra`, `inner-east`, `melbourne`, `other` — that is what the filter buttons use.
 
+## Generated pages
+
+One command rebuilds every generated page from `data/listings.json`:
+
+```bash
+python3 tools/build_property_pages.py
+```
+
+| Pages | Folder / file | Built from |
+|---|---|---|
+| One page per listing | `properties/` | `sale` and `rent` in the data file |
+| Agent profiles (biography, current listings, contact form) | `agents/` | `team` |
+| Project pages (description and enquiry form) | `projects/` | `projects` |
+| "Selling in …" pages (sold results, current listings, appraisal form) | `suburbs/` | `sold`, for suburbs with eight or more sales |
+| All sold results, with suburb filter | `sold.html` | `sold` |
+
+Hand edits to generated pages are overwritten by the next rebuild; change the data file instead. Everything else (`index.html`, `buy.html`, `lease.html`, `sell.html`, `projects.html`, `team.html`, `contact.html`, `privacy.html`) is edited by hand as before.
+
+### When the site moves to its own domain
+
+The address used in canonical links, share previews, structured data and the sitemap is the GitHub Pages preview. To switch, change `site_url` in `data/listings.json`, rebuild, and replace the old address in the eight hand-edited pages and `sitemap.xml`:
+
+```bash
+grep -rl "xnddzwkf5s-del.github.io/jwc-property-group/" --include=*.html --include=*.xml . | xargs sed -i '' 's#https://xnddzwkf5s-del.github.io/jwc-property-group/#https://www.jwc.com.au/#g'
+```
+
 ## Property pages
 
 Every listing has its own page in `properties/` (for example `properties/sale-1428926.html`), with a photo gallery, the full description, an enquiry form and the agents' direct numbers. The cards on `index.html`, `buy.html` and `lease.html` link to them through **Enquire** and **Book inspection**.
@@ -80,8 +106,13 @@ assets/js/main.js
 assets/img/         Photography, logo, team
 assets/img/listings/ Property images
 properties/         One page per listing (generated)
+agents/             Agent profiles (generated)
+projects/           Project pages (generated)
+suburbs/            "Selling in …" pages (generated)
+sold.html           All sold results (generated)
 data/listings.json  Listing data for the property pages
-tools/build_property_pages.py
+tools/build_property_pages.py   Rebuilds all generated pages
+tools/build_more_pages.py       (run by the above)
 ```
 
 ## Publishing
@@ -89,6 +120,8 @@ tools/build_property_pages.py
 Any commit to `main` is published automatically by GitHub Pages (branch `main`, folder `/`). No build step.
 
 ## Forms
+
+Every form is sent in the background and confirms on the page ("Thank you. …"); if that fails the visitor sees an error with the office number and their entries are kept. Each form has a hidden `_gotcha` field, which Formspree uses to discard submissions from bots. Formspree's free plan allows 50 submissions a month across all forms, so check which plan the account is on.
 
 Forms post to Formspree (`https://formspree.io/f/xjgaeynz`) — the same endpoint used by the previous JWC site. Submissions arrive by email. If a new Formspree form is created later, update the `action` attribute in `sell.html`, `contact.html`, the appraisal form in `index.html`, and `FORM` in `tools/build_property_pages.py` (then rebuild).
 
