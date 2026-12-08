@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Properties for Sale | JWC Property Group</title>
   <meta name="description" content="Browse current properties for sale across South Yarra, Melbourne and surrounds with JWC Property Group.">
+  <link rel="canonical" href="https://xnddzwkf5s-del.github.io/jwc-property-group/buy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Properties for Sale | JWC Property Group">
+  <meta property="og:description" content="Browse current properties for sale across South Yarra, Melbourne and surrounds with JWC Property Group.">
+  <meta property="og:image" content="https://xnddzwkf5s-del.github.io/jwc-property-group/assets/img/hero.jpg">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,6 +17,7 @@
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header solid">
   <div class="header-inner">
     <a class="logo" href="index.html" aria-label="JWC Property Group home"><img src="assets/img/logo.png" alt="JWC Property Group"></a>
@@ -27,7 +33,7 @@
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
-<main>
+<main id="main">
 <section class="page-hero">
   <div class="bg"><img src="assets/img/sold.jpg" alt=""></div>
   <div class="page-hero-inner"><div class="container">
@@ -45,10 +51,11 @@
       <button class="filter-btn" data-filter="inner-east">Inner east</button>
       <button class="filter-btn" data-filter="melbourne">Melbourne</button>
       <button class="filter-btn" data-filter="other">Other</button>
-      <label class="search-box" for="listing-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg><input id="listing-search" type="search" placeholder="Search suburb or address" autocomplete="off"></label>
+      <label class="select-box" for="filter-beds">Bedrooms <select id="filter-beds"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></label><label class="select-box" for="filter-price">Price up to <select id="filter-price"><option value="0">Any</option><option value="500000">$500,000</option><option value="750000">$750,000</option><option value="1000000">$1,000,000</option><option value="1500000">$1,500,000</option><option value="2000000">$2,000,000</option></select></label>
+        <label class="search-box" for="listing-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg><input id="listing-search" type="search" placeholder="Search suburb or address" autocomplete="off"></label>
     </div>
     <div class="listing-grid" data-listings>
-      <article class="listing reveal" data-listing data-address="1805/661 Chapel Street, South Yarra $500,000 - $550,000" data-category="south-yarra">
+      <article class="listing reveal" data-listing data-beds="1" data-price="500000" data-address="1805/661 Chapel Street, South Yarra $500,000 - $550,000" data-category="south-yarra">
         <div class="listing-media"><a href="properties/sale-1437990.html"><img src="assets/img/listings/sale-1437990.jpg" alt="1805/661 Chapel Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$500,000 - $550,000</p>
@@ -58,7 +65,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1437990.html#enquire">Enquire</a><a href="properties/sale-1437990.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="202/2 Tweed Street, Hawthorn $600,000 - $630,000" data-category="inner-east">
+      <article class="listing reveal" data-listing data-beds="2" data-price="600000" data-address="202/2 Tweed Street, Hawthorn $600,000 - $630,000" data-category="inner-east">
         <div class="listing-media"><a href="properties/sale-1438008.html"><img src="assets/img/listings/sale-1438008.jpg" alt="202/2 Tweed Street, Hawthorn" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$600,000 - $630,000</p>
@@ -68,7 +75,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1438008.html#enquire">Enquire</a><a href="properties/sale-1438008.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="2504/18 Claremont Street, South Yarra $1,400,000 - $1,450,000" data-category="south-yarra">
+      <article class="listing reveal" data-listing data-beds="3" data-price="1400000" data-address="2504/18 Claremont Street, South Yarra $1,400,000 - $1,450,000" data-category="south-yarra">
         <div class="listing-media"><a href="properties/sale-1436813.html"><img src="assets/img/listings/sale-1436813.jpg" alt="2504/18 Claremont Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$1,400,000 - $1,450,000</p>
@@ -78,7 +85,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1436813.html#enquire">Enquire</a><a href="properties/sale-1436813.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="1204/35 Malcolm Street, South Yarra $600,000 - $620,000" data-category="south-yarra">
+      <article class="listing reveal" data-listing data-beds="2" data-price="600000" data-address="1204/35 Malcolm Street, South Yarra $600,000 - $620,000" data-category="south-yarra">
         <div class="listing-media"><a href="properties/sale-1434542.html"><img src="assets/img/listings/sale-1434542.jpg" alt="1204/35 Malcolm Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$600,000 - $620,000</p>
@@ -88,7 +95,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1434542.html#enquire">Enquire</a><a href="properties/sale-1434542.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="36 Kosa Avenue, Sunshine West $650,000 - $690,000" data-category="other">
+      <article class="listing reveal" data-listing data-beds="4" data-price="650000" data-address="36 Kosa Avenue, Sunshine West $650,000 - $690,000" data-category="other">
         <div class="listing-media"><a href="properties/sale-1428975.html"><img src="assets/img/listings/sale-1428975.jpg" alt="36 Kosa Avenue, Sunshine West" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$650,000 - $690,000</p>
@@ -98,7 +105,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1428975.html#enquire">Enquire</a><a href="properties/sale-1428975.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="101/82 Walpole Street, Kew $2,500,000" data-category="inner-east">
+      <article class="listing reveal" data-listing data-beds="3" data-price="2500000" data-address="101/82 Walpole Street, Kew $2,500,000" data-category="inner-east">
         <div class="listing-media"><a href="properties/sale-1428926.html"><img src="assets/img/listings/sale-1428926.jpg" alt="101/82 Walpole Street, Kew" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$2,500,000</p>
@@ -108,7 +115,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1428926.html#enquire">Enquire</a><a href="properties/sale-1428926.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="2 Quarterdeck Road, Sandhurst $1,685,000" data-category="other">
+      <article class="listing reveal" data-listing data-beds="5" data-price="1685000" data-address="2 Quarterdeck Road, Sandhurst $1,685,000" data-category="other">
         <div class="listing-media"><a href="properties/sale-1427026.html"><img src="assets/img/listings/sale-1427026.jpg" alt="2 Quarterdeck Road, Sandhurst" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$1,685,000</p>
@@ -118,7 +125,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1427026.html#enquire">Enquire</a><a href="properties/sale-1427026.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="708/7 Yarra Street, South Yarra $300,000 - $330,000" data-category="south-yarra">
+      <article class="listing reveal" data-listing data-beds="1" data-price="300000" data-address="708/7 Yarra Street, South Yarra $300,000 - $330,000" data-category="south-yarra">
         <div class="listing-media"><a href="properties/sale-1424901.html"><img src="assets/img/listings/sale-1424901.jpg" alt="708/7 Yarra Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$300,000 - $330,000</p>
@@ -128,7 +135,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1424901.html#enquire">Enquire</a><a href="properties/sale-1424901.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="102/48 Claremont Street, South Yarra $380,000" data-category="south-yarra">
+      <article class="listing reveal" data-listing data-beds="1" data-price="380000" data-address="102/48 Claremont Street, South Yarra $380,000" data-category="south-yarra">
         <div class="listing-media"><a href="properties/sale-1423418.html"><img src="assets/img/listings/sale-1423418.jpg" alt="102/48 Claremont Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$380,000</p>
@@ -138,7 +145,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1423418.html#enquire">Enquire</a><a href="properties/sale-1423418.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="19 Barton Drive, Sandhurst $1,197,000 - $1,315,000" data-category="other">
+      <article class="listing reveal" data-listing data-beds="5" data-price="1197000" data-address="19 Barton Drive, Sandhurst $1,197,000 - $1,315,000" data-category="other">
         <div class="listing-media"><a href="properties/sale-1409088.html"><img src="assets/img/listings/sale-1409088.jpg" alt="19 Barton Drive, Sandhurst" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$1,197,000 - $1,315,000</p>
@@ -148,7 +155,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1409088.html#enquire">Enquire</a><a href="properties/sale-1409088.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="2709/31 Abeckett Street, Melbourne $500,000 - $540,000" data-category="melbourne">
+      <article class="listing reveal" data-listing data-beds="2" data-price="500000" data-address="2709/31 Abeckett Street, Melbourne $500,000 - $540,000" data-category="melbourne">
         <div class="listing-media"><a href="properties/sale-1402732.html"><img src="assets/img/listings/sale-1402732.jpg" alt="2709/31 Abeckett Street, Melbourne" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$500,000 - $540,000</p>
@@ -158,7 +165,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1402732.html#enquire">Enquire</a><a href="properties/sale-1402732.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="2/215 Highfield Road, Camberwell $1,850,000 - $2,000,000" data-category="inner-east">
+      <article class="listing reveal" data-listing data-beds="4" data-price="1850000" data-address="2/215 Highfield Road, Camberwell $1,850,000 - $2,000,000" data-category="inner-east">
         <div class="listing-media"><a href="properties/sale-1391607.html"><img src="assets/img/listings/sale-1391607.jpg" alt="2/215 Highfield Road, Camberwell" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">$1,850,000 - $2,000,000</p>
@@ -168,7 +175,7 @@
           <div class="listing-actions"><a class="primary" href="properties/sale-1391607.html#enquire">Enquire</a><a href="properties/sale-1391607.html?intent=inspect#enquire">Book inspection</a></div>
         </div>
       </article>
-      <article class="listing reveal" data-listing data-address="40 Station Street, Nunawading Expression of Interest" data-category="other">
+      <article class="listing reveal" data-listing data-beds="3" data-price="0" data-address="40 Station Street, Nunawading Expression of Interest" data-category="other">
         <div class="listing-media"><a href="properties/sale-1293964.html"><img src="assets/img/listings/sale-1293964.jpg" alt="40 Station Street, Nunawading" loading="lazy"></a><span class="listing-tag">For sale</span></div>
         <div class="listing-body">
           <p class="listing-price">Expression of Interest</p>
@@ -202,6 +209,31 @@
   </div>
 </section>
 
+<section class="section section-cream" id="alerts">
+  <div class="container">
+    <div class="split" style="align-items:start">
+      <div class="split-copy reveal">
+        <span class="eyebrow">Listing alerts</span>
+        <h2>Hear about new properties first.</h2>
+        <p>Tell us what you are looking for and we will email you when a match comes up, including properties before they are advertised.</p>
+        <p style="font-size:.9rem">We use your details only to send you listings. Ask us to stop at any time.</p>
+      </div>
+      <div class="reveal"><form class="form-card" action="https://formspree.io/f/xjgaeynz" method="POST" data-thanks="Thank you. We will email you when a matching property comes up.">
+        <p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="_subject" value="JWC website — listing alert request (buying)">
+        <div class="form-grid">
+          <div class="field"><label for="al-name">Name</label><input id="al-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="al-email">Email</label><input id="al-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field full"><label for="al-area">Suburbs or areas</label><input id="al-area" name="areas" placeholder="South Yarra, Hawthorn…" required></div>
+          <div class="field"><label for="al-beds">Bedrooms</label><select id="al-beds" name="bedrooms"><option>Any</option><option>1+</option><option>2+</option><option>3+</option><option>4+</option></select></div>
+          <div class="field"><label for="al-budget">Budget up to</label><input id="al-budget" name="budget" inputmode="numeric"></div>
+        </div>
+        <button class="btn btn-brass btn-block" type="submit" style="margin-top:18px">Send me new listings</button>
+      </form></div>
+    </div>
+  </div>
+</section>
+
 <section class="cta-band">
   <div class="bg"><img src="assets/img/hero.jpg" alt="" loading="lazy"></div>
   <div class="container reveal">
@@ -215,7 +247,7 @@
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand"><img src="assets/img/logo.png" alt="JWC Property Group"><p>A boutique real estate agency in South Yarra — sales, leasing and property management, delivered with honesty and care.</p></div>
-      <div class="footer"><h4>Explore</h4><ul><li><a href="buy.html">Properties for sale</a></li><li><a href="lease.html">Properties for lease</a></li><li><a href="projects.html">Projects</a></li><li><a href="sell.html">Request an appraisal</a></li></ul></div>
+      <div class="footer"><h4>Explore</h4><ul><li><a href="buy.html">Properties for sale</a></li><li><a href="lease.html">Properties for lease</a></li><li><a href="sold.html">Sold results</a></li><li><a href="projects.html">Projects</a></li><li><a href="sell.html">Request an appraisal</a></li></ul></div>
       <div class="footer"><h4>Company</h4><ul><li><a href="team.html">Our story</a></li><li><a href="team.html#team">Our team</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
       <div class="footer footer-contact"><h4>Visit</h4><p>Shop 1, 209 Toorak Road<br>South Yarra VIC 3141<br><a href="tel:0390288592">03 9028 8592</a><br><a href="mailto:info@jwc.com.au">info@jwc.com.au</a></p></div>
     </div>

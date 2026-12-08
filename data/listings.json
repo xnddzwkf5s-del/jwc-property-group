@@ -1,30 +1,63 @@
 {
-  "_note": "Read from www.jwc.com.au on 8 December 2026. Edit here, then run: python3 tools/build_property_pages.py",
+  "_note": "Read from www.jwc.com.au on 8 December 2026. Edit here, then run: python3 tools/build_property_pages.py (rebuilds property, agent, project, suburb and sold pages).",
   "photo_base": "https://cdn.idashboard.com.au/media",
   "team": {
     "Jensen Woo": {
       "role": "Director",
       "tel": "0434 262 188",
       "email": "jensen@jwc.com.au",
-      "photo": "assets/img/team/jensen.jpg"
+      "photo": "assets/img/team/jensen.jpg",
+      "slug": "jensen-woo",
+      "bio": [
+        "Jensen Woo is a highly driven individual with a unique background that has brought a fresh perspective to the real estate industry. After graduating with a degree in Information Technology, Jensen began working in the field and quickly established a reputation as a talented IT professional. However, despite his success in the technology industry, Jensen felt drawn to real estate and decided to make a career change. Making the leap from IT to real estate was a big decision, but for him, it was the best decision he ever made.",
+        "With a natural talent for sales and a strong interest in property, Jensen quickly established himself as a leading force in the industry. Combining his passion for real estate with his expertise in technology, Jensen has been able to create innovative and efficient systems that have helped streamline the buying and selling process for clients.",
+        "Jensen's success is due in no small part to the talented team at JWC Property Group. As the founder and director of the company, Jensen has assembled a group of dedicated professionals who share his commitment to delivering exceptional results for clients. The JWC team brings a wealth of knowledge and expertise to every transaction, and works closely with clients to ensure that every detail is handled with care, integrity, and transparency.",
+        "Throughout Jensen's career, he has consistently recognized the contributions of the team and the vital role they play in the success of JWC Property Group. Whether you're looking to buy, sell, or invest in property, the JWC team is dedicated to providing the guidance and support you need to make informed decisions and achieve your goals. With Jensen and the JWC team at the helm, JWC Property Group continues to thrive and grow, offering clients the highest standards of service and expertise in the industry.",
+        "Contact us today to experience the difference Jensen and the JWC Property Group team can make in your real estate journey."
+      ]
     },
     "Claudine Chan": {
       "role": "Sales Executive",
       "tel": "0430 156 558",
       "email": "claudine@jwc.com.au",
-      "photo": "assets/img/team/claudine.jpg"
+      "photo": "assets/img/team/claudine.jpg",
+      "slug": "claudine-chan",
+      "bio": [
+        "Claudine is a real estate agent who specialises in selling off the plan houses, apartments, townhouses, house and land, and custom build homes. In addition, Claudine is involved in selling established residential and commercial properties ranging from warehouses, commercial shops to acreage.",
+        "One of Claudine's favourite parts of being a real estate agent is meeting and connecting with people from all walks of life. She finds it incredibly satisfying to help her clients find their dream home or assist her investor clients in finding suitable investment property.",
+        "Claudine is driven by her desire to achieve the best outcomes for her clients. She strongly believes in working efficiently and adopting a whatever-it-takes attitude to create the best results for her clients, whether they are vendors or purchasers. Claudine upholds high professional standards and ethics in her work and values open communication.",
+        "As an avid property investor herself, Claudine is passionate about real estate. Her involvement in the industry allows her to be more hands-on with her investments, which she finds incredibly rewarding. Claudine's expertise is evident in her ability to source all different types of properties for her investors, creating wealth and passive income based on their requirements and desired investment goals.",
+        "Claudine also enjoys sharing her experience gained over the years in the industry to help ease uncertainties, particularly for first home buyers and first-time investors. By making them aware of the pros and cons, Claudine helps them feel more confident in taking their first step towards purchasing their first property.",
+        "Claudine firmly believes that \"what makes us successful is when we can act upon opportunities that come our way because there is never a right time, opportunities never come knocking twice.\""
+      ]
     },
     "Michelle Low": {
       "role": "Sales Executive",
       "tel": "0411 881 356",
       "email": "michelle@jwc.com.au",
-      "photo": "assets/img/team/michelle.jpg"
+      "photo": "assets/img/team/michelle.jpg",
+      "slug": "michelle-low",
+      "bio": [
+        "With a unique background in psychology and fluency in six languages, Michelle Low brings a vibrant mix of empathy, communication, and cultural insight to her role at JWC Property Group. Known for her friendly, outgoing nature and boundless energy, Michelle is the kind of person clients instantly feel at ease with—often saying it feels like they’ve known her for years.",
+        "Michelle’s passion for real estate has been lifelong, and she’s proud to be living her dream of helping people buy, sell, and invest in property. She thrives on genuine connections, understanding people’s needs, and guiding them confidently through every step of their property journey. Whether it’s your first home or your next big investment, Michelle is committed to providing a warm, professional, and detail-focused experience.",
+        "Her previous role at King Living—where she spent over 4.5 years—shaped her exceptional skills in styling, colour coordination, and space planning. With an eye for aesthetics and a flair for creativity, she’s always happy to offer advice on how to present a home at its best or bring a buyer’s vision to life.",
+        "Michelle is a self-confessed perfectionist and fast learner, thriving in team environments where ideas flow and collaboration leads to growth. She believes strong teamwork, adaptability, and organisation are key to success, and she brings all of these qualities to every client interaction.",
+        "Outside of real estate, Michelle is a passionate foodie who believes in living well and eating well. Whether she’s exploring Melbourne’s dining scene, travelling with friends, or enjoying a quiet read at home, she lives life with curiosity and joy—values that are reflected in how she approaches both life and work.",
+        "If you’re looking for an agent who’s knowledgeable, personable, and genuinely excited to help you reach your goals, Michelle is ready to guide you every step of the way."
+      ]
     },
     "Billy Soe": {
       "role": "BDM / Leasing Manager",
       "tel": "0478 721 298",
       "email": "billy@jwc.com.au",
-      "photo": "assets/img/team/billy.jpg"
+      "photo": "assets/img/team/billy.jpg",
+      "slug": "billy-soe",
+      "bio": [
+        "Billy is a passionate and dedicated real estate agent with a unique background in the food service industry. After owning and operating several successful restaurants for over a decade, Billy found a new calling in real estate. With a keen eye for detail, exceptional communication skills, and a deep understanding of the importance of building relationships, Billy is the perfect partner for all your real estate needs.",
+        "Growing up with a single parent, Billy quickly learned the value of independence and persistence when faced with challenges. These traits have served them well in both the restaurant industry and real estate, where they have earned a reputation for their tenacity and problem-solving skills. Whether you are a first-time homebuyer or an experienced investor, Billy has the expertise and resources to help you navigate the ever-changing real estate market.",
+        "For Billy, real estate is about more than just buying and selling properties. It's about building relationships and friendships with clients and landlords. They understand that every transaction is unique, and they work tirelessly to provide personalised service that meets your specific needs. Their commitment to honesty, transparency, and integrity has earned them a reputation as a trusted advisor in the real estate industry.",
+        "With a focus on finding creative solutions to their clients' property needs and challenges, Billy is always available to answer your questions and provide guidance. He believes that friendship and relationship are worth more than what the world can offer, and they bring that principle to every interaction. If you are looking for a real estate agent who will work tirelessly to help you achieve your goals while building a lasting relationship, look no further than Billy."
+      ]
     }
   },
   "sale": [
@@ -81,7 +114,9 @@
         "30830963",
         "30830965",
         "30830967",
-        "30830970"
+        "30830970",
+        "30830974",
+        "30830977"
       ],
       "floorplan": "30797993/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1437990/statement_of_information/download/statement_of_information_2c58fc5cad.pdf",
@@ -122,7 +157,9 @@
         "30798737",
         "30798742",
         "30798746",
-        "30798749"
+        "30798749",
+        "30798752",
+        "30798754"
       ],
       "floorplan": "30818750/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1438008/statement_of_information/download/statement_of_information_1d78ece814.pdf",
@@ -161,7 +198,9 @@
         "30750571",
         "30750572",
         "30750575",
-        "30750576"
+        "30750576",
+        "30750578",
+        "30750580"
       ],
       "floorplan": "",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1436813/statement_of_information/download/statement_of_information_f1b936a61e.pdf",
@@ -196,7 +235,9 @@
         "30721184",
         "30721186",
         "30721190",
-        "30721192"
+        "30721192",
+        "30721195",
+        "30721199"
       ],
       "floorplan": "30721229/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1434542/statement_of_information/download/statement_of_information_8f16c55ef6.pdf",
@@ -234,7 +275,9 @@
         "30459631",
         "30459633",
         "30459634",
-        "30459636"
+        "30459636",
+        "30459639",
+        "30459643"
       ],
       "floorplan": "30459309/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1428975/statement_of_information/download/statement_of_information_10a41942f7.pdf",
@@ -276,7 +319,9 @@
         "30555603",
         "30555604",
         "30555605",
-        "30555606"
+        "30555606",
+        "30555608",
+        "30555612"
       ],
       "floorplan": "30556581/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1428926/statement_of_information/download/statement_of_information_cf6db39b13.pdf",
@@ -316,7 +361,9 @@
         "30440301",
         "30440302",
         "30440303",
-        "30440304"
+        "30440304",
+        "30440305",
+        "30478628"
       ],
       "floorplan": "30359822/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1427026/statement_of_information/download/statement_of_information_e25db94f2b.pdf",
@@ -359,7 +406,9 @@
         "30437516",
         "30437517",
         "30437519",
-        "30437520"
+        "30437520",
+        "30437522",
+        "30437524"
       ],
       "floorplan": "30258447/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1424901/statement_of_information/download/statement_of_information_b2bea30574.pdf",
@@ -397,7 +446,9 @@
         "30429089",
         "30429091",
         "30429094",
-        "30429096"
+        "30429096",
+        "30429097",
+        "30429098"
       ],
       "floorplan": "",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1423418/statement_of_information/download/statement_of_information_c21f1289bd.pdf",
@@ -439,7 +490,9 @@
         "30831938",
         "30831939",
         "30831941",
-        "30712611"
+        "30712611",
+        "30712615",
+        "30712619"
       ],
       "floorplan": "29925667/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1409088/statement_of_information/download/statement_of_information_f523cf5d81.pdf",
@@ -478,7 +531,9 @@
         "30440377",
         "30440378",
         "30440379",
-        "30440380"
+        "30440380",
+        "30440381",
+        "30440382"
       ],
       "floorplan": "29612394/960",
       "statement_of_information": "https://app.idashboard.com.au/real_estate/1402732/statement_of_information/download/statement_of_information_507613f48c.pdf",
@@ -513,7 +568,9 @@
         "29210939",
         "29210941",
         "29210942",
-        "29210944"
+        "29210944",
+        "29210945",
+        "29210947"
       ],
       "floorplan": "29210956/960",
       "statement_of_information": "",
@@ -548,7 +605,9 @@
         "25754542",
         "25754543",
         "25754544",
-        "25754545"
+        "25754545",
+        "25754546",
+        "25754548"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -585,7 +644,9 @@
         "30807364",
         "30807365",
         "30807367",
-        "30807368"
+        "30807368",
+        "30807370",
+        "30807371"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -622,7 +683,9 @@
         "30807544",
         "30807548",
         "30807551",
-        "30807552"
+        "30807552",
+        "30807555",
+        "30807559"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -660,7 +723,9 @@
         "30816979",
         "30816980",
         "30816981",
-        "30816982"
+        "30816982",
+        "30816983",
+        "30816984"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -696,7 +761,9 @@
         "30692115",
         "30692116",
         "30692117",
-        "30692119"
+        "30692119",
+        "30692120",
+        "30692121"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -731,7 +798,9 @@
         "30695357",
         "30695359",
         "30695362",
-        "30695364"
+        "30695364",
+        "30695369",
+        "30695371"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -767,7 +836,9 @@
         "30619627",
         "30619628",
         "30619630",
-        "30619631"
+        "30619631",
+        "30619633",
+        "30619635"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -804,7 +875,9 @@
         "30601573",
         "30601574",
         "30601575",
-        "30601576"
+        "30601576",
+        "30601577",
+        "30601578"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -837,7 +910,9 @@
         "30581940",
         "30581941",
         "30581942",
-        "30581943"
+        "30581943",
+        "30581945",
+        "30581946"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -874,7 +949,9 @@
         "30445058",
         "30445060",
         "30445062",
-        "30445064"
+        "30445064",
+        "30445066",
+        "30445068"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -910,7 +987,9 @@
         "30826955",
         "30826956",
         "30826957",
-        "30826959"
+        "30826959",
+        "30826962",
+        "30826965"
       ],
       "floorplan": "",
       "statement_of_information": "",
@@ -929,6 +1008,22 @@
       "cars": ""
     },
     {
+      "address": "504/31 Malcolm Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "921/35 Malcolm Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
       "address": "314/229 Toorak Road, South Yarra",
       "suburb": "South Yarra",
       "price": "$435,000",
@@ -945,6 +1040,14 @@
       "cars": "1"
     },
     {
+      "address": "407/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
       "address": "1806/661 Chapel Street, South Yarra",
       "suburb": "South Yarra",
       "price": "$500,000",
@@ -958,6 +1061,22 @@
       "price": "$580,000",
       "beds": "2",
       "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "3/18-20 Blandford Street, West Footscray",
+      "suburb": "West Footscray",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "302/539 St Kilda Road, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
       "cars": "1"
     },
     {
@@ -977,6 +1096,14 @@
       "cars": "1"
     },
     {
+      "address": "804/1 Almeida Crescent, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
       "address": "505A/609 Victoria Street, Abbotsford",
       "suburb": "Abbotsford",
       "price": "$618,000",
@@ -991,6 +1118,14 @@
       "beds": "1",
       "baths": "1",
       "cars": ""
+    },
+    {
+      "address": "2304/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
     },
     {
       "address": "6 Horton Drive, Werribee",
@@ -1023,6 +1158,1897 @@
       "beds": "2",
       "baths": "1",
       "cars": "1"
+    },
+    {
+      "address": "12 Chancery Road, Werribee",
+      "suburb": "Werribee",
+      "price": "",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "3609/318 Russell Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$1,200,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "502/2 Golding Street, Hawthorn",
+      "suburb": "Hawthorn",
+      "price": "$635,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "G09/61 MacKenzie Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "4407/568 Collins Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$337,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1607/50 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$695,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "1007/1 Almeida Crescent, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1303/1 Almeida Crescent, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$880,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "2404/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "718/40 Hall Street, Moonee Ponds",
+      "suburb": "Moonee Ponds",
+      "price": "$385,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1206/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$538,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "5402/60 Abeckett Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$950,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "77/418 St Kilda Road, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$1,220,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "705/250 City Road, Southbank",
+      "suburb": "Southbank",
+      "price": "$320,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1018/35 Malcolm Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$350,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "112/92 Cade Way, Parkville",
+      "suburb": "Parkville",
+      "price": "$415,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "610/243 Toorak Road, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$888,888",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1610/50 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$600,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "602/238 Flinders Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$300,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1 Ryeland Court, Rose Bay",
+      "suburb": "Rose Bay",
+      "price": "$3,055,000",
+      "beds": "5",
+      "baths": "3",
+      "cars": "6"
+    },
+    {
+      "address": "312/41-49 Bank Street, South Melbourne",
+      "suburb": "South Melbourne",
+      "price": "$699,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "2/83 Queens Parade, Fawkner",
+      "suburb": "Fawkner",
+      "price": "$750,000",
+      "beds": "3",
+      "baths": "1",
+      "cars": "2"
+    },
+    {
+      "address": "314/229 Toorak Road, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$445,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "G01/264 Waterdale Road, Ivanhoe",
+      "suburb": "Ivanhoe",
+      "price": "$385,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "173/418 St Kilda Road, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$1,020,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "10 Frederic Drive, Ringwood",
+      "suburb": "Ringwood",
+      "price": "$1,171,000",
+      "beds": "5",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "2302/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$2,005,000",
+      "beds": "3",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "901/10 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$310,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1703/229 Toorak Road, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$610,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "5 Victorking Drive, Point Cook",
+      "suburb": "Point Cook",
+      "price": "$829,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "205/9 Degraves Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$535,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "2003/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,100,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "101/890 Toorak Road, Camberwell",
+      "suburb": "Camberwell",
+      "price": "$1,400,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "307/40 Hall Street, Moonee Ponds",
+      "suburb": "Moonee Ponds",
+      "price": "$475,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "834/18 Albert Street, Footscray",
+      "suburb": "Footscray",
+      "price": "$465,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "64 Begonia Avenue, Bayswater",
+      "suburb": "Bayswater",
+      "price": "$999,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "4201/483 Swanston Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$790,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "13/2-4 Ruabon Road, Toorak",
+      "suburb": "Toorak",
+      "price": "$572,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "2402/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "5/278 Kings Way, South Melbourne",
+      "suburb": "South Melbourne",
+      "price": "$935,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "225/418 St Kilda Road, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$1,225,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1106/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$532,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "704/10 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$290,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "36 Burniston Avenue, Craigieburn",
+      "suburb": "Craigieburn",
+      "price": "$700,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "17 Mansfield Drive, Werribee",
+      "suburb": "Werribee",
+      "price": "$680,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "806/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$525,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "4/393 Toorak Road, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$400,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "G11/12 Olive York Way, Brunswick West",
+      "suburb": "Brunswick West",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "2702/1 Almeida Crescent, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,030,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "2401/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "5 Inga Street, Burwood East",
+      "suburb": "Burwood East",
+      "price": "$2,467,500",
+      "beds": "5",
+      "baths": "5",
+      "cars": "2"
+    },
+    {
+      "address": "2210/35 Malcolm Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$337,500",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "703/8 Daly Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$655,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1706/199 William Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$400,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "Shop 8/360 St Kilda Road, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$650,000",
+      "beds": "",
+      "baths": "",
+      "cars": ""
+    },
+    {
+      "address": "1/2 Ruabon Road, Toorak",
+      "suburb": "Toorak",
+      "price": "$523,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "21 Grandview Avenue, Point Cook",
+      "suburb": "Point Cook",
+      "price": "$710,000",
+      "beds": "4",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "28 Nagle Drive, Sandhurst",
+      "suburb": "Sandhurst",
+      "price": "$2,055,000",
+      "beds": "5",
+      "baths": "5",
+      "cars": "6"
+    },
+    {
+      "address": "2 Quarterdeck Road, Sandhurst",
+      "suburb": "Sandhurst",
+      "price": "$1,780,000",
+      "beds": "5",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "3206/464 Collins Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "3015/555 Swanston Street, Carlton",
+      "suburb": "Carlton",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "201/35 Marine Parade, St Kilda",
+      "suburb": "St Kilda",
+      "price": "$3,590,000",
+      "beds": "4",
+      "baths": "3",
+      "cars": "6"
+    },
+    {
+      "address": "4/15 Somerset Street, Richmond",
+      "suburb": "Richmond",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "2803/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,800,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1403/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "203/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "1201/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "9/8K High Street, Windsor",
+      "suburb": "Windsor",
+      "price": "$960,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1401/1 Almeida Crescent, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,408,880",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1303/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "206/11 Hillingdon Place, Prahran",
+      "suburb": "Prahran",
+      "price": "$715,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "53 Carrol Grove, Mount Waverley",
+      "suburb": "Mount Waverley",
+      "price": "$1,505,000",
+      "beds": "4",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "506/8 Daly Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$420,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "1201/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "4210/45 Clarke Street, Southbank",
+      "suburb": "Southbank",
+      "price": "$620,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "2004/42-48 Balston Street, Southbank",
+      "suburb": "Southbank",
+      "price": "$320,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "905/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "504/2 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$510,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1304/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$609,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "551 Mountain Highway, Bayswater",
+      "suburb": "Bayswater",
+      "price": "",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1305/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$500,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "404/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "3 Flight Drive, Williams Landing",
+      "suburb": "Williams Landing",
+      "price": "$920,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "202 Templestowe Road, Templestowe Lower",
+      "suburb": "Templestowe Lower",
+      "price": "$1,451,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1103/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,300,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "612/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$910,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "2004/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$540,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "8/225 Williams Road, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,410,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "805/83 Queens Bridge Street, Southbank",
+      "suburb": "Southbank",
+      "price": "$820,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "612/77 River Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$392,500",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "1703/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$820,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "1704/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$780,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "3 Flight Drive, Williams Landing",
+      "suburb": "Williams Landing",
+      "price": "$641,850",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "6 Leafy Road, Werribee",
+      "suburb": "Werribee",
+      "price": "$747,235",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "209/8 Garden Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$680,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1806/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "2/18 Molden Street, Bentleigh East",
+      "suburb": "Bentleigh East",
+      "price": "$1,680,000",
+      "beds": "4",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "401/669 Centre Road, Bentleigh East",
+      "suburb": "Bentleigh East",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1112/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "32 Bronzewing Street, Williams Landing",
+      "suburb": "Williams Landing",
+      "price": "$875,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1311/182 Edward Street, Brunswick East",
+      "suburb": "Brunswick East",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "26 Wicker Street, Werribee",
+      "suburb": "Werribee",
+      "price": "$640,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "24 Feathertop Avenue, Weir Views",
+      "suburb": "Weir Views",
+      "price": "",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "3006/118 Kavanagh Street, Southbank",
+      "suburb": "Southbank",
+      "price": "$618,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "203C/408 Burwood Highway, Wantirna South",
+      "suburb": "Wantirna South",
+      "price": "$525,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "7 Cogar Drive, Werribee",
+      "suburb": "Werribee",
+      "price": "$551,980",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "13 Mansfield Drive, Werribee",
+      "suburb": "Werribee",
+      "price": "$480,700",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "7 Pimlico Place, Werribee",
+      "suburb": "Werribee",
+      "price": "$512,750",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "12 Wagner Drive, Werribee",
+      "suburb": "Werribee",
+      "price": "$525,450",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "3 Flight Drive, Williams Landing",
+      "suburb": "Williams Landing",
+      "price": "",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "705/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,125,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "B604/12 Albert Street, Hawthorn East",
+      "suburb": "Hawthorn East",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "2107/33 Mackenzie Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "3.33/33 Quay Boulevard, Werribee South",
+      "suburb": "Werribee South",
+      "price": "$392,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "711/613 Swanston Street, Carlton",
+      "suburb": "Carlton",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "131-135 Little Bourke Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "",
+      "baths": "",
+      "cars": ""
+    },
+    {
+      "address": "550 Craigieburn Road, Craigieburn",
+      "suburb": "Craigieburn",
+      "price": "",
+      "beds": "",
+      "baths": "",
+      "cars": ""
+    },
+    {
+      "address": "208/152 STURT Street, Southbank",
+      "suburb": "Southbank",
+      "price": "$526,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "705/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "703/661 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,360,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1002/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$630,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "406/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "2304/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,350,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "2404/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1603/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1803/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1701/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "202/8 Garden Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$682,500",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "508/8 Garden Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$580,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "1204/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "5 Pandava Road, Werribee",
+      "suburb": "Werribee",
+      "price": "$583,695",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "305/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1310/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "1103/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$1,300,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "902/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "2102/135 City Road, Southbank",
+      "suburb": "Southbank",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1805/70 Dorcas Street, Southbank",
+      "suburb": "Southbank",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "201/35 Marine Parade, St Kilda",
+      "suburb": "St Kilda",
+      "price": "$3,800,000",
+      "beds": "4",
+      "baths": "4",
+      "cars": "6"
+    },
+    {
+      "address": "12 Chancery Road, Werribee",
+      "suburb": "Werribee",
+      "price": "$508,750",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "17 Mansfield Drive, Werribee",
+      "suburb": "Werribee",
+      "price": "$492,100",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "2602/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$3,100,000",
+      "beds": "3",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "58/63 Dorcas Street, South Melbourne",
+      "suburb": "South Melbourne",
+      "price": "$668,000",
+      "beds": "3",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "603/1 Almeida Crescent, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "507/681 Chapel Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "106/8 Bond Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$575,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "1005/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "906/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "210/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "1412/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1610/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "905/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1405/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "2103/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "205/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$750,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "601/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "505/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1605/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$480,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1206/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1302/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "802/42-48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "109A/1 Nelson Street, Ringwood",
+      "suburb": "Ringwood",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "12/3 Wilks Street, Caulfield North",
+      "suburb": "Caulfield North",
+      "price": "$1,210,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "A106/72-76 Batesford Road, Chadstone",
+      "suburb": "Chadstone",
+      "price": "$580,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "206/25 Collins Street, Chadstone",
+      "suburb": "Chadstone",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "215/3 Hoddle Street, Collingwood",
+      "suburb": "Collingwood",
+      "price": "$587,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "42 Phoenix Avenue, Cranbourne",
+      "suburb": "Cranbourne",
+      "price": "$746,000",
+      "beds": "5",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "308B/1 Nelson Street, Ringwood",
+      "suburb": "Ringwood",
+      "price": "$355,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "10 Hagen Close, Hoppers Crossing",
+      "suburb": "Hoppers Crossing",
+      "price": "$780,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "406B/1 Nelson Street, Ringwood",
+      "suburb": "Ringwood",
+      "price": "$508,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "406B/1 Nelson Street, Ringwood",
+      "suburb": "Ringwood",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "406B/1 Nelson Street, Ringwood",
+      "suburb": "Ringwood",
+      "price": "$490,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "103/2 Alexander Street, Seddon",
+      "suburb": "Seddon",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "5/2 Zerbe Avenue, Doncaster East",
+      "suburb": "Doncaster East",
+      "price": "",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1408/6 Joseph Road, Footscray",
+      "suburb": "Footscray",
+      "price": "$393,500",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "5/21 Lisson Grove, Hawthorn",
+      "suburb": "Hawthorn",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "3/29 Leamington Street, Reservoir",
+      "suburb": "Reservoir",
+      "price": "$640,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "508/81-83 Riversdale Road, Hawthorn",
+      "suburb": "Hawthorn",
+      "price": "$635,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "UGC07/33 Camberwell Road, Hawthorn East",
+      "suburb": "Hawthorn East",
+      "price": "$756,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "104B/1 Nelson Street, Ringwood",
+      "suburb": "Ringwood",
+      "price": "$540,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "504A/1 Nelson Street, Ringwood",
+      "suburb": "Ringwood",
+      "price": "$385,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "6/24 Stonehaven Avenue, Boronia",
+      "suburb": "Boronia",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "3803/285 La Trobe Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$460,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "2601/639 Lonsdale Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$475,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "102/2 Slater Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$1,825,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1501 & 1502/601 St Kilda Road, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$2,505,680",
+      "beds": "2",
+      "baths": "2",
+      "cars": "3"
+    },
+    {
+      "address": "209/605 St Kilda Road, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1/53 Carrol Grove, Mount Waverley",
+      "suburb": "Mount Waverley",
+      "price": "$980,000",
+      "beds": "4",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "1220/199 William Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "334 Plenty Road, Preston",
+      "suburb": "Preston",
+      "price": "",
+      "beds": "",
+      "baths": "",
+      "cars": ""
+    },
+    {
+      "address": "21/320 Canterbury Road, Bayswater North",
+      "suburb": "Bayswater North",
+      "price": "$760,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "206/33 Jersey Parade, Carnegie",
+      "suburb": "Carnegie",
+      "price": "$565,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "510/240-250 Lygon Street, Brunswick East",
+      "suburb": "Brunswick East",
+      "price": "$589,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "2303/27 Therry Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$655,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "8/1a Pine Road, Bayswater",
+      "suburb": "Bayswater",
+      "price": "$780,000",
+      "beds": "3",
+      "baths": "3",
+      "cars": "2"
+    },
+    {
+      "address": "3/463 Mitcham Road, Mitcham",
+      "suburb": "Mitcham",
+      "price": "$1,130,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "11 Jolimont Avenue, Mulgrave",
+      "suburb": "Mulgrave",
+      "price": "$980,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "2/12 Carmichael Road, Oakleigh East",
+      "suburb": "Oakleigh East",
+      "price": "$1,075,000",
+      "beds": "4",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "518/288 Albert Street, Brunswick",
+      "suburb": "Brunswick",
+      "price": "$372,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "212/240-250 Lygon Street, Brunswick East",
+      "suburb": "Brunswick East",
+      "price": "$585,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "29 Jade Circuit, Burwood East",
+      "suburb": "Burwood East",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "1106/22 Coromandel Place, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$375,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "3 Hagen Close, Hoppers Crossing",
+      "suburb": "Hoppers Crossing",
+      "price": "$650,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "19 Oaktree Rise, Lysterfield",
+      "suburb": "Lysterfield",
+      "price": "$1,560,000",
+      "beds": "5",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "12 Pendelton Place, Lysterfield",
+      "suburb": "Lysterfield",
+      "price": "$1,355,000",
+      "beds": "5",
+      "baths": "2",
+      "cars": "2"
+    },
+    {
+      "address": "3/75 Bent Street, Mckinnon",
+      "suburb": "Mckinnon",
+      "price": "$890,000",
+      "beds": "3",
+      "baths": "3",
+      "cars": "1"
+    },
+    {
+      "address": "5/75 Bent Street, Mckinnon",
+      "suburb": "Mckinnon",
+      "price": "$860,000",
+      "beds": "3",
+      "baths": "3",
+      "cars": "1"
+    },
+    {
+      "address": "1208/119 A'Beckett Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$1,003,000",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "501/565 Flinders Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "$590,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1506/48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$770,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "11 Crown Street, Footscray",
+      "suburb": "Footscray",
+      "price": "$578,000",
+      "beds": "2",
+      "baths": "1",
+      "cars": "1"
+    },
+    {
+      "address": "1503/48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "",
+      "beds": "3",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "504/229 Toorak Road, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$346,000",
+      "beds": "1",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "2002/48 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$2,500,000",
+      "beds": "3",
+      "baths": "3",
+      "cars": "3"
+    },
+    {
+      "address": "511/240-250 Lygon Street, Brunswick East",
+      "suburb": "Brunswick East",
+      "price": "$585,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "710/67 Galada Avenue, Parkville",
+      "suburb": "Parkville",
+      "price": "$506,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": "1"
+    },
+    {
+      "address": "1204/318 Russell Street, Melbourne",
+      "suburb": "Melbourne",
+      "price": "",
+      "beds": "2",
+      "baths": "1",
+      "cars": ""
+    },
+    {
+      "address": "1510/18 Claremont Street, South Yarra",
+      "suburb": "South Yarra",
+      "price": "$735,000",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "1607/551-555 Swanston Street, Carlton",
+      "suburb": "Carlton",
+      "price": "",
+      "beds": "2",
+      "baths": "2",
+      "cars": ""
+    },
+    {
+      "address": "36 Westbourne Street, Strathtulloh",
+      "suburb": "Strathtulloh",
+      "price": "",
+      "beds": "",
+      "baths": "",
+      "cars": ""
     }
-  ]
+  ],
+  "projects": [
+    {
+      "slug": "fareham",
+      "name": "Fareham",
+      "address": "St Kilda",
+      "suburb": "St Kilda",
+      "status": "",
+      "image": "assets/img/projects/fareham.jpg",
+      "description": [
+        "Architecture & interiors by BayleyWard",
+        "Sustainability by HIP V. HYPE",
+        "International developer with over 25 years’ experience",
+        "Close to St Kilda Beach, Fitzroy Street restaurants, Acland Street shops and Albert Park Lake",
+        "Boutique selection of apartments with unobstructed bay views",
+        "Premium finishes and fixtures throughout, including Smeg appliances",
+        "Completion end 2025 approx."
+      ],
+      "source": "https://www.jwc.com.au/project/fareham/"
+    },
+    {
+      "slug": "sth-bnk",
+      "name": "STH BNK",
+      "address": "60 Southbank Boulevard, Southbank",
+      "suburb": "Southbank",
+      "status": "",
+      "image": "assets/img/projects/sth.jpg",
+      "description": [
+        "A Visionary Mini-Metropolis.",
+        "STH BNK By Beulah is a project of an unprecedented scale for Melbourne, drawing together leading figures in international design and placemaking to create a world-class, multi-use development that sets a benchmark in liveable city design.",
+        "From an innovative art gallery, world-class retail and wellness precincts, a luxurious and well-renowned international Hotel Partner and four distinct residential collections; STH BNK By Beulah will be a feast for the senses – a new place to live, work, play and explore.",
+        "This will be a city within a city. An ecosystem that is culturally enriching, imbued with a sense of community and belonging. A place where everything is connected and curated. A place to shop, stay, work, visit and learn. A place to get back to nature, at the top of Australia’s tallest.",
+        "Tallest vertical garden in the world and Australia’s tallest tower",
+        "The only hyper mixed-use 24/7 precinct in Australia and first 5-minute vertical city – live, work and play all within walking distance",
+        "First ever Four Seasons hotel in Melbourne",
+        "Most comprehensive collection of world-class amenities in any Australia skyscraper",
+        "Exclusive access to over two levels of residents’ clubs, featuring pools, lounges and wellness areas, pocket parks, cinema, library, private dining as well as STH BNK Auto Club (Australia’s first exclusive car subscription service)",
+        "STH BNK Wellness Precinct – designed to be a major health & wellness destination bringing together services such as nutrition centre, personalised programs, hair, skin & beauty services, spa, sauna, pool & gym",
+        "A variety of personalised services such as pet grooming, car washing, In-home massages, child minding, doctor on call, in-home private chef, personal training, sports coaching and more",
+        "A new heart for Southbank – every part of the STH BNK Podium will add to the city’s rich cultural fabric. From world-class innovative retail to the food hall, gallery, auditorium, green spaces and childcare",
+        "Beulah FreshAir™ cleanest air in any Australian residential skyscraper and public green spaces throughout including Australia’s highest Sky Garden",
+        "France’s globally revered art and culture institution, Centre Pompidou – Australia’s first"
+      ],
+      "source": "https://www.jwc.com.au/project/sth-bnk/"
+    },
+    {
+      "slug": "provenance",
+      "name": "Provenance",
+      "address": "890 Toorak Road, Camberwell",
+      "suburb": "Camberwell",
+      "status": "",
+      "image": "assets/img/projects/provenance.jpg",
+      "description": [
+        "Positioned in the bustling suburb of Camberwell, Provenance comprises 12 expansive penthouse-scale residences set over three levels and surrounded by extensive landscaping. A close collaboration with the progressive architecture firm, Elenberg Fraser, Provenance raises the bar for security, space and sophisticated living.",
+        "Provenance presents 12 house-sized apartments set over a three-storey building, with each level having a unique own character. On the ground floor, the residences are enveloped in verdant greenery and entertaining outdoor spaces. The middle floor embraces entertaining as its principal theme with the expansive kitchen at the heart of the home. The top floor is reserved for just two penthouses the size of an average private home.",
+        "Functional terraces and balconies",
+        "Landscaping with native plants"
+      ],
+      "source": "https://www.jwc.com.au/project/provenance/"
+    },
+    {
+      "slug": "como-terraces",
+      "name": "Como Terraces",
+      "address": "139 Alexandra Avenue, South Yarra",
+      "suburb": "South Yarra",
+      "status": "Under construction",
+      "image": "assets/img/projects/como.jpg",
+      "description": [
+        "A signature development by Cbus Property and Sterling Global. Located in the exclusive Como Hill precinct of South Yarra, Como Terraces is destined to become an architectural landmark, with residences defined by generous proportions, abundant light and understated refinement. This boutique collection of extraordinary single-level residences offers exclusive living, in the heart of South Yarra.",
+        "Each residence within the Como Terraces is individually designed in a sophisticated palette of neutral tones, with expansive balconies or terraces flowing gracefully from the light-filled interiors.",
+        "Residents at Como Terraces benefit from communal facilities and hotel-style services, creating a lifestyle of remarkable ease and comfort. The stylish and sumptuous residents’ lounge area and private dining room provide elegant settings for entertaining guests, while a dedicated concierge makes your living experience the epitome of convenience.",
+        "Renowned as Melbourne’s most liveable suburb, South Yarra blends lifestyle and amenity with an enduring legacy of sophistication. Set within this prestigious locale, Como Terraces offers a rare opportunity to embrace all that riverside living has to offer."
+      ],
+      "source": "https://www.jwc.com.au/project/como-terraces/"
+    },
+    {
+      "slug": "seafarers",
+      "name": "Seafarers",
+      "address": "731 Flinders Street, Docklands",
+      "suburb": "Docklands",
+      "status": "Under construction",
+      "image": "assets/img/projects/seafarers.jpg",
+      "description": [
+        "Construction underway by Icon Constructions. Move in second half of 2024.",
+        "Only a handful of two- and three-bedroom riverfront residences remain! This is the last opportunity to secure your dream home on Melbourne’s iconic Yarra River frontage.",
+        "And that’s not all; there is one riverfront penthouse available for an exclusive preview, presenting a once-in-a-lifetime opportunity to live in a tranquil haven crafted with meticulous care and elevated to a new era of luxury living.",
+        "Home to Melbourne’s first international hotel-branded residences, Seafarers Residences place the five-star amenity of Australia’s first 1 Hotel at your doorstep.",
+        "Heralding a new era of luxury living, Seafarers offers a limited collection of 113 Nonda Katsalidis designed residences, centred on an inspired reimagining of the heritage-protected Goods Shed No5.",
+        "Seafarers’ residents will enjoy unlimited access to all of 1 Hotel Melbourne’s unique amenities and five-star services, including:",
+        "– Private dining rooms with chef catered dinners – Housekeeping and personal shopping – In home room service and wellness treatments – 24-hour concierge and valet parking – Botanical care and maintenance services – Pool, gym, sauna and spa – Pet care and walking.",
+        "Call Seafarers home and you’ll also have access to a number of exclusive, resident-only amenities, including:",
+        "– A rooftop garden with barbeque overlooking the Yarra River – Private dining rooms – Library and lounge areas.",
+        "Light-filled, spacious and impeccably crafted, they combine sweeping cityscapes, park views and spectacular sunsets, with the relaxed ambience that only a riverside address can offer."
+      ],
+      "source": "https://www.jwc.com.au/project/seafarers/"
+    },
+    {
+      "slug": "sapphire-by-the-gardens",
+      "name": "Sapphire by the Gardens",
+      "address": "63 La Trobe Street, Melbourne",
+      "suburb": "Melbourne",
+      "status": "",
+      "image": "assets/img/projects/sapphire.jpg",
+      "description": [
+        "This is your opportunity to live in Melbourne’s most exclusive address, enjoying premium amenities, a prestigious location, and the grandeur of park front living, with unparalleled views across the UNESCO World Heritage-Listed Carlton Gardens and adjoining Australia’s flagship Shangri-La hotel.",
+        "A wealth of world class amenity awaits, including an eclectic mix of high-end dining, a majestic grand ball room and state of the art health and wellness facilities. This will be Melbourne’s most prestigious 5-Star Luxury Hotel – a worthy neighbour to the spectacular residential tower.",
+        "Conceived by two of Australia’s leading architectural practices and delivered by one of the region’s most respected international property developers, Sapphire by the Gardens residences represent the epitome of modern within a statement of architectural artistry, set to change the face of Melbourne’s CBD."
+      ],
+      "source": "https://www.jwc.com.au/project/sapphire-by-the-gardens/"
+    },
+    {
+      "slug": "aspire-melbourne",
+      "name": "Aspire",
+      "address": "299 King Street, Melbourne",
+      "suburb": "Melbourne",
+      "status": "Under construction",
+      "image": "assets/img/projects/aspire.jpg",
+      "description": [
+        "An elegantly curved tower soars above Flagstaff Gardens— a sculptural new landmark that evokes both a golden epochof the past, and an exhilarating new chapter. The amenity at Aspire Melbourne is unsurpassed. Across multiple levels, an array of beautifully appointed spaces can be enjoyed for exercise and recreation, while private entertainment areas can be booked. Whether residents are looking to spend time with family and friends, or seeking a quiet haven for relaxation, Aspire Melbourne has the perfect place. Aspire Melbourne is positioned at the heart of Australia’s most vibrant city, where the unrivalled entertainment and culture of Melbourne offer an exciting and sophisticated playground day and night."
+      ],
+      "source": "https://www.jwc.com.au/project/aspire-melbourne/"
+    },
+    {
+      "slug": "the-lansell-toorak",
+      "name": "The Lansell",
+      "address": "16 Lansell Road, Toorak",
+      "suburb": "Toorak",
+      "status": "",
+      "image": "assets/img/projects/lansell.jpg",
+      "description": [
+        "The Lansell, is situated within one of the most exclusive residential neighbourhoods of Melbourne where beautiful homes grace quiet and wide, treelined streets.",
+        "The large site on which The Lansell sits is truly a jewel. Rising gently from the street, the site provides commanding views of the Melbourne city skyline and the tranquil and lush gardens of this exclusive area and its surrounds.",
+        "A team of award-winning professionals have been gathered by developer SHC Group to conceive a collection of exclusive homes which intends to establish a new benchmark of luxury living in Melbourne.",
+        "The team includes K2LD Architects who have designed a number of award-winning homes in Melbourne and Singapore, and Jack Merlo; renowned landscape architect of many prestigious gardens in the local area.",
+        "Together they have collaborated to bring this development to life, alongside consultants, specialists and premium suppliers such as Hansgrohe and Gaggenau in aspiration to create a truly timeless project."
+      ],
+      "source": "https://www.jwc.com.au/project/the-lansell-toorak/"
+    }
+  ],
+  "site_url": "https://xnddzwkf5s-del.github.io/jwc-property-group/"
 }

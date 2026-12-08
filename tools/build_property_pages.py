@@ -4,13 +4,16 @@
 Run from the repo root:  python3 tools/build_property_pages.py
 No dependencies beyond Python 3. Edit data/listings.json, run this, commit.
 """
-import html, json, os, re
+import html, json, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, 'data', 'listings.json'), encoding='utf-8'))
 BASE = DATA['photo_base']
 FORM = 'https://formspree.io/f/xjgaeynz'
+SITE = DATA['site_url']
+HP = '<p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>'
 e = html.escape
 
 
@@ -75,12 +78,18 @@ def page(p, others):
     for name in p['agents']:
         a = DATA['team'].get(name)
         if not a: continue
-        agents += f'''<div class="agent"><img src="../{a['photo']}" alt="{e(name)}" loading="lazy"><div class="who"><strong>{e(name)}</strong><span>{e(a['role'])}</span></div><a class="tel" href="tel:{a['tel'].replace(' ', '')}">{a['tel']}</a></div>'''
+        agents += f'''<div class="agent"><img src="../{a['photo']}" alt="{e(name)}" loading="lazy"><div class="who"><strong><a href="../agents/{a['slug']}.html">{e(name)}</a></strong><span>{e(a['role'])}</span></div><a class="tel" href="tel:{a['tel'].replace(' ', '')}">{a['tel']}</a></div>'''
     names = ' or '.join(n.split()[0] for n in p['agents'] if n in DATA['team']) or 'our team'
     sell_h = f"Own a home in {e(p['suburb'])}?" if sale else f"Own a rental in {e(p['suburb'])}?"
     sell_p = ('Every enquiry on this property tells us who is looking in your area right now. Ask what yours would sell for.' if sale
               else 'The people enquiring about this home are looking in your area now. Ask what yours would lease for.')
     similar = ''.join(card(o) for o in others)
+    all_photos = json.dumps([f"{BASE}/photos/{i}/1200.jpg" for i in ph])
+    view_all = f'<button type="button" class="view-all" data-view-all>View all {len(ph)} photos</button>' if len(ph) > 1 else ''
+    where = quote(p['full_address'])
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'RealEstateListing', 'name': p['address'], 'description': p['headline'], 'url': SITE + 'properties/' + url, 'image': lead,
+                     'about': {'@type': 'Apartment' if p['type'] == 'Apartment' else 'House', 'address': p['full_address'], 'numberOfBedrooms': p['beds'], 'numberOfBathroomsTotal': p['baths'] or None},
+                     'provider': {'@type': 'RealEstateAgent', 'name': 'JWC Property Group', 'telephone': '+61 3 9028 8592', 'url': SITE}}, ensure_ascii=False)
     kind_word = 'For sale' if sale else 'For lease'
     title = f"{p['address']} | {kind_word} | JWC Property Group"
     meta = (p['headline'] + '. ' + p['type'] + ', ' + p['price'] + '.')[:155]
@@ -91,6 +100,8 @@ def page(p, others):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{e(title)}</title>
   <meta name="description" content="{e(meta)}">
+  <link rel="canonical" href="{SITE}properties/{url}">
+  <meta property="og:type" content="website">
   <meta property="og:title" content="{e(p['address'])}">
   <meta property="og:description" content="{e(p['headline'])}">
   <meta property="og:image" content="{lead}">
@@ -99,8 +110,10 @@ def page(p, others):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/styles.css">
+  <script type="application/ld+json">{ld}</script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header solid">
   <div class="header-inner">
     <a class="logo" href="../index.html" aria-label="JWC Property Group home">
@@ -119,13 +132,14 @@ def page(p, others):
   </div>
 </header>
 
-<main>
+<main id="main">
 <section class="prop-top">
   <div class="container">
     <a class="crumb" href="{back}">&larr; {back_label}</a>
-    <div class="gallery" data-gallery>
+    <div class="gallery" data-gallery data-photos='{all_photos}'>
       <div class="lead"><img src="{lead}" alt="{e(p['address'])}" data-lead onerror="this.onerror=null;this.src='{local}'"></div>
       {thumbs}
+      {view_all}
     </div>
   </div>
 </section>
@@ -146,9 +160,11 @@ def page(p, others):
           <a class="btn btn-dark" href="?intent=inspect#enquire" data-inspect>Book an inspection</a>
         </div>
         {plan}
+        <div class="prop-map"><h2>Location</h2><iframe title="Map of {e(p['full_address'])}" src="https://www.google.com/maps?q={where}&output=embed" width="100%" height="360" style="border:0;display:block" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
       </div>
       <aside class="enquiry" id="enquire">
-        <form class="form-card" action="{FORM}" method="POST">
+        <form class="form-card" action="{FORM}" method="POST" data-thanks="Thank you. Your enquiry is with {e(names)}, who will be in touch shortly.">
+          {HP}
           <input type="hidden" name="_subject" value="JWC website — {'sale' if sale else 'rental'} enquiry: {e(p['full_address'])}">
           <input type="hidden" name="property" value="{e(p['full_address'])}">
           <h2>Enquire about this property</h2>
@@ -210,6 +226,7 @@ def page(p, others):
         <ul>
           <li><a href="../buy.html">Properties for sale</a></li>
           <li><a href="../lease.html">Properties for lease</a></li>
+          <li><a href="../sold.html">Sold results</a></li>
           <li><a href="../projects.html">Projects</a></li>
           <li><a href="../sell.html">Request an appraisal</a></li>
         </ul>
@@ -256,6 +273,8 @@ def main():
                 f.write(page(p, others))
             n += 1
     print(f'Built {n} property pages in properties/')
+    import build_more_pages
+    build_more_pages.main()
 
 
 if __name__ == '__main__':

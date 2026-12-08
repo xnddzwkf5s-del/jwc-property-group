@@ -518,3 +518,70 @@ button, input, select, textarea { font: inherit; color: inherit; }
   .agent { flex-wrap: wrap; }
   .agent .tel { flex: 1 1 100%; text-align: center; }
 }
+
+/* ==========================================================
+   Added on design-holger (2): form confirmation, photo viewer,
+   map, filters, agent / project / suburb / sold pages,
+   and accessibility fixes.
+   ========================================================== */
+:root { --brass-deep: #85602d; }
+
+/* Accessibility: brass text on the light backgrounds was 2.6-2.9:1; this is 4.7:1 or better */
+.section-paper .eyebrow, .section-cream .eyebrow, .prop-top .eyebrow,
+.section-paper .listing-price, .section-cream .listing-price,
+.person .role, .info h3, .prose h3, .value .glyph, .path-card .glyph { color: var(--brass-deep); }
+.section-paper .eyebrow::before, .section-cream .eyebrow::before { background: var(--brass-deep); }
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input[type="checkbox"]:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+.skip-link { position: absolute; left: 12px; top: -60px; z-index: 200; background: #fff; color: var(--ink); padding: 12px 18px; font-size: .8rem; font-weight: 600; }
+.skip-link:focus { top: 12px; }
+.hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Form confirmation */
+.form-done { padding: 12px 0; }
+.form-done h3 { font-family: var(--serif); font-weight: 400; font-size: 1.7rem; line-height: 1.2; margin-bottom: 10px; }
+.form-done p { color: var(--muted); }
+.form-error { margin-top: 14px; color: #9b2c2c; font-size: .88rem; }
+.form-title { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; line-height: 1.2; margin-bottom: 18px; }
+form[aria-busy="true"] button[type="submit"] { opacity: .6; pointer-events: none; }
+
+/* Filters */
+.select-box, .check-box { display: inline-flex; align-items: center; gap: 10px; font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+.select-box select { border: 1px solid var(--line); background: #fff; padding: 11px 12px; min-height: 44px; font-size: .86rem; letter-spacing: 0; text-transform: none; font-weight: 400; color: var(--ink); }
+.check-box { min-height: 44px; cursor: pointer; }
+.check-box input { width: 18px; height: 18px; accent-color: var(--ink); }
+.filter-count { margin-left: auto; font-size: .84rem; color: var(--muted); }
+[data-hide-extra], [data-sold][hidden] { display: none !important; }
+.filters { flex-wrap: wrap; }
+
+/* Photo viewer */
+.gallery { position: relative; }
+.gallery .lead { cursor: zoom-in; }
+.view-all { position: absolute; left: 14px; bottom: 14px; z-index: 2; background: #fff !important; color: var(--ink); padding: 12px 18px !important; min-height: 44px; font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; cursor: pointer; border: 0; }
+.viewer { position: fixed; inset: 0; z-index: 300; background: rgba(8,16,32,.96); display: none; align-items: center; justify-content: center; }
+.viewer.open { display: flex; }
+.viewer img { max-width: 92vw; max-height: 84vh; object-fit: contain; }
+.viewer button { position: absolute; background: none; border: 1px solid rgba(255,255,255,.4); color: #fff; width: 48px; height: 48px; font-size: 1.3rem; cursor: pointer; }
+.viewer button:hover { background: var(--brass); border-color: var(--brass); color: var(--ink); }
+.viewer .v-close { top: 18px; right: 18px; }
+.viewer .v-prev { left: 18px; top: 50%; transform: translateY(-50%); }
+.viewer .v-next { right: 18px; top: 50%; transform: translateY(-50%); }
+.viewer .v-count { position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: rgba(255,255,255,.8); font-size: .8rem; letter-spacing: .1em; }
+
+.prop-map { margin-top: 56px; }
+.prop-map iframe { border: 1px solid var(--line) !important; }
+.agent strong a:hover, .person h3 a:hover { color: var(--brass-deep); }
+
+/* Agent pages */
+.agent-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; align-items: start; margin-top: 10px; }
+.agent-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; background: var(--paper-3); }
+
+/* Sold results */
+.sold-item b.withheld { font-size: 1.2rem; color: var(--muted); padding: 10px 0 6px; }
+.sold-cta .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+@media (max-width: 880px) {
+  .agent-layout { grid-template-columns: 1fr; gap: 36px; }
+  .agent-photo img { max-width: 420px; }
+  .filter-count { margin-left: 0; flex: 1 1 100%; }
+  .view-all { left: 10px; bottom: auto; top: 10px; }
+}
