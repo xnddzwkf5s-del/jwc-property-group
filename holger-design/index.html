@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JWC Property Group — Home</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Manrope,system-ui,sans-serif;color:#0E1B33;background:#fff}
+a{color:#0E1B33;text-decoration:none}a:hover{color:#8C5A2B}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0;letter-spacing:-0.01em}
+.f{font:500 15px Manrope,sans-serif;padding:14px 16px;min-height:48px;border:1px solid #C5CCD8;border-radius:2px;background:#fff;color:#0E1B33;width:100%;box-sizing:border-box}
+.fd{font:500 15px Manrope,sans-serif;padding:14px 16px;min-height:48px;border:1px solid #45587A;border-radius:2px;background:#162848;color:#fff;width:100%;box-sizing:border-box}
+.fd::placeholder{color:#B5C0D2}
+.dk a{color:#fff}.dk a:hover{color:#E3C29B}
+label{font-size:13px;font-weight:600;display:flex;flex-direction:column;gap:6px}
+button{cursor:pointer}
+</style>
+</head>
+<body>
+<div style="width: 100%">
+
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 18px clamp(20px, 5vw, 72px); border-bottom: 1px solid #E1E5EC">
+<a href="#top" style="display: flex; align-items: center; gap: 12px"><img src="images/logo.jpg" alt="JWC" style="display: block; height: 30px; width: auto"><span style="font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #525D70">Property Group</span></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; font-weight: 600">
+<a href="#buy" style="padding: 12px 0">Buy</a><a href="#sell" style="padding: 12px 0">Sell</a><a href="#sold" style="padding: 12px 0">Sold</a><a href="#lease" style="padding: 12px 0">Lease</a><a href="#projects" style="padding: 12px 0">Projects</a><a href="#team" style="padding: 12px 0">Team</a><a href="#contact" style="padding: 12px 0">Contact</a>
+</nav>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px">
+<a href="tel:0390288592" style="font-size: 15px; font-weight: 700; padding: 12px 0">03 9028 8592</a>
+<a href="#sell" style="background: #0E1B33; color: #fff; font-size: 14px; font-weight: 700; padding: 14px 22px; border-radius: 2px">Free appraisal</a>
+</div>
+</header>
+
+<section id="top" class="dk" style="background: #0E1B33; color: #fff; padding: clamp(40px, 6vw, 88px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #E3C29B">South Yarra · Melbourne</div>
+<h1 style="font-size: clamp(44px, 5.4vw, 80px); line-height: 1.02">Sell well. Buy wisely. Be looked after.</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D3DAE6; max-width: 540px">JWC Property Group sells, leases and manages homes across Melbourne from our Toorak Road office, with honest advice and a clear report on your campaign every week.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#sell" style="background: #E3C29B; color: #0E1B33; font-weight: 700; font-size: 15px; padding: 16px 26px; border-radius: 2px">Book a free appraisal</a>
+<a href="#buy" style="border: 1px solid #7C8BA6; font-weight: 700; font-size: 15px; padding: 16px 26px; border-radius: 2px">View homes for sale</a>
+</div>
+</div>
+<img src="images/hero.jpg" alt="The JWC Property Group office on Toorak Road, South Yarra" style="flex: 1 1 420px; min-width: 0; height: 460px; object-fit: cover; border-radius: 2px">
+</section>
+
+<section style="padding: 0 clamp(20px, 5vw, 72px)">
+<div style="background: #fff; border: 1px solid #E1E5EC; box-shadow: 0 18px 40px rgba(14,27,51,0.08); margin-top: -36px; padding: 20px; display: flex; flex-direction: column; gap: 16px; position: relative">
+<div style="display: flex; gap: 4px">
+
+<button type="button" aria-pressed="true" style="min-height:44px;padding:10px 22px;border:0;border-radius:2px;font:700 14px Manrope,sans-serif;background:#0E1B33;color:#fff">Buy</button>
+
+<button type="button" aria-pressed="false" style="min-height:44px;padding:10px 22px;border:0;border-radius:2px;font:700 14px Manrope,sans-serif;background:#EDF0F5;color:#0E1B33">Lease</button>
+
+<button type="button" aria-pressed="false" style="min-height:44px;padding:10px 22px;border:0;border-radius:2px;font:700 14px Manrope,sans-serif;background:#EDF0F5;color:#0E1B33">Sold</button>
+
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end">
+<label style="flex: 3 1 260px">Suburb or address<input class="f" type="text" placeholder="South Yarra, Kew, Camberwell…"></label>
+<label style="flex: 1 1 140px">Bedrooms<select class="f"><option>Any</option><option>1+</option><option>2+</option><option>3+</option><option>4+</option></select></label>
+<label style="flex: 1 1 160px">Price up to<select class="f"><option>Any</option><option>$500,000</option><option>$750,000</option><option>$1,000,000</option><option>$2,000,000</option><option>$3,000,000+</option></select></label>
+<button type="button" style="flex: 1 1 140px; min-height: 48px; background: #0E1B33; color: #fff; border: 0; border-radius: 2px; font: 700 15px Manrope, sans-serif">Search homes</button>
+</div>
+</div>
+</section>
+
+<section id="buy" style="padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px) 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #8C5A2B">For sale now</div><h2 style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1.05">Homes worth an inspection</h2></div>
+<a href="#buy" style="font-weight: 700; font-size: 15px; border-bottom: 1px solid #0E1B33; padding: 12px 0 4px">See all properties for sale</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px">
+<article style="display: flex; flex-direction: column; border: 1px solid #E1E5EC">
+<a href="property.html" style="display: block"><img src="images/kew.jpg" alt="101/82 Walpole Street, Kew" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"></a>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A2B">Kew</div>
+<h3 style="font-size: 26px; line-height: 1.15"><a href="property.html">101/82 Walpole Street</a></h3>
+<div style="font-size: 15px; color: #525D70">3 bed · 2 bath · 2 car</div>
+<div style="font-size: 17px; font-weight: 700; margin-top: auto; padding-top: 8px">$2,500,000</div>
+<div style="display: flex; gap: 10px; padding-top: 6px">
+<a href="property.html#enquire" style="flex: 1; text-align: center; background: #0E1B33; color: #fff; font-weight: 700; font-size: 14px; padding: 14px 10px; border-radius: 2px">Enquire</a>
+<a href="property.html#inspect" style="flex: 1; text-align: center; border: 1px solid #0E1B33; font-weight: 700; font-size: 14px; padding: 13px 10px; border-radius: 2px">Book inspection</a>
+</div>
+</div>
+</article>
+<article style="display: flex; flex-direction: column; border: 1px solid #E1E5EC">
+<a href="property.html" style="display: block"><img src="images/camberwell.jpg" alt="2/215 Highfield Road, Camberwell" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"></a>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A2B">Camberwell</div>
+<h3 style="font-size: 26px; line-height: 1.15"><a href="property.html">2/215 Highfield Road</a></h3>
+<div style="font-size: 15px; color: #525D70">4 bed · 3 bath · 2 car</div>
+<div style="font-size: 17px; font-weight: 700; margin-top: auto; padding-top: 8px">$1,850,000 – $2,000,000</div>
+<div style="display: flex; gap: 10px; padding-top: 6px">
+<a href="property.html#enquire" style="flex: 1; text-align: center; background: #0E1B33; color: #fff; font-weight: 700; font-size: 14px; padding: 14px 10px; border-radius: 2px">Enquire</a>
+<a href="property.html#inspect" style="flex: 1; text-align: center; border: 1px solid #0E1B33; font-weight: 700; font-size: 14px; padding: 13px 10px; border-radius: 2px">Book inspection</a>
+</div>
+</div>
+</article>
+<article style="display: flex; flex-direction: column; border: 1px solid #E1E5EC">
+<a href="property.html" style="display: block"><img src="images/quarterdeck.jpg" alt="2 Quarterdeck Road, Sandhurst" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"></a>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A2B">Sandhurst</div>
+<h3 style="font-size: 26px; line-height: 1.15"><a href="property.html">2 Quarterdeck Road</a></h3>
+<div style="font-size: 15px; color: #525D70">5 bed · 3 bath · 2 car</div>
+<div style="font-size: 17px; font-weight: 700; margin-top: auto; padding-top: 8px">$1,685,000</div>
+<div style="display: flex; gap: 10px; padding-top: 6px">
+<a href="property.html#enquire" style="flex: 1; text-align: center; background: #0E1B33; color: #fff; font-weight: 700; font-size: 14px; padding: 14px 10px; border-radius: 2px">Enquire</a>
+<a href="property.html#inspect" style="flex: 1; text-align: center; border: 1px solid #0E1B33; font-weight: 700; font-size: 14px; padding: 13px 10px; border-radius: 2px">Book inspection</a>
+</div>
+</div>
+</article>
+<article style="display: flex; flex-direction: column; border: 1px solid #E1E5EC">
+<a href="property.html" style="display: block"><img src="images/barton.jpg" alt="19 Barton Drive, Sandhurst" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"></a>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A2B">Sandhurst</div>
+<h3 style="font-size: 26px; line-height: 1.15"><a href="property.html">19 Barton Drive</a></h3>
+<div style="font-size: 15px; color: #525D70">5 bed · 2 bath · 3 car</div>
+<div style="font-size: 17px; font-weight: 700; margin-top: auto; padding-top: 8px">$1,197,000 – $1,315,000</div>
+<div style="display: flex; gap: 10px; padding-top: 6px">
+<a href="property.html#enquire" style="flex: 1; text-align: center; background: #0E1B33; color: #fff; font-weight: 700; font-size: 14px; padding: 14px 10px; border-radius: 2px">Enquire</a>
+<a href="property.html#inspect" style="flex: 1; text-align: center; border: 1px solid #0E1B33; font-weight: 700; font-size: 14px; padding: 13px 10px; border-radius: 2px">Book inspection</a>
+</div>
+</div>
+</article>
+<article style="display: flex; flex-direction: column; border: 1px solid #E1E5EC">
+<a href="property.html" style="display: block"><img src="images/kosa.jpg" alt="36 Kosa Avenue, Sunshine West" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"></a>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A2B">Sunshine West</div>
+<h3 style="font-size: 26px; line-height: 1.15"><a href="property.html">36 Kosa Avenue</a></h3>
+<div style="font-size: 15px; color: #525D70">4 bed · 2 bath · 2 car</div>
+<div style="font-size: 17px; font-weight: 700; margin-top: auto; padding-top: 8px">$650,000 – $690,000</div>
+<div style="display: flex; gap: 10px; padding-top: 6px">
+<a href="property.html#enquire" style="flex: 1; text-align: center; background: #0E1B33; color: #fff; font-weight: 700; font-size: 14px; padding: 14px 10px; border-radius: 2px">Enquire</a>
+<a href="property.html#inspect" style="flex: 1; text-align: center; border: 1px solid #0E1B33; font-weight: 700; font-size: 14px; padding: 13px 10px; border-radius: 2px">Book inspection</a>
+</div>
+</div>
+</article>
+<article style="display: flex; flex-direction: column; border: 1px solid #E1E5EC">
+<a href="property.html" style="display: block"><img src="images/claremont.jpg" alt="102/48 Claremont Street, South Yarra" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"></a>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #8C5A2B">South Yarra</div>
+<h3 style="font-size: 26px; line-height: 1.15"><a href="property.html">102/48 Claremont Street</a></h3>
+<div style="font-size: 15px; color: #525D70">1 bed · 1 bath</div>
+<div style="font-size: 17px; font-weight: 700; margin-top: auto; padding-top: 8px">$380,000</div>
+<div style="display: flex; gap: 10px; padding-top: 6px">
+<a href="property.html#enquire" style="flex: 1; text-align: center; background: #0E1B33; color: #fff; font-weight: 700; font-size: 14px; padding: 14px 10px; border-radius: 2px">Enquire</a>
+<a href="property.html#inspect" style="flex: 1; text-align: center; border: 1px solid #0E1B33; font-weight: 700; font-size: 14px; padding: 13px 10px; border-radius: 2px">Book inspection</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<section id="sell" class="dk" style="margin-top: clamp(56px, 7vw, 104px); background: #0E1B33; color: #fff; padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #E3C29B">Selling or leasing</div>
+<h2 style="font-size: clamp(38px, 4.2vw, 60px); line-height: 1.04">What is your property worth today?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D3DAE6; max-width: 500px">An appraisal from a local specialist shows the true value of your property and the potential you may not have seen. Whether you are planning a move or only exploring, it is the first step.</p>
+<div style="display: flex; flex-direction: column; gap: 0; border-top: 1px solid #2C3A52">
+<div style="display: flex; gap: 18px; padding: 18px 0; border-bottom: 1px solid #2C3A52"><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #E3C29B">1</span><div><div style="font-weight: 700">Local area specialists</div><div style="color: #D3DAE6; font-size: 15px; line-height: 1.5">Advice from agents who sell in your building and your street.</div></div></div>
+<div style="display: flex; gap: 18px; padding: 18px 0; border-bottom: 1px solid #2C3A52"><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #E3C29B">2</span><div><div style="font-weight: 700">A report every week</div><div style="color: #D3DAE6; font-size: 15px; line-height: 1.5">You always know who inspected, what they said and what happens next.</div></div></div>
+<div style="display: flex; gap: 18px; padding: 18px 0; border-bottom: 1px solid #2C3A52"><span style="font-family: 'Cormorant Garamond', serif; font-size: 26px; color: #E3C29B">3</span><div><div style="font-weight: 700">No cost, no obligation</div><div style="color: #D3DAE6; font-size: 15px; line-height: 1.5">A conversation and a figure. What you do with it is up to you.</div></div></div>
+</div>
+</div>
+<div style="flex: 1 1 400px; min-width: 0; background: #162848; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px; align-self: flex-start">
+
+<h3 style="font-size: 30px">Request your free appraisal</h3>
+<label>Property address<input class="fd" type="text" autocomplete="street-address" placeholder="Unit and street, suburb"></label>
+<div style="display: flex; flex-wrap: wrap; gap: 16px"><label style="flex: 1 1 180px">Your name<input class="fd" type="text" autocomplete="name"></label><label style="flex: 1 1 180px">Phone<input class="fd" type="tel" autocomplete="tel"></label></div>
+<label>Email<input class="fd" type="email" autocomplete="email"></label>
+<label>I am thinking of<select class="fd"><option>Selling</option><option>Leasing it out</option><option>Just curious about value</option></select></label>
+<button type="button" style="min-height: 52px; background: #E3C29B; color: #0E1B33; border: 0; border-radius: 2px; font: 700 16px Manrope, sans-serif">Request my appraisal</button>
+<div style="font-size: 13px; color: #D3DAE6; line-height: 1.5">A JWC agent will call you within [RESPONSE TIME]. Your details go only to JWC Property Group.</div>
+
+
+</div>
+</section>
+
+<section id="sold" style="padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px) 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #8C5A2B">Recently sold</div><h2 style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1.05">Results, not promises</h2></div>
+<a href="#sold" style="font-weight: 700; font-size: 15px; border-bottom: 1px solid #0E1B33; padding: 12px 0 4px">See all sold results</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0; border-top: 1px solid #0E1B33">
+
+<div style="padding: 24px 24px 24px 0; border-bottom: 1px solid #E1E5EC; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #525D70">Sold · Southbank</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 40px; line-height: 1">$630,000</div>
+<div style="font-size: 15px; font-weight: 600">905/22 Dorcas Street</div>
+<div style="font-size: 14px; color: #525D70">2 bed · 2 bath · 1 car</div>
+</div>
+
+<div style="padding: 24px 24px 24px 0; border-bottom: 1px solid #E1E5EC; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #525D70">Sold · Abbotsford</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 40px; line-height: 1">$618,000</div>
+<div style="font-size: 15px; font-weight: 600">505A/609 Victoria Street</div>
+<div style="font-size: 14px; color: #525D70">2 bed · 2 bath · 1 car</div>
+</div>
+
+<div style="padding: 24px 24px 24px 0; border-bottom: 1px solid #E1E5EC; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #525D70">Sold · South Yarra</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 40px; line-height: 1">$575,000</div>
+<div style="font-size: 15px; font-weight: 600">1511/229 Toorak Road</div>
+<div style="font-size: 14px; color: #525D70">2 bed · 1 bath · 1 car</div>
+</div>
+
+<div style="padding: 24px 24px 24px 0; border-bottom: 1px solid #E1E5EC; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #525D70">Sold · Werribee</div>
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 40px; line-height: 1">$705,000</div>
+<div style="font-size: 15px; font-weight: 600">6 Horton Drive</div>
+<div style="font-size: 14px; color: #525D70">4 bed · 2 bath · 2 car</div>
+</div>
+
+</div>
+<div style="background: #EDF0F5; padding: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div style="font-size: 18px; font-weight: 600">Own something similar? See what it would sell for now.</div>
+<a href="#sell" style="background: #0E1B33; color: #fff; font-weight: 700; font-size: 15px; padding: 16px 26px; border-radius: 2px">Get my appraisal</a>
+</div>
+</section>
+
+<section id="lease" style="padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 24px; border-top: 1px solid #0E1B33"><h3 style="font-size: 32px">Property management</h3><p style="margin: 0; color: #525D70; line-height: 1.6">Careful tenant selection, prompt maintenance and clear accounts for rental providers, with a team renters can reach.</p><a href="#contact" style="font-weight: 700; padding: 12px 0; margin-top: auto">Lease my property →</a></div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 24px; border-top: 1px solid #0E1B33"><h3 style="font-size: 32px">Homes for lease</h3><p style="margin: 0; color: #525D70; line-height: 1.6">Apartments and houses to rent across South Yarra and inner Melbourne. Book an inspection time online.</p><a href="#buy" style="font-weight: 700; padding: 12px 0; margin-top: auto">View rentals →</a></div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 24px; border-top: 1px solid #0E1B33"><h3 style="font-size: 32px">Current renters</h3><p style="margin: 0; color: #525D70; line-height: 1.6">Report a repair, ask about your lease or reach your property manager directly.</p><a href="#contact" style="font-weight: 700; padding: 12px 0; margin-top: auto">Renter support →</a></div>
+</section>
+
+<section id="projects" style="padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px) 0; display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-direction: column; gap: 10px"><div style="font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #8C5A2B">Off the plan</div><h2 style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1.05">Invest for the future</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px">
+<a href="#contact" style="position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 360px; padding: 22px; box-sizing: border-box; color: #fff; background: #0E1B33">
+<img src="images/como.jpg" alt="Como Terraces, South Yarra" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,27,51,0.92) 0%, rgba(14,27,51,0.55) 38%, rgba(14,27,51,0) 68%)"></span>
+<span style="position: relative; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">South Yarra · Under construction</span>
+<span style="position: relative; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1">Como Terraces</span>
+<span style="position: relative; font-size: 14px; font-weight: 700; padding-top: 8px">Request floor plans and pricing →</span>
+</a>
+<a href="#contact" style="position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 360px; padding: 22px; box-sizing: border-box; color: #fff; background: #0E1B33">
+<img src="images/provenance.jpg" alt="Provenance, Camberwell" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,27,51,0.92) 0%, rgba(14,27,51,0.55) 38%, rgba(14,27,51,0) 68%)"></span>
+<span style="position: relative; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Camberwell · Under construction</span>
+<span style="position: relative; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1">Provenance</span>
+<span style="position: relative; font-size: 14px; font-weight: 700; padding-top: 8px">Request floor plans and pricing →</span>
+</a>
+<a href="#contact" style="position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 360px; padding: 22px; box-sizing: border-box; color: #fff; background: #0E1B33">
+<img src="images/sapphire.jpg" alt="Sapphire by the Gardens, Melbourne" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,27,51,0.92) 0%, rgba(14,27,51,0.55) 38%, rgba(14,27,51,0) 68%)"></span>
+<span style="position: relative; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Melbourne · Under construction</span>
+<span style="position: relative; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1">Sapphire by the Gardens</span>
+<span style="position: relative; font-size: 14px; font-weight: 700; padding-top: 8px">Request floor plans and pricing →</span>
+</a>
+<a href="#contact" style="position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; gap: 6px; min-height: 360px; padding: 22px; box-sizing: border-box; color: #fff; background: #0E1B33">
+<img src="images/lansell.jpg" alt="The Lansell, Toorak" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+<span aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,27,51,0.92) 0%, rgba(14,27,51,0.55) 38%, rgba(14,27,51,0) 68%)"></span>
+<span style="position: relative; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Toorak · Enquire now</span>
+<span style="position: relative; font-family: 'Cormorant Garamond', serif; font-size: 32px; line-height: 1.1">The Lansell</span>
+<span style="position: relative; font-size: 14px; font-weight: 700; padding-top: 8px">Request floor plans and pricing →</span>
+</a>
+</div>
+</section>
+
+<section style="padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px">
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 18px"><blockquote style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 2.6vw, 38px); line-height: 1.2">“Jensen has been an absolute joy to work with.”</blockquote><figcaption style="font-size: 14px; color: #525D70"><strong style="color: #0E1B33">John Mila</strong> · on weekly reports and honest communication</figcaption></figure>
+<figure style="margin: 0; display: flex; flex-direction: column; gap: 18px"><blockquote style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: clamp(28px, 2.6vw, 38px); line-height: 1.2">“…really put in a lot of effort to help me sell my home.”</blockquote><figcaption style="font-size: 14px; color: #525D70"><strong style="color: #0E1B33">Steven Lim</strong> · vendor, on working with Claudine</figcaption></figure>
+</section>
+
+<section id="team" style="margin-top: clamp(56px, 7vw, 104px); background: #EDF0F5; padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px); display: flex; flex-direction: column; gap: 36px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 640px"><div style="font-size: 12px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: #8C5A2B">Our team</div><h2 style="font-size: clamp(34px, 3.6vw, 52px); line-height: 1.05">Speak to a person, not a call centre</h2><p style="margin: 0; color: #525D70; line-height: 1.6">Every agent's direct mobile is here. Between us we speak several languages, including Mandarin and Spanish.</p></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-jensen.jpg" alt="Jensen Woo" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Jensen Woo</div>
+<div style="font-size: 13px; color: #525D70">Director and founder</div>
+<a href="tel:0434262188" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">0434 262 188</a>
+</div>
+</div>
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-claudine.jpg" alt="Claudine Chan" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Claudine Chan</div>
+<div style="font-size: 13px; color: #525D70">Sales Executive</div>
+<a href="tel:0430156558" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">0430 156 558</a>
+</div>
+</div>
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-oscar.jpg" alt="Oscar Isaac" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Oscar Isaac</div>
+<div style="font-size: 13px; color: #525D70">Sales Executive</div>
+<a href="tel:0423031583" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">0423 031 583</a>
+</div>
+</div>
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-michelle.jpg" alt="Michelle Low" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Michelle Low</div>
+<div style="font-size: 13px; color: #525D70">Sales Executive</div>
+<a href="tel:0411881356" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">0411 881 356</a>
+</div>
+</div>
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-billy.jpg" alt="Billy Soe" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Billy Soe</div>
+<div style="font-size: 13px; color: #525D70">BDM and Leasing Manager</div>
+<a href="tel:0478721298" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">0478 721 298</a>
+</div>
+</div>
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-eva.jpg" alt="Eva Chow" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Eva Chow</div>
+<div style="font-size: 13px; color: #525D70">Property Manager</div>
+<a href="tel:0423793222" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">0423 793 222</a>
+</div>
+</div>
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-lynn.jpg" alt="Lynn Cheang" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Lynn Cheang</div>
+<div style="font-size: 13px; color: #525D70">Office Manager and Accounts</div>
+<a href="tel:0423793222" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">0423 793 222</a>
+</div>
+</div>
+<div style="background: #fff; display: flex; flex-direction: column">
+<img src="images/team-melinda.jpg" alt="Melinda Chong" style="display: block; width: 100%; height: 300px; object-fit: cover; object-position: center top">
+<div style="padding: 18px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'Cormorant Garamond', serif; font-size: 26px">Melinda Chong</div>
+<div style="font-size: 13px; color: #525D70">Marketing Executive</div>
+<a href="mailto:info@jwc.com.au" style="font-weight: 700; font-size: 15px; padding: 12px 0 0">Email Melinda</a>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="padding: clamp(56px, 7vw, 104px) clamp(20px, 5vw, 72px); display: flex; flex-wrap: wrap; gap: 56px">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 style="font-size: clamp(38px, 4.2vw, 60px); line-height: 1.04">Talk to us about your next move</h2>
+<div style="display: flex; flex-direction: column; gap: 4px; font-size: 17px; line-height: 1.6">
+<a href="tel:0390288592" style="font-weight: 700; font-size: 26px; padding: 8px 0">03 9028 8592</a>
+<a href="mailto:info@jwc.com.au" style="padding: 8px 0; text-decoration: underline">info@jwc.com.au</a>
+<span style="color: #525D70">Shop 1, 209 Toorak Road<br>South Yarra VIC 3141</span>
+<span style="color: #525D70">Open [OFFICE HOURS]</span>
+</div>
+<div style="min-height: 220px; background: #D0D8E4; display: flex; align-items: flex-end; padding: 14px; box-sizing: border-box"><span style="font-size: 12px; color: #2C3A52">Map: 209 Toorak Road, South Yarra</span></div>
+</div>
+<div style="flex: 1 1 400px; min-width: 0; border: 1px solid #E1E5EC; padding: clamp(24px, 3vw, 40px); display: flex; flex-direction: column; gap: 16px; align-self: flex-start">
+
+<h3 style="font-size: 30px">Send an enquiry</h3>
+<label>I would like to<select class="f"><option>Buy a property</option><option>Sell my property</option><option>Lease out my property</option><option>Rent a home</option><option>Ask about a project</option></select></label>
+<div style="display: flex; flex-wrap: wrap; gap: 16px"><label style="flex: 1 1 180px">Name<input class="f" type="text" autocomplete="name"></label><label style="flex: 1 1 180px">Phone<input class="f" type="tel" autocomplete="tel"></label></div>
+<label>Email<input class="f" type="email" autocomplete="email"></label>
+<label>Message (optional)<textarea class="f" rows="4"></textarea></label>
+<button type="button" style="min-height: 52px; background: #0E1B33; color: #fff; border: 0; border-radius: 2px; font: 700 16px Manrope, sans-serif">Send enquiry</button>
+
+
+</div>
+</section>
+
+<footer class="dk" style="background: #0E1B33; color: #D3DAE6; padding: 56px clamp(20px, 5vw, 72px) 32px; display: flex; flex-direction: column; gap: 40px; font-size: 14px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px"><img src="images/logo.jpg" alt="JWC Property Group" style="display: block; height: 34px; width: auto; align-self: flex-start; filter: grayscale(1) invert(1) brightness(1.5); mix-blend-mode: screen"><span>Shop 1, 209 Toorak Road<br>South Yarra VIC 3141</span></div>
+<div style="display: flex; flex-direction: column"><strong style="color: #fff; padding-bottom: 8px">Buy</strong><a href="#buy" style="padding: 8px 0">Properties for sale</a><a href="#buy" style="padding: 8px 0">Open for inspection</a><a href="#projects" style="padding: 8px 0">Current projects</a></div>
+<div style="display: flex; flex-direction: column"><strong style="color: #fff; padding-bottom: 8px">Sell</strong><a href="#sell" style="padding: 8px 0">Request appraisal</a><a href="#sold" style="padding: 8px 0">Sold properties</a></div>
+<div style="display: flex; flex-direction: column"><strong style="color: #fff; padding-bottom: 8px">Lease</strong><a href="#lease" style="padding: 8px 0">Properties for lease</a><a href="#lease" style="padding: 8px 0">Lease my property</a><a href="#lease" style="padding: 8px 0">Current renters</a></div>
+<div style="display: flex; flex-direction: column"><strong style="color: #fff; padding-bottom: 8px">About</strong><a href="#team" style="padding: 8px 0">Our team</a><a href="#contact" style="padding: 8px 0">Contact us</a><a href="#top" style="padding: 8px 0">Privacy policy</a></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; border-top: 1px solid #2C3A52; padding-top: 24px">
+<span>© 2026 JWC Property Group</span>
+<div style="display: flex; flex-wrap: wrap; gap: 4px 22px"><a href="https://www.facebook.com/JWCPropertyGroup" style="padding: 10px 0">Facebook</a><a href="https://www.instagram.com/jwcpropertygroup/" style="padding: 10px 0">Instagram</a><a href="https://www.linkedin.com/company/jwc-property-group/" style="padding: 10px 0">LinkedIn</a><a href="https://www.youtube.com/@jwcpropertygroup1092" style="padding: 10px 0">YouTube</a><a href="https://boxdice.net" style="padding: 10px 0">Staff login (Box+Dice)</a></div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
