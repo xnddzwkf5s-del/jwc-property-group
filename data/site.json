@@ -1,0 +1,142 @@
+{
+  "_note": "Site address and the off-the-plan projects (authored content, not from the listing feed). Used by tools/build_pages.py.",
+  "site_url": "https://xnddzwkf5s-del.github.io/jwc-property-group/",
+  "projects": [
+    {
+      "slug": "fareham",
+      "name": "Fareham",
+      "address": "St Kilda",
+      "suburb": "St Kilda",
+      "status": "",
+      "image": "assets/img/projects/fareham.jpg",
+      "description": [
+        "Architecture & interiors by BayleyWard",
+        "Sustainability by HIP V. HYPE",
+        "International developer with over 25 years’ experience",
+        "Close to St Kilda Beach, Fitzroy Street restaurants, Acland Street shops and Albert Park Lake",
+        "Boutique selection of apartments with unobstructed bay views",
+        "Premium finishes and fixtures throughout, including Smeg appliances",
+        "Completion end 2025 approx."
+      ],
+      "source": "https://www.jwc.com.au/project/fareham/"
+    },
+    {
+      "slug": "sth-bnk",
+      "name": "STH BNK",
+      "address": "60 Southbank Boulevard, Southbank",
+      "suburb": "Southbank",
+      "status": "",
+      "image": "assets/img/projects/sth.jpg",
+      "description": [
+        "A Visionary Mini-Metropolis.",
+        "STH BNK By Beulah is a project of an unprecedented scale for Melbourne, drawing together leading figures in international design and placemaking to create a world-class, multi-use development that sets a benchmark in liveable city design.",
+        "From an innovative art gallery, world-class retail and wellness precincts, a luxurious and well-renowned international Hotel Partner and four distinct residential collections; STH BNK By Beulah will be a feast for the senses – a new place to live, work, play and explore.",
+        "This will be a city within a city. An ecosystem that is culturally enriching, imbued with a sense of community and belonging. A place where everything is connected and curated. A place to shop, stay, work, visit and learn. A place to get back to nature, at the top of Australia’s tallest.",
+        "Tallest vertical garden in the world and Australia’s tallest tower",
+        "The only hyper mixed-use 24/7 precinct in Australia and first 5-minute vertical city – live, work and play all within walking distance",
+        "First ever Four Seasons hotel in Melbourne",
+        "Most comprehensive collection of world-class amenities in any Australia skyscraper",
+        "Exclusive access to over two levels of residents’ clubs, featuring pools, lounges and wellness areas, pocket parks, cinema, library, private dining as well as STH BNK Auto Club (Australia’s first exclusive car subscription service)",
+        "STH BNK Wellness Precinct – designed to be a major health & wellness destination bringing together services such as nutrition centre, personalised programs, hair, skin & beauty services, spa, sauna, pool & gym",
+        "A variety of personalised services such as pet grooming, car washing, In-home massages, child minding, doctor on call, in-home private chef, personal training, sports coaching and more",
+        "A new heart for Southbank – every part of the STH BNK Podium will add to the city’s rich cultural fabric. From world-class innovative retail to the food hall, gallery, auditorium, green spaces and childcare",
+        "Beulah FreshAir™ cleanest air in any Australian residential skyscraper and public green spaces throughout including Australia’s highest Sky Garden",
+        "France’s globally revered art and culture institution, Centre Pompidou – Australia’s first"
+      ],
+      "source": "https://www.jwc.com.au/project/sth-bnk/"
+    },
+    {
+      "slug": "provenance",
+      "name": "Provenance",
+      "address": "890 Toorak Road, Camberwell",
+      "suburb": "Camberwell",
+      "status": "",
+      "image": "assets/img/projects/provenance.jpg",
+      "description": [
+        "Positioned in the bustling suburb of Camberwell, Provenance comprises 12 expansive penthouse-scale residences set over three levels and surrounded by extensive landscaping. A close collaboration with the progressive architecture firm, Elenberg Fraser, Provenance raises the bar for security, space and sophisticated living.",
+        "Provenance presents 12 house-sized apartments set over a three-storey building, with each level having a unique own character. On the ground floor, the residences are enveloped in verdant greenery and entertaining outdoor spaces. The middle floor embraces entertaining as its principal theme with the expansive kitchen at the heart of the home. The top floor is reserved for just two penthouses the size of an average private home.",
+        "Functional terraces and balconies",
+        "Landscaping with native plants"
+      ],
+      "source": "https://www.jwc.com.au/project/provenance/"
+    },
+    {
+      "slug": "como-terraces",
+      "name": "Como Terraces",
+      "address": "139 Alexandra Avenue, South Yarra",
+      "suburb": "South Yarra",
+      "status": "Under construction",
+      "image": "assets/img/projects/como.jpg",
+      "description": [
+        "A signature development by Cbus Property and Sterling Global. Located in the exclusive Como Hill precinct of South Yarra, Como Terraces is destined to become an architectural landmark, with residences defined by generous proportions, abundant light and understated refinement. This boutique collection of extraordinary single-level residences offers exclusive living, in the heart of South Yarra.",
+        "Each residence within the Como Terraces is individually designed in a sophisticated palette of neutral tones, with expansive balconies or terraces flowing gracefully from the light-filled interiors.",
+        "Residents at Como Terraces benefit from communal facilities and hotel-style services, creating a lifestyle of remarkable ease and comfort. The stylish and sumptuous residents’ lounge area and private dining room provide elegant settings for entertaining guests, while a dedicated concierge makes your living experience the epitome of convenience.",
+        "Renowned as Melbourne’s most liveable suburb, South Yarra blends lifestyle and amenity with an enduring legacy of sophistication. Set within this prestigious locale, Como Terraces offers a rare opportunity to embrace all that riverside living has to offer."
+      ],
+      "source": "https://www.jwc.com.au/project/como-terraces/"
+    },
+    {
+      "slug": "seafarers",
+      "name": "Seafarers",
+      "address": "731 Flinders Street, Docklands",
+      "suburb": "Docklands",
+      "status": "Under construction",
+      "image": "assets/img/projects/seafarers.jpg",
+      "description": [
+        "Construction underway by Icon Constructions. Move in second half of 2024.",
+        "Only a handful of two- and three-bedroom riverfront residences remain! This is the last opportunity to secure your dream home on Melbourne’s iconic Yarra River frontage.",
+        "And that’s not all; there is one riverfront penthouse available for an exclusive preview, presenting a once-in-a-lifetime opportunity to live in a tranquil haven crafted with meticulous care and elevated to a new era of luxury living.",
+        "Home to Melbourne’s first international hotel-branded residences, Seafarers Residences place the five-star amenity of Australia’s first 1 Hotel at your doorstep.",
+        "Heralding a new era of luxury living, Seafarers offers a limited collection of 113 Nonda Katsalidis designed residences, centred on an inspired reimagining of the heritage-protected Goods Shed No5.",
+        "Seafarers’ residents will enjoy unlimited access to all of 1 Hotel Melbourne’s unique amenities and five-star services, including:",
+        "– Private dining rooms with chef catered dinners – Housekeeping and personal shopping – In home room service and wellness treatments – 24-hour concierge and valet parking – Botanical care and maintenance services – Pool, gym, sauna and spa – Pet care and walking.",
+        "Call Seafarers home and you’ll also have access to a number of exclusive, resident-only amenities, including:",
+        "– A rooftop garden with barbeque overlooking the Yarra River – Private dining rooms – Library and lounge areas.",
+        "Light-filled, spacious and impeccably crafted, they combine sweeping cityscapes, park views and spectacular sunsets, with the relaxed ambience that only a riverside address can offer."
+      ],
+      "source": "https://www.jwc.com.au/project/seafarers/"
+    },
+    {
+      "slug": "sapphire-by-the-gardens",
+      "name": "Sapphire by the Gardens",
+      "address": "63 La Trobe Street, Melbourne",
+      "suburb": "Melbourne",
+      "status": "",
+      "image": "assets/img/projects/sapphire.jpg",
+      "description": [
+        "This is your opportunity to live in Melbourne’s most exclusive address, enjoying premium amenities, a prestigious location, and the grandeur of park front living, with unparalleled views across the UNESCO World Heritage-Listed Carlton Gardens and adjoining Australia’s flagship Shangri-La hotel.",
+        "A wealth of world class amenity awaits, including an eclectic mix of high-end dining, a majestic grand ball room and state of the art health and wellness facilities. This will be Melbourne’s most prestigious 5-Star Luxury Hotel – a worthy neighbour to the spectacular residential tower.",
+        "Conceived by two of Australia’s leading architectural practices and delivered by one of the region’s most respected international property developers, Sapphire by the Gardens residences represent the epitome of modern within a statement of architectural artistry, set to change the face of Melbourne’s CBD."
+      ],
+      "source": "https://www.jwc.com.au/project/sapphire-by-the-gardens/"
+    },
+    {
+      "slug": "aspire-melbourne",
+      "name": "Aspire",
+      "address": "299 King Street, Melbourne",
+      "suburb": "Melbourne",
+      "status": "Under construction",
+      "image": "assets/img/projects/aspire.jpg",
+      "description": [
+        "An elegantly curved tower soars above Flagstaff Gardens— a sculptural new landmark that evokes both a golden epochof the past, and an exhilarating new chapter. The amenity at Aspire Melbourne is unsurpassed. Across multiple levels, an array of beautifully appointed spaces can be enjoyed for exercise and recreation, while private entertainment areas can be booked. Whether residents are looking to spend time with family and friends, or seeking a quiet haven for relaxation, Aspire Melbourne has the perfect place. Aspire Melbourne is positioned at the heart of Australia’s most vibrant city, where the unrivalled entertainment and culture of Melbourne offer an exciting and sophisticated playground day and night."
+      ],
+      "source": "https://www.jwc.com.au/project/aspire-melbourne/"
+    },
+    {
+      "slug": "the-lansell-toorak",
+      "name": "The Lansell",
+      "address": "16 Lansell Road, Toorak",
+      "suburb": "Toorak",
+      "status": "",
+      "image": "assets/img/projects/lansell.jpg",
+      "description": [
+        "The Lansell, is situated within one of the most exclusive residential neighbourhoods of Melbourne where beautiful homes grace quiet and wide, treelined streets.",
+        "The large site on which The Lansell sits is truly a jewel. Rising gently from the street, the site provides commanding views of the Melbourne city skyline and the tranquil and lush gardens of this exclusive area and its surrounds.",
+        "A team of award-winning professionals have been gathered by developer SHC Group to conceive a collection of exclusive homes which intends to establish a new benchmark of luxury living in Melbourne.",
+        "The team includes K2LD Architects who have designed a number of award-winning homes in Melbourne and Singapore, and Jack Merlo; renowned landscape architect of many prestigious gardens in the local area.",
+        "Together they have collaborated to bring this development to life, alongside consultants, specialists and premium suppliers such as Hansgrohe and Gaggenau in aspiration to create a truly timeless project."
+      ],
+      "source": "https://www.jwc.com.au/project/the-lansell-toorak/"
+    }
+  ]
+}

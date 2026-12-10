@@ -585,3 +585,121 @@ form[aria-busy="true"] button[type="submit"] { opacity: .6; pointer-events: none
   .filter-count { margin-left: 0; flex: 1 1 100%; }
   .view-all { left: 10px; bottom: auto; top: 10px; }
 }
+
+/* ==========================================================
+   Added for the functional specification of 10 Dec 2026 (3):
+   data-rendered cards, testimonial carousel, FAQ accordion,
+   agent modal, advanced search, inspection times, floorplan,
+   map and the single property template (listing.html).
+   ========================================================== */
+.listing-caption { font-size: .78rem; color: var(--muted); }
+.listing-open { margin-top: 6px; font-size: .74rem; font-weight: 600; letter-spacing: .04em; color: var(--ink); }
+.listing-open::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--brass); margin-right: 8px; vertical-align: middle; }
+
+/* Advanced search */
+.filters-more { align-items: flex-end; gap: 14px 16px; margin-top: -18px; padding-top: 18px; border-top: 1px solid var(--line); }
+.filter-field { display: flex; flex-direction: column; gap: 6px; }
+.filter-field label { font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--muted); }
+.filter-field input, .filter-field select { border: 1px solid var(--line); background: #fff; padding: 10px 12px; min-height: 44px; width: 150px; font-size: .86rem; color: var(--ink); font-family: inherit; }
+.filter-field input:focus, .filter-field select:focus { outline: 2px solid var(--brass); outline-offset: 1px; }
+.filter-reset { background: none; border: 0; border-bottom: 1px solid var(--line); padding: 12px 0; min-height: 44px; font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; color: var(--muted); cursor: pointer; }
+.filter-reset:hover { color: var(--ink); border-color: var(--ink); }
+.filter-count { margin-left: auto; padding: 12px 0; font-size: .84rem; color: var(--muted); }
+
+/* Testimonial carousel */
+.carousel { max-width: 900px; margin: 0 auto; }
+.carousel-stage { display: grid; }
+.carousel-slide { grid-area: 1 / 1; margin: 0; opacity: 0; visibility: hidden; transition: opacity .8s var(--ease), visibility 0s linear .8s; }
+.carousel-slide.active { opacity: 1; visibility: visible; transition: opacity .8s var(--ease); }
+.carousel-nav { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 36px; }
+.carousel-btn { width: 44px; height: 44px; background: none; border: 1px solid rgba(255,255,255,.35); color: #fff; font-size: 1rem; cursor: pointer; transition: all .3s var(--ease); }
+.carousel-btn:hover { background: var(--brass); border-color: var(--brass); color: var(--ink); }
+.carousel-dots { display: flex; gap: 4px; }
+.carousel-dot { width: 28px; height: 44px; background: none; border: 0; padding: 0; cursor: pointer; position: relative; }
+.carousel-dot::after { content: ""; position: absolute; left: 4px; right: 4px; top: 50%; height: 2px; background: rgba(255,255,255,.35); transition: background .3s; }
+.carousel-dot.active::after { background: var(--brass-light); }
+@media (prefers-reduced-motion: reduce) { .carousel-slide, .carousel-slide.active { transition: none; } }
+
+/* FAQ accordion */
+.faq { border-top: 1px solid var(--ink); max-width: 900px; }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-item h3 { margin: 0; }
+.faq-q { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; background: none; border: 0; padding: 24px 0; text-align: left; cursor: pointer; font-family: var(--serif); font-weight: 400; font-size: 1.3rem; line-height: 1.3; color: var(--ink); }
+.faq-q:hover { color: var(--brass-deep); }
+.faq-icon { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-icon::before, .faq-icon::after { content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 2px; background: currentColor; transition: transform .35s var(--ease); }
+.faq-icon::after { transform: rotate(90deg); }
+.faq-q[aria-expanded="true"] .faq-icon::after { transform: rotate(0deg); }
+.faq-a { max-height: 0; overflow: hidden; transition: max-height .4s var(--ease); }
+.faq-a-inner { padding: 0 40px 26px 0; color: #3d484a; max-width: 68ch; }
+
+/* Agent profile modal */
+.person[data-person] { cursor: pointer; }
+.person-open { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; text-align: left; }
+.person-open:hover { color: var(--brass-deep); }
+body.modal-open { overflow: hidden; }
+.jwc-modal { position: fixed; inset: 0; z-index: 250; display: none; align-items: center; justify-content: center; padding: 24px; background: rgba(8,16,32,.72); }
+.jwc-modal.open { display: flex; }
+.jwc-modal-box { position: relative; background: var(--paper); width: min(900px, 100%); max-height: calc(100vh - 48px); overflow: auto; padding: 44px; outline: none; }
+.jwc-modal-close { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; background: none; border: 1px solid var(--line); font-size: 1.3rem; color: var(--ink); cursor: pointer; }
+.jwc-modal-close:hover { background: var(--ink); color: #fff; }
+.person-modal { display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: start; }
+.person-modal-photo img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; background: var(--paper-3); }
+.person-modal-text .eyebrow { color: var(--brass-deep); margin-bottom: 10px; }
+.person-modal-text h2 { font-family: var(--serif); font-weight: 400; font-size: 2.2rem; line-height: 1.1; }
+.person-modal-contact { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0 24px; }
+.person-modal-contact .btn { text-transform: none; letter-spacing: 0; font-size: .84rem; }
+.person-more { margin-top: 18px; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+.person-more a { border-bottom: 1px solid var(--brass); padding-bottom: 4px; }
+
+/* Property template */
+.gallery .lead { padding: 0; border: 0; cursor: zoom-in; }
+.gallery.single { grid-template-columns: 1fr; grid-template-rows: 1fr; aspect-ratio: 16 / 8; }
+.gallery.single .lead { grid-row: auto; }
+.prop-facts.meta { display: flex; }
+.prop-facts svg { width: 18px; height: 18px; stroke: var(--muted); fill: none; stroke-width: 1.5; vertical-align: -3px; margin-right: 4px; }
+.prop-sub { font-size: 1.35rem !important; margin: 30px 0 14px !important; }
+.feature-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+.feature-list li { padding: 12px 0; border-bottom: 1px solid var(--line); color: #3d484a; font-size: .92rem; }
+.inspect-times { margin-top: 40px; background: var(--paper-2); padding: 28px 30px; }
+.inspect-times h2 { font-size: 1.35rem; margin-bottom: 14px; }
+.inspect-times ul { list-style: none; margin: 0 0 20px; padding: 0; }
+.inspect-times li { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .94rem; }
+.inspect-times li span { color: var(--muted); }
+.plan-thumb { display: block; position: relative; width: 100%; max-width: 420px; padding: 0; border: 1px solid var(--line); background: #fff; cursor: zoom-in; }
+.plan-thumb img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border: 0; }
+.plan-thumb span { position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 8px; background: var(--ink); color: #fff; padding: 10px 14px; font-size: .64rem; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+.plan-thumb svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 1.5; }
+.viewer.plan img { background: #fff; }
+.listing-map { height: 360px; border: 1px solid var(--line); background: var(--paper-3); z-index: 0; }
+.agent .who { display: flex; flex-direction: column; }
+.agent-mail { font-size: .78rem; color: var(--muted); word-break: break-all; }
+.agent-mail:hover { color: var(--brass-deep); }
+.notfound { padding-bottom: 110px; min-height: 50vh; }
+.notfound h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2rem, 4vw, 3rem); margin: 12px 0 14px; }
+.notfound .eyebrow { color: var(--brass-deep); }
+.notfound .cta-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.detail-loading { color: var(--muted); }
+a.sold-item { display: block; transition: background .3s; }
+a.sold-item:hover b { color: var(--brass-deep); }
+
+@media (max-width: 880px) {
+  .filter-field { flex: 1 1 140px; }
+  .filter-field input, .filter-field select { width: 100%; }
+  .filter-count { margin-left: 0; flex: 1 1 100%; padding: 0; }
+  .person-modal { grid-template-columns: 1fr; gap: 24px; }
+  .person-modal-photo img { max-width: 240px; }
+  .jwc-modal-box { padding: 56px 22px 28px; }
+  .feature-list { grid-template-columns: 1fr; }
+  .gallery .lead { grid-column: 1 / -1; }
+}
+@media (max-width: 620px) {
+  .faq-q { font-size: 1.12rem; padding: 20px 0; }
+  .faq-a-inner { padding-right: 0; }
+  .listing-map { height: 300px; }
+  .inspect-times { padding: 22px 18px; }
+}
+
+/* Fix: at 360px the three "pillars" on the home page ran 13px past the screen edge (also on main) */
+.split > *, .prop-layout > *, .agent-layout > *, .pillars > * { min-width: 0; }
+@media (max-width: 420px) { .pillars { grid-template-columns: 1fr; gap: 18px; } }

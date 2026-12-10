@@ -25,6 +25,7 @@
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="../buy.html">Buy</a>
+      <a href="../sold.html">Sold</a>
       <a href="../lease.html">Lease</a>
       <a href="../sell.html">Sell</a>
       <a href="../projects.html">Projects</a>
@@ -55,51 +56,12 @@
 <section class="section section-cream">
   <div class="container">
     <div class="section-head"><div><span class="eyebrow">On the market</span><h2>Michelle's current listings.</h2></div><a class="btn btn-outline" href="../buy.html">All properties</a></div>
-    <div class="listing-grid">
-      <article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1438008.html"><img src="../assets/img/listings/sale-1438008.jpg" alt="202/2 Tweed Street, Hawthorn" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$600,000 - $630,000</p>
-          <h3><a href="../properties/sale-1438008.html">202/2 Tweed Street, Hawthorn</a></h3>
-          <div class="meta"><span>2 bed · 1 bath · 1 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1438008.html#enquire">Enquire</a><a href="../properties/sale-1438008.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1436813.html"><img src="../assets/img/listings/sale-1436813.jpg" alt="2504/18 Claremont Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$1,400,000 - $1,450,000</p>
-          <h3><a href="../properties/sale-1436813.html">2504/18 Claremont Street, South Yarra</a></h3>
-          <div class="meta"><span>3 bed · 2 bath · 2 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1436813.html#enquire">Enquire</a><a href="../properties/sale-1436813.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1428926.html"><img src="../assets/img/listings/sale-1428926.jpg" alt="101/82 Walpole Street, Kew" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$2,500,000</p>
-          <h3><a href="../properties/sale-1428926.html">101/82 Walpole Street, Kew</a></h3>
-          <div class="meta"><span>3 bed · 2 bath · 2 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1428926.html#enquire">Enquire</a><a href="../properties/sale-1428926.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1423418.html"><img src="../assets/img/listings/sale-1423418.jpg" alt="102/48 Claremont Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$380,000</p>
-          <h3><a href="../properties/sale-1423418.html">102/48 Claremont Street, South Yarra</a></h3>
-          <div class="meta"><span>1 bed · 1 bath</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1423418.html#enquire">Enquire</a><a href="../properties/sale-1423418.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1402732.html"><img src="../assets/img/listings/sale-1402732.jpg" alt="2709/31 Abeckett Street, Melbourne" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$500,000 - $540,000</p>
-          <h3><a href="../properties/sale-1402732.html">2709/31 Abeckett Street, Melbourne</a></h3>
-          <div class="meta"><span>2 bed · 1 bath · 1 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1402732.html#enquire">Enquire</a><a href="../properties/sale-1402732.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-    </div>
+    <div class="listing-grid" data-render-listings="sales" data-agent="michelle" data-limit="9"></div>
+    <div class="listing-grid" data-render-listings="rentals" data-agent="michelle" data-limit="9" style="margin-top:40px"></div>
+    <noscript><p>See our <a href="../buy.html">properties for sale</a> and <a href="../lease.html">for lease</a>.</p></noscript>
   </div>
 </section>
+
 <section class="section section-paper" id="enquire">
   <div class="container">
     <div class="split" style="align-items:start">
@@ -161,6 +123,8 @@
     </div>
   </div>
 </footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/render.js"></script>
 <script src="../assets/js/main.js"></script>
 </body>
 </html>

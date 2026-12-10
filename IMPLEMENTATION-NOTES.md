@@ -1,0 +1,95 @@
+# Implementation notes — functional specification v1.0 (10 December 2026)
+
+Branch `spec-v1`, built on `design-holger` (which is built on `main`). Nothing here touches `main`.
+
+## Status of the nine features
+
+| # | Feature | Where | Status |
+|---|---|---|---|
+| 1 | Rotating testimonials | `index.html`, `renderTestimonials` | Built. 4 items, 6 s auto-advance, pauses on hover and focus, arrows, dots, arrow keys, `aria-live="polite"`, fade. |
+| 2 | FAQ accordion | `contact.html#faq`, `renderFaqs` | Built. 7 questions, one open at a time, real buttons with `aria-expanded`, height transition. |
+| 3 | Agent profiles | `team.html`, `renderTeam` | Built. Card opens a modal: photo, name, role, phone, email, bio. Focus is trapped, Esc and click-outside close, focus returns to the card. Without JavaScript the static cards remain. |
+| 4 | Sold listings | `sold.html` | Built. Renders `JWC.listings.sold`; empty data shows "Recently sold properties coming soon." "Sold" is in the header between Buy and Lease on every page, and in the footer. |
+| 5 | Property detail page | `listing.html?type=&id=`, `renderListingDetail` | Built. Back link, gallery with lightbox, headline, address, price, bed/bath/car icons, description, features, inspections, floorplan, map, agents, enquiry form with the address pre-filled, "Listing not found" state. Null fields hide their section. |
+| 6 | Advanced search | `buy.html`, `lease.html`, `main.js` | Built. Min/max price (two number inputs), bedrooms, bathrooms, property type; all combine with the category buttons and text search. Live count and empty state. |
+| 7 | Inspection times | cards and detail page | Built. Card shows the next open time; detail page lists all upcoming ones. Past dates are not shown. |
+| 8 | Floorplan and gallery | detail page | Built. All images in the lightbox; the floorplan is a labelled thumbnail that opens in the same lightbox. |
+| 9 | Map per listing | detail page | Built. Leaflet 1.9.4 from unpkg (with integrity hashes) and OpenStreetMap tiles, 360 px tall, marker and popup. Uses `lat`/`lng`; geocodes with Nominatim when they are null; hides the section if that fails. |
+
+## Data layer
+
+- `assets/js/data.js` defines `window.JWC` (`team`, `testimonials`, `faqs`, `listings.sales/rentals/sold`) and `JWC.ready`, a promise that resolves once the data is loaded.
+- **Cutover is one line:** set `config.endpoint` in `data.js` to the data endpoint URL. While it is empty the site loads `assets/data/mock.json`.
+- The endpoint must return `{ "team": [...], "listings": { "sales": [...], "rentals": [...], "sold": [...] } }` with items shaped as in section 4 of the specification. Testimonials and FAQs stay as arrays in `data.js`.
+- `assets/js/render.js` exposes `renderListings`, `renderTeam`, `renderTestimonials`, `renderFaqs`, `renderListingDetail`. Pages opt in with attributes: `data-render-listings="sales|rentals|sold"` (optional `data-ids`, `data-agent`, `data-suburb`, `data-limit`), `data-render-team`, `data-render-testimonials`, `data-render-faqs`, `data-listing-detail`.
+- Rendered cards carry the existing contract (`data-listing`, `data-address`, `data-category`, plus `data-id`, `data-price`, `data-beds`, `data-baths`, `data-type`). The filter code in `main.js` looks cards up each time it runs, so it works on rendered cards.
+- No API key, token or credential is in the repository. The site makes no call to Box+Dice.
+
+### Fields added to the contract (all optional)
+
+| Field | On | Why |
+|---|---|---|
+| `fullAddress` | listing | Address with state and postcode, for the enquiry subject and geocoding. |
+| `video`, `statementOfInformation` | listing | jwc.com.au shows "Video" and "Property Price Statement" buttons; mirrored as links. |
+| `landSize` | listing | Shown on jwc.com.au for land. |
+| `profileUrl`, `bioIsPlaceholder` | team | Link from the modal to the fuller agent page; flags placeholder bios. |
+
+## The mock fixture
+
+`assets/data/mock.json` was read from www.jwc.com.au on 10 December 2026:
+
+- **13 sales and 11 rentals**, not the "~6 and ~11" the specification expects; these are all the listings on jwc.com.au/search. One rental (507/8 Garden Street) is new since `main` was built and has no local image, so its `images[0]` is the listing system's own URL.
+- **239 sold results**, 161 with a published price. Sold items have one image, no description beyond the headline, no agents and no `soldDate` (the site's result cards do not show one).
+- `images[0]` is the local file in `assets/img/listings/`; further images and floorplans are URLs on `cdn.idashboard.com.au`, the source jwc.com.au itself uses.
+- `description` is the full advertising text from jwc.com.au, word for word. `features` holds the bullet lines where the advertisement has them.
+- `inspections` are the times published on 10 December and will go stale; the UI hides past dates.
+- `lat`/`lng` were looked up once with Nominatim. Two are street-level only (202/2 Tweed Street, Hawthorn; 709/518 Swanston Street, Carlton).
+- `category` follows the suburb-to-category mapping of the cards that were hardcoded on `main`.
+
+## Placeholders — replace before going live
+
+- **Testimonials 3 and 4** in `data.js` are marked placeholders (the specification asks for two).
+- **Bios** for Lynn Cheang, Eva Chow, Melinda Chong and Melinda Woo are placeholders. Jensen, Claudine, Michelle and Billy have their biographies as published on jwc.com.au.
+- **FAQ answers** were written for this site and should be read by JWC.
+
+## Decisions and deviations from the specification
+
+1. **Built on `design-holger`, as instructed, not on `main`.** That carries these departures from the specification's rules:
+   - *"Do not change the visual design"* (1.3, section 9): the dark palette is navy (`--ink: #0e1b33`), not `#111c21`; brass text on light backgrounds uses a deeper brass for contrast. Both are single commits on `design-holger` and can be reverted.
+   - *"Do not touch Formspree form field names/endpoints"* (section 9): endpoints and existing field names are unchanged, but every form has one added hidden field, `_gotcha` (Formspree's spam trap), and is submitted in the background with an on-page confirmation. The detail-page enquiry form also sends a hidden `property` field.
+   - *Pages beyond the specification:* `agents/`, `projects/`, `suburbs/`, listing-alert forms on buy and lease, the appraisal form and sold summary on the home page, canonical/share tags and structured data. These are static pages built by `tools/build_pages.py`; their listings and figures are drawn from `window.JWC` at run time.
+   - *"No build step"* (1.1): the site itself has none. `tools/build_pages.py` is an optional helper for the three sets of near-identical pages; its output is committed plain HTML.
+2. **Pushed to a branch, not `main`** (the specification says push to `main`), so the published preview is unchanged until this is reviewed.
+3. **Tuesday's per-listing pages (`properties/`) and the Google map are removed**, replaced by `listing.html` and Leaflet as the specification requires.
+4. **Card actions.** Cards keep the specified markup; the "Enquire" link goes to `listing.html?type=&id=#enquire`, and a second button, "Book inspection", opens the same page with the message pre-filled for an inspection.
+5. **Price filter:** two number inputs, the fallback the specification allows, so no slider library is loaded. A listing with no numeric price ("Expression of Interest") drops out once a price limit is set.
+6. **Lightbox:** a small custom one, so no gallery library is loaded. The only external library is Leaflet.
+7. **Nominatim User-Agent** (Feature 9): a browser does not let a page set `User-Agent`; requests go out with the browser's own User-Agent and Referer. With `lat`/`lng` in the data no geocoding request is made at all, which is the better arrangement for production.
+8. **Team ids:** two people share the first name Melinda, so the ids are `melinda` (Chong) and `melinda-woo`.
+9. **Data loading:** the specification describes both a `data.js` global and a fetched endpoint. `data.js` creates the global at once and fills it from the fetch; everything waits on `JWC.ready`. Pages must be served over HTTP (as with `python3 -m http.server`); opened as local files the fetch is blocked by the browser.
+10. **`sold.html` shows all 239 results** on one page with lazy-loaded images, and accepts `?suburb=` to start with a search.
+11. **Fix carried in:** at 360 px the three "pillars" on the home page ran 13 px past the screen edge on `main`; they now stack below 420 px.
+
+## For whoever builds the data endpoint
+
+The supplied Box+Dice reference (GraphQL, 226 pages) documents the queries and their arguments but not the fields of each type, so no field-by-field mapping is given here. The queries that correspond to the contract are:
+
+| Contract | Box+Dice query |
+|---|---|
+| `listings.sales`, `listings.sold` | `salesListings` / `salesListingSearch` (the `status` argument takes `SalesListingSearchStatusEnum`) |
+| `listings.rentals` | `rentalListings` / `rentalListingSearch` |
+| `images`, `floorplan` | `salesImages`, `rentalImages` (arguments `main`, `photo`, `floorplan`) |
+| `inspections` | `salesInspections`, `rentalInspections` (argument `inspectionDateGte`) |
+| `team`, `agents` | `consultants` / `consultantSearch` |
+| address, beds, baths, cars, type | `properties` / `property` |
+| `headline`, `description` | `advertisingCopies` |
+
+Collections are paged with `after` (cursor) and `limit` (default 100, maximum 1000) until `hasMore` is false. The reference also lists an `EnquiryCreate` mutation, which would let enquiries go straight into Box+Dice later; the forms stay on Formspree for now, as specified.
+
+## Verification
+
+Run over `python3 -m http.server`, in Chromium, with the map tiles, Leaflet CDN, listing-photo CDN, Nominatim and Formspree replaced by local stand-ins (the test machine cannot reach them, and no test email was sent to JWC):
+
+- All nine features exercised by script: carousel timing, arrows, dots, hover pause and keyboard; FAQ open/close by click and keyboard; modal content, focus trap, Esc, click-outside and focus return; Sold page with data, with a search, with `?suburb=`, and with empty data; filters singly and combined on buy and lease with count and empty state; detail page for a sale, a rental with no local photo, a sold result and an unknown id; lightbox with photos and floorplan; map by coordinates and by geocoding; enquiry form content and confirmation.
+- 16 pages at 360, 768 and 1240 px: no horizontal overflow and no script errors.
+- Not checked: the pages with the real photos, map tiles and Leaflet loaded from their own servers, and a real form submission.

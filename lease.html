@@ -23,6 +23,7 @@
     <a class="logo" href="index.html" aria-label="JWC Property Group home"><img src="assets/img/logo.png" alt="JWC Property Group"></a>
     <nav class="nav" aria-label="Primary">
       <a href="buy.html">Buy</a>
+      <a href="sold.html">Sold</a>
       <a href="lease.html" aria-current="page">Lease</a>
       <a href="sell.html">Sell</a>
       <a href="projects.html">Projects</a>
@@ -54,116 +55,25 @@
     <div id="rentals">
       <div class="section-head reveal"><div><span class="eyebrow">Available now</span><h2>Properties for lease.</h2></div></div>
       <div class="filters reveal">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="south-yarra">South Yarra</button>
-        <button class="filter-btn" data-filter="melbourne">Melbourne</button>
-        <button class="filter-btn" data-filter="inner-east">Inner east</button>
-        <button class="filter-btn" data-filter="other">Other</button>
-        <label class="select-box" for="filter-beds">Bedrooms <select id="filter-beds"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></label><label class="select-box" for="filter-price">Price up to <select id="filter-price"><option value="0">Any</option><option value="600">$600 a week</option><option value="800">$800 a week</option><option value="1000">$1,000 a week</option><option value="1500">$1,500 a week</option></select></label>
+        <button type="button" aria-pressed="true" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="south-yarra">South Yarra</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="melbourne">Melbourne</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="inner-east">Inner east</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="other">Other</button>
         <label class="search-box" for="listing-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg><input id="listing-search" type="search" placeholder="Search suburb or address" autocomplete="off"></label>
       </div>
-      <div class="listing-grid" data-listings>
-        <article class="listing reveal" data-listing data-beds="4" data-price="680" data-address="24 Almondberry Way, Williams Landing $680 per week" data-category="other">
-        <div class="listing-media"><a href="properties/rent-1438220.html"><img src="assets/img/listings/rent-1438220.jpg" alt="24 Almondberry Way, Williams Landing" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$680 per week</p>
-          <h3><a href="properties/rent-1438220.html">24 Almondberry Way, Williams Landing</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 4</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 2</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Spectacular family home</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1438220.html#enquire">Enquire</a><a href="properties/rent-1438220.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="1" data-price="625" data-address="1909/229 Toorak Road, South Yarra $625 per week" data-category="south-yarra">
-        <div class="listing-media"><a href="properties/rent-1438224.html"><img src="assets/img/listings/rent-1438224.jpg" alt="1909/229 Toorak Road, South Yarra" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$625 per week</p>
-          <h3><a href="properties/rent-1438224.html">1909/229 Toorak Road, South Yarra</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 1</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 1</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 1</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">The ultimate South Yarra lifestyle</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1438224.html#enquire">Enquire</a><a href="properties/rent-1438224.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="2" data-price="630" data-address="211/40 Burgundy Street, Heidelberg $630 per week" data-category="other">
-        <div class="listing-media"><a href="properties/rent-1438391.html"><img src="assets/img/listings/rent-1438391.jpg" alt="211/40 Burgundy Street, Heidelberg" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$630 per week</p>
-          <h3><a href="properties/rent-1438391.html">211/40 Burgundy Street, Heidelberg</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 1</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 1</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Entertainer's balcony, prime location</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1438391.html#enquire">Enquire</a><a href="properties/rent-1438391.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="5" data-price="1400" data-address="32 Parkville Avenue, Parkville $1,400 per week" data-category="other">
-        <div class="listing-media"><a href="properties/rent-1433985.html"><img src="assets/img/listings/rent-1433985.jpg" alt="32 Parkville Avenue, Parkville" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$1,400 per week</p>
-          <h3><a href="properties/rent-1433985.html">32 Parkville Avenue, Parkville</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 5</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 2</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Fully furnished family home</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1433985.html#enquire">Enquire</a><a href="properties/rent-1433985.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="3" data-price="1300" data-address="1208/119 A'Beckett Street, Melbourne $1,300 per week" data-category="melbourne">
-        <div class="listing-media"><a href="properties/rent-1434049.html"><img src="assets/img/listings/rent-1434049.jpg" alt="1208/119 A'Beckett Street, Melbourne" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$1,300 per week</p>
-          <h3><a href="properties/rent-1434049.html">1208/119 A'Beckett Street, Melbourne</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 3</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 1</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Three-bedroom city living, partly furnished</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1434049.html#enquire">Enquire</a><a href="properties/rent-1434049.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="2" data-price="720" data-address="502/150 Dudley Street, West Melbourne $720 per week" data-category="melbourne">
-        <div class="listing-media"><a href="properties/rent-1400115.html"><img src="assets/img/listings/rent-1400115.jpg" alt="502/150 Dudley Street, West Melbourne" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$720 per week</p>
-          <h3><a href="properties/rent-1400115.html">502/150 Dudley Street, West Melbourne</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 1</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 1</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Modern furnished apartment</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1400115.html#enquire">Enquire</a><a href="properties/rent-1400115.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="1" data-price="630" data-address="709/518 Swanston Street, Carlton $630 per week" data-category="other">
-        <div class="listing-media"><a href="properties/rent-1432184.html"><img src="assets/img/listings/rent-1432184.jpg" alt="709/518 Swanston Street, Carlton" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$630 per week</p>
-          <h3><a href="properties/rent-1432184.html">709/518 Swanston Street, Carlton</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 1</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 1</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Fully furnished designer apartment</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1432184.html#enquire">Enquire</a><a href="properties/rent-1432184.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="2" data-price="580" data-address="20/47-49 Robinson Road, Hawthorn $580 per week" data-category="inner-east">
-        <div class="listing-media"><a href="properties/rent-1431738.html"><img src="assets/img/listings/rent-1431738.jpg" alt="20/47-49 Robinson Road, Hawthorn" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$580 per week</p>
-          <h3><a href="properties/rent-1431738.html">20/47-49 Robinson Road, Hawthorn</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 1</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 2</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Premium position, partly furnished</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1431738.html#enquire">Enquire</a><a href="properties/rent-1431738.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="2" data-price="1850" data-address="1501/601 St Kilda Road, Melbourne $1,850 per week" data-category="melbourne">
-        <div class="listing-media"><a href="properties/rent-1428713.html"><img src="assets/img/listings/rent-1428713.jpg" alt="1501/601 St Kilda Road, Melbourne" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$1,850 per week</p>
-          <h3><a href="properties/rent-1428713.html">1501/601 St Kilda Road, Melbourne</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 2</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 16 2-6h10l2 6"/><path d="M4 16h16v3H4z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="16.5" cy="19" r="1.5"/></svg> 3</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">Entire-floor penthouse sky residence</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1428713.html#enquire">Enquire</a><a href="properties/rent-1428713.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <article class="listing reveal" data-listing data-beds="3" data-price="3000" data-address="303/243 Toorak Road, South Yarra $3,000 per week" data-category="south-yarra">
-        <div class="listing-media"><a href="properties/rent-1398259.html"><img src="assets/img/listings/rent-1398259.jpg" alt="303/243 Toorak Road, South Yarra" loading="lazy"></a><span class="listing-tag">For lease</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$3,000 per week</p>
-          <h3><a href="properties/rent-1398259.html">303/243 Toorak Road, South Yarra</a></h3>
-          <div class="meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18M6 10V7a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/></svg> 3</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3Z"/><path d="M6 12V6a2 2 0 0 1 4 0"/></svg> 2</span></div>
-          <div class="listing-foot"><span style="font-size:.78rem;color:var(--muted);max-width:70%">280sqm furnished duplex at Capitol Grand</span></div>
-          <div class="listing-actions"><a class="primary" href="properties/rent-1398259.html#enquire">Enquire</a><a href="properties/rent-1398259.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-        <p class="empty-state">No properties match that search. Try another suburb, or <a href="contact.html" style="text-decoration:underline">ask us directly</a>.</p>
+      <div class="filters filters-more reveal" role="group" aria-label="More filters">
+        <div class="filter-field"><label for="filter-price-min">Min price ($ per week)</label><input id="filter-price-min" type="number" inputmode="numeric" min="0" max="10000" step="50" placeholder="Any"></div>
+        <div class="filter-field"><label for="filter-price-max">Max price ($ per week)</label><input id="filter-price-max" type="number" inputmode="numeric" min="0" max="10000" step="50" placeholder="Any"></div>
+        <div class="filter-field"><label for="filter-beds">Bedrooms</label><select id="filter-beds"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></div>
+        <div class="filter-field"><label for="filter-baths">Bathrooms</label><select id="filter-baths"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option></select></div>
+        <div class="filter-field"><label for="filter-type">Property type</label><select id="filter-type"><option value="">Any</option><option value="house">House</option><option value="apartment">Apartment</option><option value="townhouse">Townhouse</option><option value="unit">Unit</option><option value="land">Land</option></select></div>
+        <button type="button" class="filter-reset" id="filter-reset">Clear filters</button>
+        <span class="filter-count" id="listing-count" role="status" aria-live="polite"></span>
+      </div>
+      <div class="listing-grid" data-listings data-render-listings="rentals" data-noun="rental|rentals">
+      <noscript><p>Our listings need JavaScript to display. Please call 03 9028 8592 or email info@jwc.com.au and we will send you what is available.</p></noscript>
+      <p class="empty-state">No properties match that search. Try another suburb, or <a href="contact.html" style="text-decoration:underline">ask us directly</a>.</p>
       </div>
     </div>
   </div>
@@ -249,6 +159,8 @@
     <div class="footer-bottom"><span>© <span data-year>2026</span> JWC Property Group Pty Ltd · ABN 19 616 974 086</span><span><a href="privacy.html">Privacy</a> · <a href="https://maps.google.com/?q=209+Toorak+Road+South+Yarra+VIC" target="_blank" rel="noopener">Find us</a></span></div>
   </div>
 </footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/render.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>

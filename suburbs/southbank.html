@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Selling in Southbank | Sold results and appraisals | JWC Property Group</title>
-  <meta name="description" content="9 JWC sales in Southbank, with published prices from $320,000 to $820,000. Request a free appraisal.">
+  <meta name="description" content="JWC Property Group sold results in Southbank, what is on the market now, and a free appraisal of your own property.">
   <link rel="canonical" href="https://xnddzwkf5s-del.github.io/jwc-property-group/suburbs/southbank.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Selling in Southbank | Sold results and appraisals | JWC Property Group">
-  <meta property="og:description" content="9 JWC sales in Southbank, with published prices from $320,000 to $820,000. Request a free appraisal.">
+  <meta property="og:description" content="JWC Property Group sold results in Southbank, what is on the market now, and a free appraisal of your own property.">
   <meta property="og:image" content="https://xnddzwkf5s-del.github.io/jwc-property-group/assets/img/sold.jpg">
   <link rel="icon" type="image/png" href="../assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,6 +25,7 @@
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="../buy.html">Buy</a>
+      <a href="../sold.html">Sold</a>
       <a href="../lease.html">Lease</a>
       <a href="../sell.html" aria-current="page">Sell</a>
       <a href="../projects.html">Projects</a>
@@ -51,8 +52,8 @@
     <div class="split" style="align-items:start">
       <div class="split-copy">
         <span class="eyebrow">Our record in Southbank</span>
-        <h2>9 sales in Southbank on our books.</h2>
-        <p>Of these, 7 have a published price, from $320,000 to $820,000. Each one is listed below, so you can see what homes like yours have achieved.</p>
+        <h2><span data-sold-stat="count" data-suburb="Southbank"></span> sales in Southbank on our books.</h2>
+        <p>Of these, <span data-sold-stat="priced" data-suburb="Southbank"></span> have a published price, from <span data-sold-stat="low" data-suburb="Southbank"></span> to <span data-sold-stat="high" data-suburb="Southbank"></span>. Recent results are listed below, so you can see what homes like yours have achieved.</p>
         <p>An appraisal from a local specialist puts a current figure on your own property, with the comparable sales behind it. It costs nothing and commits you to nothing.</p>
         <p style="font-size:.9rem">Other areas: <a href="south-yarra.html">South Yarra</a> &middot; <a href="melbourne.html">Melbourne</a> &middot; <a href="werribee.html">Werribee</a> &middot; <a href="ringwood.html">Ringwood</a></p>
       </div>
@@ -73,12 +74,17 @@
   </div>
 </section>
 
+<section class="section section-cream">
+  <div class="container">
+    <div class="section-head"><div><span class="eyebrow">For sale now</span><h2>On the market in Southbank.</h2></div><a class="btn btn-outline" href="../buy.html">All properties for sale</a></div>
+    <div class="listing-grid" data-render-listings="sales" data-suburb="Southbank" data-limit="6" data-hide-empty></div>
+  </div>
+</section>
+
 <section class="section section-paper" id="sold">
   <div class="container">
-    <div class="section-head"><div><span class="eyebrow">Sold in Southbank</span><h2>Results, not promises.</h2></div><p>Sale prices as published on jwc.com.au. Prices withheld at the vendor's request are marked.</p></div>
-    <div class="sold-grid">
-      <div class="sold-item"><span class="tag">Sold · Southbank</span><b>$630,000</b><strong>905/22 Dorcas Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b>$320,000</b><strong>705/250 City Road</strong><span class="meta">1 bed · 1 bath</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b>$620,000</b><strong>4210/45 Clarke Street</strong><span class="meta">2 bed · 2 bath</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b>$320,000</b><strong>2004/42-48 Balston Street</strong><span class="meta">1 bed · 1 bath</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b>$820,000</b><strong>805/83 Queens Bridge Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b>$618,000</b><strong>3006/118 Kavanagh Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b>$526,000</b><strong>208/152 STURT Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b class="withheld">Price withheld</b><strong>2102/135 City Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div><div class="sold-item"><span class="tag">Sold · Southbank</span><b class="withheld">Price withheld</b><strong>1805/70 Dorcas Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-    </div>
+    <div class="section-head"><div><span class="eyebrow">Sold in Southbank</span><h2>Results, not promises.</h2></div><p>Sale prices as published. Prices withheld at the vendor's request are not shown here.</p></div>
+    <div class="sold-grid" data-render-sold-summary data-suburb="Southbank" data-limit="24"></div>
     <div class="sold-cta">
       <p>See every Southbank result, or ask what yours would sell for.</p>
       <div class="cta-actions" style="margin:0"><a class="btn btn-outline" href="../sold.html?suburb=Southbank">All Southbank results</a><a class="btn btn-dark" href="#enquire">Request a free appraisal</a></div>
@@ -126,6 +132,8 @@
     </div>
   </div>
 </footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/render.js"></script>
 <script src="../assets/js/main.js"></script>
 </body>
 </html>

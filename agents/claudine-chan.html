@@ -25,6 +25,7 @@
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="../buy.html">Buy</a>
+      <a href="../sold.html">Sold</a>
       <a href="../lease.html">Lease</a>
       <a href="../sell.html">Sell</a>
       <a href="../projects.html">Projects</a>
@@ -55,51 +56,12 @@
 <section class="section section-cream">
   <div class="container">
     <div class="section-head"><div><span class="eyebrow">On the market</span><h2>Claudine's current listings.</h2></div><a class="btn btn-outline" href="../buy.html">All properties</a></div>
-    <div class="listing-grid">
-      <article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1437990.html"><img src="../assets/img/listings/sale-1437990.jpg" alt="1805/661 Chapel Street, South Yarra" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$500,000 - $550,000</p>
-          <h3><a href="../properties/sale-1437990.html">1805/661 Chapel Street, South Yarra</a></h3>
-          <div class="meta"><span>1 bed · 1 bath</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1437990.html#enquire">Enquire</a><a href="../properties/sale-1437990.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1427026.html"><img src="../assets/img/listings/sale-1427026.jpg" alt="2 Quarterdeck Road, Sandhurst" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$1,685,000</p>
-          <h3><a href="../properties/sale-1427026.html">2 Quarterdeck Road, Sandhurst</a></h3>
-          <div class="meta"><span>5 bed · 3 bath · 2 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1427026.html#enquire">Enquire</a><a href="../properties/sale-1427026.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1409088.html"><img src="../assets/img/listings/sale-1409088.jpg" alt="19 Barton Drive, Sandhurst" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$1,197,000 - $1,315,000</p>
-          <h3><a href="../properties/sale-1409088.html">19 Barton Drive, Sandhurst</a></h3>
-          <div class="meta"><span>5 bed · 2 bath · 3 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1409088.html#enquire">Enquire</a><a href="../properties/sale-1409088.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1391607.html"><img src="../assets/img/listings/sale-1391607.jpg" alt="2/215 Highfield Road, Camberwell" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">$1,850,000 - $2,000,000</p>
-          <h3><a href="../properties/sale-1391607.html">2/215 Highfield Road, Camberwell</a></h3>
-          <div class="meta"><span>4 bed · 3 bath · 2 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1391607.html#enquire">Enquire</a><a href="../properties/sale-1391607.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article><article class="listing">
-        <div class="listing-media"><a href="../properties/sale-1293964.html"><img src="../assets/img/listings/sale-1293964.jpg" alt="40 Station Street, Nunawading" loading="lazy"></a><span class="listing-tag">For sale</span></div>
-        <div class="listing-body">
-          <p class="listing-price">Expression of Interest! Plans &amp; Permits Approved!</p>
-          <h3><a href="../properties/sale-1293964.html">40 Station Street, Nunawading</a></h3>
-          <div class="meta"><span>3 bed · 2 bath · 1 car</span></div>
-          <div class="listing-actions"><a class="primary" href="../properties/sale-1293964.html#enquire">Enquire</a><a href="../properties/sale-1293964.html?intent=inspect#enquire">Book inspection</a></div>
-        </div>
-      </article>
-    </div>
+    <div class="listing-grid" data-render-listings="sales" data-agent="claudine" data-limit="9"></div>
+    <div class="listing-grid" data-render-listings="rentals" data-agent="claudine" data-limit="9" style="margin-top:40px"></div>
+    <noscript><p>See our <a href="../buy.html">properties for sale</a> and <a href="../lease.html">for lease</a>.</p></noscript>
   </div>
 </section>
+
 <section class="section section-paper" id="enquire">
   <div class="container">
     <div class="split" style="align-items:start">
@@ -161,6 +123,8 @@
     </div>
   </div>
 </footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/render.js"></script>
 <script src="../assets/js/main.js"></script>
 </body>
 </html>

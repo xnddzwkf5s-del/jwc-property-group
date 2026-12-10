@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sold results | JWC Property Group</title>
-  <meta name="description" content="239 properties sold by JWC Property Group across South Yarra and Melbourne, with published sale prices.">
+  <title>Sold | JWC Property Group</title>
+  <meta name="description" content="Properties recently sold by JWC Property Group across South Yarra and Melbourne.">
   <link rel="canonical" href="https://xnddzwkf5s-del.github.io/jwc-property-group/sold.html">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Sold results | JWC Property Group">
-  <meta property="og:description" content="239 properties sold by JWC Property Group across South Yarra and Melbourne, with published sale prices.">
-  <meta property="og:image" content="https://xnddzwkf5s-del.github.io/jwc-property-group/assets/img/sold.jpg">
+  <meta property="og:title" content="Sold | JWC Property Group">
+  <meta property="og:description" content="Properties recently sold by JWC Property Group across South Yarra and Melbourne.">
+  <meta property="og:image" content="https://xnddzwkf5s-del.github.io/jwc-property-group/assets/img/hero.jpg">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,13 +20,12 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header solid">
   <div class="header-inner">
-    <a class="logo" href="index.html" aria-label="JWC Property Group home">
-      <img src="assets/img/logo.png" alt="JWC Property Group">
-    </a>
+    <a class="logo" href="index.html" aria-label="JWC Property Group home"><img src="assets/img/logo.png" alt="JWC Property Group"></a>
     <nav class="nav" aria-label="Primary">
       <a href="buy.html">Buy</a>
+      <a href="sold.html" aria-current="page">Sold</a>
       <a href="lease.html">Lease</a>
-      <a href="sell.html" aria-current="page">Sell</a>
+      <a href="sell.html">Sell</a>
       <a href="projects.html">Projects</a>
       <a href="team.html">Our Story</a>
       <a href="contact.html">Contact</a>
@@ -35,314 +34,56 @@
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
-
 <main id="main">
 <section class="page-hero">
   <div class="bg"><img src="assets/img/sold.jpg" alt=""></div>
   <div class="page-hero-inner"><div class="container">
     <span class="eyebrow">Sold by JWC</span>
-    <h1>Sold results.</h1>
-    <p>239 sales, 161 with a published price. Prices withheld at the vendor's request are marked.</p>
+    <h1>Sold.</h1>
+    <p>Recent results across South Yarra, inner Melbourne and beyond. Prices withheld at the vendor\'s request are marked.</p>
   </div></div>
 </section>
 
 <section class="section section-paper">
   <div class="container">
-    <div class="filters">
-      <label class="select-box" for="sold-suburb">Suburb <select id="sold-suburb"><option value="">All suburbs</option><option value="Abbotsford">Abbotsford</option><option value="Bayswater">Bayswater</option><option value="Bayswater North">Bayswater North</option><option value="Bentleigh East">Bentleigh East</option><option value="Boronia">Boronia</option><option value="Brunswick">Brunswick</option><option value="Brunswick East">Brunswick East</option><option value="Brunswick West">Brunswick West</option><option value="Burwood East">Burwood East</option><option value="Camberwell">Camberwell</option><option value="Carlton">Carlton</option><option value="Carnegie">Carnegie</option><option value="Caulfield North">Caulfield North</option><option value="Chadstone">Chadstone</option><option value="Collingwood">Collingwood</option><option value="Craigieburn">Craigieburn</option><option value="Cranbourne">Cranbourne</option><option value="Doncaster East">Doncaster East</option><option value="Fawkner">Fawkner</option><option value="Footscray">Footscray</option><option value="Hawthorn">Hawthorn</option><option value="Hawthorn East">Hawthorn East</option><option value="Hoppers Crossing">Hoppers Crossing</option><option value="Ivanhoe">Ivanhoe</option><option value="Lysterfield">Lysterfield</option><option value="Mckinnon">Mckinnon</option><option value="Melbourne">Melbourne</option><option value="Mitcham">Mitcham</option><option value="Moonee Ponds">Moonee Ponds</option><option value="Mount Waverley">Mount Waverley</option><option value="Mulgrave">Mulgrave</option><option value="Oakleigh East">Oakleigh East</option><option value="Parkville">Parkville</option><option value="Point Cook">Point Cook</option><option value="Prahran">Prahran</option><option value="Preston">Preston</option><option value="Reservoir">Reservoir</option><option value="Richmond">Richmond</option><option value="Ringwood">Ringwood</option><option value="Rose Bay">Rose Bay</option><option value="Sandhurst">Sandhurst</option><option value="Seddon">Seddon</option><option value="South Melbourne">South Melbourne</option><option value="South Yarra">South Yarra</option><option value="Southbank">Southbank</option><option value="St Kilda">St Kilda</option><option value="Strathtulloh">Strathtulloh</option><option value="Templestowe Lower">Templestowe Lower</option><option value="Toorak">Toorak</option><option value="Wantirna South">Wantirna South</option><option value="Weir Views">Weir Views</option><option value="Werribee">Werribee</option><option value="Werribee South">Werribee South</option><option value="West Footscray">West Footscray</option><option value="Williams Landing">Williams Landing</option><option value="Windsor">Windsor</option></select></label>
-      <label class="check-box"><input type="checkbox" id="sold-priced"> Only sales with a published price</label>
-      <span class="filter-count" id="sold-count" role="status"></span>
+    <div class="filters reveal">
+        <button type="button" aria-pressed="true" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="south-yarra">South Yarra</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="inner-east">Inner east</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="melbourne">Melbourne</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="other">Other</button>
+        <label class="search-box" for="listing-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg><input id="listing-search" type="search" placeholder="Search suburb or address" autocomplete="off"></label>
+      </div>
+      <div class="filters filters-more reveal"><span class="filter-count" id="listing-count" role="status" aria-live="polite"></span></div>
+      <div class="listing-grid" data-listings data-render-listings="sold" data-noun="result|results">
+      <noscript><p>Our listings need JavaScript to display. Please call 03 9028 8592 or email info@jwc.com.au and we will send you what is available.</p></noscript>
+      <p class="empty-state" data-none="Recently sold properties coming soon.">No sold results match that search. Try another suburb or street.</p>
     </div>
-    <div class="sold-grid" data-sold-list>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$458,000</b><strong>520/8 Daly Street</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>504/31 Malcolm Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>921/35 Malcolm Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$435,000</b><strong>314/229 Toorak Road</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="1"><span class="tag">Sold · Southbank</span><b>$630,000</b><strong>905/22 Dorcas Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>407/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$500,000</b><strong>1806/661 Chapel Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="St Kilda" data-priced="1"><span class="tag">Sold · St Kilda</span><b>$580,000</b><strong>14/44 Waterloo Crescent</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="West Footscray" data-priced="0"><span class="tag">Sold · West Footscray</span><b class="withheld">Price withheld</b><strong>3/18-20 Blandford Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>302/539 St Kilda Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Carnegie" data-priced="1"><span class="tag">Sold · Carnegie</span><b>$400,000</b><strong>215/9 Morton Avenue</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$610,000</b><strong>1710/50 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>804/1 Almeida Crescent</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Abbotsford" data-priced="1"><span class="tag">Sold · Abbotsford</span><b>$618,000</b><strong>505A/609 Victoria Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$297,000</b><strong>1801/7 Yarra Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>2304/18 Claremont Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$705,000</b><strong>6 Horton Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Prahran" data-priced="1"><span class="tag">Sold · Prahran</span><b>$628,000</b><strong>808/31 Grattan Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$570,000</b><strong>1604/661 Chapel Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$575,000</b><strong>1511/229 Toorak Road</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="0"><span class="tag">Sold · Werribee</span><b class="withheld">Price withheld</b><strong>12 Chancery Road</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$1,200,000</b><strong>3609/318 Russell Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Hawthorn" data-priced="1"><span class="tag">Sold · Hawthorn</span><b>$635,000</b><strong>502/2 Golding Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>G09/61 MacKenzie Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$337,000</b><strong>4407/568 Collins Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$695,000</b><strong>1607/50 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1007/1 Almeida Crescent</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$880,000</b><strong>1303/1 Almeida Crescent</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>2404/18 Claremont Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Moonee Ponds" data-priced="1"><span class="tag">Sold · Moonee Ponds</span><b>$385,000</b><strong>718/40 Hall Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$538,000</b><strong>1206/661 Chapel Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$950,000</b><strong>5402/60 Abeckett Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$1,220,000</b><strong>77/418 St Kilda Road</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="1"><span class="tag">Sold · Southbank</span><b>$320,000</b><strong>705/250 City Road</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$350,000</b><strong>1018/35 Malcolm Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Parkville" data-priced="1"><span class="tag">Sold · Parkville</span><b>$415,000</b><strong>112/92 Cade Way</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$888,888</b><strong>610/243 Toorak Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$600,000</b><strong>1610/50 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$300,000</b><strong>602/238 Flinders Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Rose Bay" data-priced="1"><span class="tag">Sold · Rose Bay</span><b>$3,055,000</b><strong>1 Ryeland Court</strong><span class="meta">5 bed · 3 bath · 6 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Melbourne" data-priced="1"><span class="tag">Sold · South Melbourne</span><b>$699,000</b><strong>312/41-49 Bank Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Fawkner" data-priced="1"><span class="tag">Sold · Fawkner</span><b>$750,000</b><strong>2/83 Queens Parade</strong><span class="meta">3 bed · 1 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$445,000</b><strong>314/229 Toorak Road</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ivanhoe" data-priced="1"><span class="tag">Sold · Ivanhoe</span><b>$385,000</b><strong>G01/264 Waterdale Road</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$1,020,000</b><strong>173/418 St Kilda Road</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="1"><span class="tag">Sold · Ringwood</span><b>$1,171,000</b><strong>10 Frederic Drive</strong><span class="meta">5 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$2,005,000</b><strong>2302/18 Claremont Street</strong><span class="meta">3 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$310,000</b><strong>901/10 Claremont Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$610,000</b><strong>1703/229 Toorak Road</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Point Cook" data-priced="1"><span class="tag">Sold · Point Cook</span><b>$829,000</b><strong>5 Victorking Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$535,000</b><strong>205/9 Degraves Street</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,100,000</b><strong>2003/18 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Camberwell" data-priced="1"><span class="tag">Sold · Camberwell</span><b>$1,400,000</b><strong>101/890 Toorak Road</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Moonee Ponds" data-priced="1"><span class="tag">Sold · Moonee Ponds</span><b>$475,000</b><strong>307/40 Hall Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Footscray" data-priced="1"><span class="tag">Sold · Footscray</span><b>$465,000</b><strong>834/18 Albert Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Bayswater" data-priced="1"><span class="tag">Sold · Bayswater</span><b>$999,000</b><strong>64 Begonia Avenue</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$790,000</b><strong>4201/483 Swanston Street</strong><span class="meta">3 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Toorak" data-priced="1"><span class="tag">Sold · Toorak</span><b>$572,000</b><strong>13/2-4 Ruabon Road</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>2402/18 Claremont Street</strong><span class="meta">3 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Melbourne" data-priced="1"><span class="tag">Sold · South Melbourne</span><b>$935,000</b><strong>5/278 Kings Way</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$1,225,000</b><strong>225/418 St Kilda Road</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$532,000</b><strong>1106/661 Chapel Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$290,000</b><strong>704/10 Claremont Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Craigieburn" data-priced="1"><span class="tag">Sold · Craigieburn</span><b>$700,000</b><strong>36 Burniston Avenue</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$680,000</b><strong>17 Mansfield Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$525,000</b><strong>806/661 Chapel Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$400,000</b><strong>4/393 Toorak Road</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Brunswick West" data-priced="0"><span class="tag">Sold · Brunswick West</span><b class="withheld">Price withheld</b><strong>G11/12 Olive York Way</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,030,000</b><strong>2702/1 Almeida Crescent</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>2401/18 Claremont Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Burwood East" data-priced="1"><span class="tag">Sold · Burwood East</span><b>$2,467,500</b><strong>5 Inga Street</strong><span class="meta">5 bed · 5 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$337,500</b><strong>2210/35 Malcolm Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$655,000</b><strong>703/8 Daly Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$400,000</b><strong>1706/199 William Street</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$650,000</b><strong>Shop 8/360 St Kilda Road</strong><span class="meta"></span></div>
-      <div class="sold-item" data-sold data-suburb="Toorak" data-priced="1"><span class="tag">Sold · Toorak</span><b>$523,000</b><strong>1/2 Ruabon Road</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Point Cook" data-priced="1"><span class="tag">Sold · Point Cook</span><b>$710,000</b><strong>21 Grandview Avenue</strong><span class="meta">4 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Sandhurst" data-priced="1"><span class="tag">Sold · Sandhurst</span><b>$2,055,000</b><strong>28 Nagle Drive</strong><span class="meta">5 bed · 5 bath · 6 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Sandhurst" data-priced="1"><span class="tag">Sold · Sandhurst</span><b>$1,780,000</b><strong>2 Quarterdeck Road</strong><span class="meta">5 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>3206/464 Collins Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Carlton" data-priced="0"><span class="tag">Sold · Carlton</span><b class="withheld">Price withheld</b><strong>3015/555 Swanston Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="St Kilda" data-priced="1"><span class="tag">Sold · St Kilda</span><b>$3,590,000</b><strong>201/35 Marine Parade</strong><span class="meta">4 bed · 3 bath · 6 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Richmond" data-priced="0"><span class="tag">Sold · Richmond</span><b class="withheld">Price withheld</b><strong>4/15 Somerset Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,800,000</b><strong>2803/661 Chapel Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1403/42-48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>203/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1201/42-48 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Windsor" data-priced="1"><span class="tag">Sold · Windsor</span><b>$960,000</b><strong>9/8K High Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,408,880</b><strong>1401/1 Almeida Crescent</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1303/42-48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Prahran" data-priced="1"><span class="tag">Sold · Prahran</span><b>$715,000</b><strong>206/11 Hillingdon Place</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Mount Waverley" data-priced="1"><span class="tag">Sold · Mount Waverley</span><b>$1,505,000</b><strong>53 Carrol Grove</strong><span class="meta">4 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$420,000</b><strong>506/8 Daly Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1201/18 Claremont Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="1"><span class="tag">Sold · Southbank</span><b>$620,000</b><strong>4210/45 Clarke Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="1"><span class="tag">Sold · Southbank</span><b>$320,000</b><strong>2004/42-48 Balston Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>905/661 Chapel Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$510,000</b><strong>504/2 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$609,000</b><strong>1304/661 Chapel Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Bayswater" data-priced="0"><span class="tag">Sold · Bayswater</span><b class="withheld">Price withheld</b><strong>551 Mountain Highway</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$500,000</b><strong>1305/661 Chapel Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>404/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Williams Landing" data-priced="1"><span class="tag">Sold · Williams Landing</span><b>$920,000</b><strong>3 Flight Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Templestowe Lower" data-priced="1"><span class="tag">Sold · Templestowe Lower</span><b>$1,451,000</b><strong>202 Templestowe Road</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,300,000</b><strong>1103/661 Chapel Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$910,000</b><strong>612/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$540,000</b><strong>2004/661 Chapel Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,410,000</b><strong>8/225 Williams Road</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="1"><span class="tag">Sold · Southbank</span><b>$820,000</b><strong>805/83 Queens Bridge Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$392,500</b><strong>612/77 River Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$820,000</b><strong>1703/18 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$780,000</b><strong>1704/42-48 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Williams Landing" data-priced="1"><span class="tag">Sold · Williams Landing</span><b>$641,850</b><strong>3 Flight Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$747,235</b><strong>6 Leafy Road</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$680,000</b><strong>209/8 Garden Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1806/42-48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Bentleigh East" data-priced="1"><span class="tag">Sold · Bentleigh East</span><b>$1,680,000</b><strong>2/18 Molden Street</strong><span class="meta">4 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Bentleigh East" data-priced="0"><span class="tag">Sold · Bentleigh East</span><b class="withheld">Price withheld</b><strong>401/669 Centre Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1112/18 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Williams Landing" data-priced="1"><span class="tag">Sold · Williams Landing</span><b>$875,000</b><strong>32 Bronzewing Street</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Brunswick East" data-priced="0"><span class="tag">Sold · Brunswick East</span><b class="withheld">Price withheld</b><strong>1311/182 Edward Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$640,000</b><strong>26 Wicker Street</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Weir Views" data-priced="0"><span class="tag">Sold · Weir Views</span><b class="withheld">Price withheld</b><strong>24 Feathertop Avenue</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="1"><span class="tag">Sold · Southbank</span><b>$618,000</b><strong>3006/118 Kavanagh Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Wantirna South" data-priced="1"><span class="tag">Sold · Wantirna South</span><b>$525,000</b><strong>203C/408 Burwood Highway</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$551,980</b><strong>7 Cogar Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$480,700</b><strong>13 Mansfield Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$512,750</b><strong>7 Pimlico Place</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$525,450</b><strong>12 Wagner Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Williams Landing" data-priced="0"><span class="tag">Sold · Williams Landing</span><b class="withheld">Price withheld</b><strong>3 Flight Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,125,000</b><strong>705/661 Chapel Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Hawthorn East" data-priced="0"><span class="tag">Sold · Hawthorn East</span><b class="withheld">Price withheld</b><strong>B604/12 Albert Street</strong><span class="meta">2 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>2107/33 Mackenzie Street</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee South" data-priced="1"><span class="tag">Sold · Werribee South</span><b>$392,000</b><strong>3.33/33 Quay Boulevard</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Carlton" data-priced="0"><span class="tag">Sold · Carlton</span><b class="withheld">Price withheld</b><strong>711/613 Swanston Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>131-135 Little Bourke Street</strong><span class="meta"></span></div>
-      <div class="sold-item" data-sold data-suburb="Craigieburn" data-priced="0"><span class="tag">Sold · Craigieburn</span><b class="withheld">Price withheld</b><strong>550 Craigieburn Road</strong><span class="meta"></span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="1"><span class="tag">Sold · Southbank</span><b>$526,000</b><strong>208/152 STURT Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>705/661 Chapel Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,360,000</b><strong>703/661 Chapel Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$630,000</b><strong>1002/42-48 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>406/42-48 Claremont Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,350,000</b><strong>2304/18 Claremont Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>2404/18 Claremont Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1603/42-48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1803/42-48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1701/18 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$682,500</b><strong>202/8 Garden Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$580,000</b><strong>508/8 Garden Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1204/42-48 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$583,695</b><strong>5 Pandava Road</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>305/42-48 Claremont Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1310/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$1,300,000</b><strong>1103/42-48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>902/42-48 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="0"><span class="tag">Sold · Southbank</span><b class="withheld">Price withheld</b><strong>2102/135 City Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Southbank" data-priced="0"><span class="tag">Sold · Southbank</span><b class="withheld">Price withheld</b><strong>1805/70 Dorcas Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="St Kilda" data-priced="1"><span class="tag">Sold · St Kilda</span><b>$3,800,000</b><strong>201/35 Marine Parade</strong><span class="meta">4 bed · 4 bath · 6 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$508,750</b><strong>12 Chancery Road</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Werribee" data-priced="1"><span class="tag">Sold · Werribee</span><b>$492,100</b><strong>17 Mansfield Drive</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$3,100,000</b><strong>2602/18 Claremont Street</strong><span class="meta">3 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Melbourne" data-priced="1"><span class="tag">Sold · South Melbourne</span><b>$668,000</b><strong>58/63 Dorcas Street</strong><span class="meta">3 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>603/1 Almeida Crescent</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>507/681 Chapel Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$575,000</b><strong>106/8 Bond Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1005/42-48 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>906/42-48 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>210/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1412/18 Claremont Street</strong><span class="meta">2 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1610/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>905/42-48 Claremont Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1405/18 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>2103/42-48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$750,000</b><strong>205/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>601/42-48 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>505/42-48 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$480,000</b><strong>1605/42-48 Claremont Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1206/42-48 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1302/42-48 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>802/42-48 Claremont Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="0"><span class="tag">Sold · Ringwood</span><b class="withheld">Price withheld</b><strong>109A/1 Nelson Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Caulfield North" data-priced="1"><span class="tag">Sold · Caulfield North</span><b>$1,210,000</b><strong>12/3 Wilks Street</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Chadstone" data-priced="1"><span class="tag">Sold · Chadstone</span><b>$580,000</b><strong>A106/72-76 Batesford Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Chadstone" data-priced="0"><span class="tag">Sold · Chadstone</span><b class="withheld">Price withheld</b><strong>206/25 Collins Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Collingwood" data-priced="1"><span class="tag">Sold · Collingwood</span><b>$587,000</b><strong>215/3 Hoddle Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Cranbourne" data-priced="1"><span class="tag">Sold · Cranbourne</span><b>$746,000</b><strong>42 Phoenix Avenue</strong><span class="meta">5 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="1"><span class="tag">Sold · Ringwood</span><b>$355,000</b><strong>308B/1 Nelson Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Hoppers Crossing" data-priced="1"><span class="tag">Sold · Hoppers Crossing</span><b>$780,000</b><strong>10 Hagen Close</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="1"><span class="tag">Sold · Ringwood</span><b>$508,000</b><strong>406B/1 Nelson Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="0"><span class="tag">Sold · Ringwood</span><b class="withheld">Price withheld</b><strong>406B/1 Nelson Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="1"><span class="tag">Sold · Ringwood</span><b>$490,000</b><strong>406B/1 Nelson Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Seddon" data-priced="0"><span class="tag">Sold · Seddon</span><b class="withheld">Price withheld</b><strong>103/2 Alexander Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Doncaster East" data-priced="0"><span class="tag">Sold · Doncaster East</span><b class="withheld">Price withheld</b><strong>5/2 Zerbe Avenue</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Footscray" data-priced="1"><span class="tag">Sold · Footscray</span><b>$393,500</b><strong>1408/6 Joseph Road</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Hawthorn" data-priced="0"><span class="tag">Sold · Hawthorn</span><b class="withheld">Price withheld</b><strong>5/21 Lisson Grove</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Reservoir" data-priced="1"><span class="tag">Sold · Reservoir</span><b>$640,000</b><strong>3/29 Leamington Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Hawthorn" data-priced="1"><span class="tag">Sold · Hawthorn</span><b>$635,000</b><strong>508/81-83 Riversdale Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Hawthorn East" data-priced="1"><span class="tag">Sold · Hawthorn East</span><b>$756,000</b><strong>UGC07/33 Camberwell Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="1"><span class="tag">Sold · Ringwood</span><b>$540,000</b><strong>104B/1 Nelson Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Ringwood" data-priced="1"><span class="tag">Sold · Ringwood</span><b>$385,000</b><strong>504A/1 Nelson Street</strong><span class="meta">1 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Boronia" data-priced="0"><span class="tag">Sold · Boronia</span><b class="withheld">Price withheld</b><strong>6/24 Stonehaven Avenue</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$460,000</b><strong>3803/285 La Trobe Street</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$475,000</b><strong>2601/639 Lonsdale Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$1,825,000</b><strong>102/2 Slater Street</strong><span class="meta">2 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$2,505,680</b><strong>1501 &amp; 1502/601 St Kilda Road</strong><span class="meta">2 bed · 2 bath · 3 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>209/605 St Kilda Road</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Mount Waverley" data-priced="1"><span class="tag">Sold · Mount Waverley</span><b>$980,000</b><strong>1/53 Carrol Grove</strong><span class="meta">4 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>1220/199 William Street</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Preston" data-priced="0"><span class="tag">Sold · Preston</span><b class="withheld">Price withheld</b><strong>334 Plenty Road</strong><span class="meta"></span></div>
-      <div class="sold-item" data-sold data-suburb="Bayswater North" data-priced="1"><span class="tag">Sold · Bayswater North</span><b>$760,000</b><strong>21/320 Canterbury Road</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Carnegie" data-priced="1"><span class="tag">Sold · Carnegie</span><b>$565,000</b><strong>206/33 Jersey Parade</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Brunswick East" data-priced="1"><span class="tag">Sold · Brunswick East</span><b>$589,000</b><strong>510/240-250 Lygon Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$655,000</b><strong>2303/27 Therry Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Bayswater" data-priced="1"><span class="tag">Sold · Bayswater</span><b>$780,000</b><strong>8/1a Pine Road</strong><span class="meta">3 bed · 3 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Mitcham" data-priced="1"><span class="tag">Sold · Mitcham</span><b>$1,130,000</b><strong>3/463 Mitcham Road</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Mulgrave" data-priced="1"><span class="tag">Sold · Mulgrave</span><b>$980,000</b><strong>11 Jolimont Avenue</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Oakleigh East" data-priced="1"><span class="tag">Sold · Oakleigh East</span><b>$1,075,000</b><strong>2/12 Carmichael Road</strong><span class="meta">4 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Brunswick" data-priced="1"><span class="tag">Sold · Brunswick</span><b>$372,000</b><strong>518/288 Albert Street</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Brunswick East" data-priced="1"><span class="tag">Sold · Brunswick East</span><b>$585,000</b><strong>212/240-250 Lygon Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Burwood East" data-priced="0"><span class="tag">Sold · Burwood East</span><b class="withheld">Price withheld</b><strong>29 Jade Circuit</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$375,000</b><strong>1106/22 Coromandel Place</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Hoppers Crossing" data-priced="1"><span class="tag">Sold · Hoppers Crossing</span><b>$650,000</b><strong>3 Hagen Close</strong><span class="meta">3 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Lysterfield" data-priced="1"><span class="tag">Sold · Lysterfield</span><b>$1,560,000</b><strong>19 Oaktree Rise</strong><span class="meta">5 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Lysterfield" data-priced="1"><span class="tag">Sold · Lysterfield</span><b>$1,355,000</b><strong>12 Pendelton Place</strong><span class="meta">5 bed · 2 bath · 2 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Mckinnon" data-priced="1"><span class="tag">Sold · Mckinnon</span><b>$890,000</b><strong>3/75 Bent Street</strong><span class="meta">3 bed · 3 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Mckinnon" data-priced="1"><span class="tag">Sold · Mckinnon</span><b>$860,000</b><strong>5/75 Bent Street</strong><span class="meta">3 bed · 3 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$1,003,000</b><strong>1208/119 A&#x27;Beckett Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="1"><span class="tag">Sold · Melbourne</span><b>$590,000</b><strong>501/565 Flinders Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$770,000</b><strong>1506/48 Claremont Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Footscray" data-priced="1"><span class="tag">Sold · Footscray</span><b>$578,000</b><strong>11 Crown Street</strong><span class="meta">2 bed · 1 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="0"><span class="tag">Sold · South Yarra</span><b class="withheld">Price withheld</b><strong>1503/48 Claremont Street</strong><span class="meta">3 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$346,000</b><strong>504/229 Toorak Road</strong><span class="meta">1 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$2,500,000</b><strong>2002/48 Claremont Street</strong><span class="meta">3 bed · 3 bath · 3 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Brunswick East" data-priced="1"><span class="tag">Sold · Brunswick East</span><b>$585,000</b><strong>511/240-250 Lygon Street</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Parkville" data-priced="1"><span class="tag">Sold · Parkville</span><b>$506,000</b><strong>710/67 Galada Avenue</strong><span class="meta">2 bed · 2 bath · 1 car</span></div>
-      <div class="sold-item" data-sold data-suburb="Melbourne" data-priced="0"><span class="tag">Sold · Melbourne</span><b class="withheld">Price withheld</b><strong>1204/318 Russell Street</strong><span class="meta">2 bed · 1 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="South Yarra" data-priced="1"><span class="tag">Sold · South Yarra</span><b>$735,000</b><strong>1510/18 Claremont Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Carlton" data-priced="0"><span class="tag">Sold · Carlton</span><b class="withheld">Price withheld</b><strong>1607/551-555 Swanston Street</strong><span class="meta">2 bed · 2 bath</span></div>
-      <div class="sold-item" data-sold data-suburb="Strathtulloh" data-priced="0"><span class="tag">Sold · Strathtulloh</span><b class="withheld">Price withheld</b><strong>36 Westbourne Street</strong><span class="meta"></span></div>
-    </div>
-    <p class="empty-state" id="sold-empty">No results match that filter.</p>
-    <div class="sold-cta">
-      <p>Own something similar? See what it would sell for now.</p>
-      <a class="btn btn-dark" href="sell.html">Request a free appraisal</a>
-    </div>
-    <p style="margin-top:28px;font-size:.9rem;color:var(--muted)"><a href="suburbs/south-yarra.html">Selling in South Yarra</a> &middot; <a href="suburbs/melbourne.html">Selling in Melbourne</a> &middot; <a href="suburbs/werribee.html">Selling in Werribee</a> &middot; <a href="suburbs/southbank.html">Selling in Southbank</a> &middot; <a href="suburbs/ringwood.html">Selling in Ringwood</a></p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="bg"><img src="assets/img/hero.jpg" alt="" loading="lazy"></div>
+  <div class="container reveal">
+    <h2>Own something similar?</h2>
+    <p>See what it would sell for now. An appraisal costs nothing and commits you to nothing.</p>
+    <div class="cta-actions"><a class="btn btn-brass" href="sell.html">Request a free appraisal</a><a class="btn btn-outline-light" href="contact.html">Talk to us</a></div>
   </div>
 </section>
 </main>
-
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-brand">
-        <img src="assets/img/logo.png" alt="JWC Property Group">
-        <p>A boutique real estate agency in South Yarra — sales, leasing and property management, delivered with honesty and care.</p>
-      </div>
-      <div class="footer">
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="buy.html">Properties for sale</a></li>
-          <li><a href="lease.html">Properties for lease</a></li>
-          <li><a href="sold.html">Sold results</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="sell.html">Request an appraisal</a></li>
-        </ul>
-      </div>
-      <div class="footer">
-        <h4>Company</h4>
-        <ul>
-          <li><a href="team.html">Our story</a></li>
-          <li><a href="team.html#team">Our team</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy policy</a></li>
-        </ul>
-      </div>
-      <div class="footer footer-contact">
-        <h4>Visit</h4>
-        <p>Shop 1, 209 Toorak Road<br>South Yarra VIC 3141<br>
-        <a href="tel:0390288592">03 9028 8592</a><br>
-        <a href="mailto:info@jwc.com.au">info@jwc.com.au</a></p>
-      </div>
+      <div class="footer-brand"><img src="assets/img/logo.png" alt="JWC Property Group"><p>A boutique real estate agency in South Yarra — sales, leasing and property management, delivered with honesty and care.</p></div>
+      <div class="footer"><h4>Explore</h4><ul><li><a href="buy.html">Properties for sale</a></li><li><a href="lease.html">Properties for lease</a></li><li><a href="sold.html">Sold results</a></li><li><a href="projects.html">Projects</a></li><li><a href="sell.html">Request an appraisal</a></li></ul></div>
+      <div class="footer"><h4>Company</h4><ul><li><a href="team.html">Our story</a></li><li><a href="team.html#team">Our team</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy policy</a></li></ul></div>
+      <div class="footer footer-contact"><h4>Visit</h4><p>Shop 1, 209 Toorak Road<br>South Yarra VIC 3141<br><a href="tel:0390288592">03 9028 8592</a><br><a href="mailto:info@jwc.com.au">info@jwc.com.au</a></p></div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span data-year>2026</span> JWC Property Group Pty Ltd · ABN 19 616 974 086</span>
-      <span><a href="privacy.html">Privacy</a> · <a href="https://maps.google.com/?q=209+Toorak+Road+South+Yarra+VIC" target="_blank" rel="noopener">Find us</a></span>
-    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> JWC Property Group Pty Ltd · ABN 19 616 974 086</span><span><a href="privacy.html">Privacy</a> · <a href="https://maps.google.com/?q=209+Toorak+Road+South+Yarra+VIC" target="_blank" rel="noopener">Find us</a></span></div>
   </div>
 </footer>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/render.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
