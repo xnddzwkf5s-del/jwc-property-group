@@ -248,10 +248,13 @@
       if (ev.key === 'ArrowLeft') { go(at - 1); start(); }
       if (ev.key === 'ArrowRight') { go(at + 1); start(); }
     });
-    container.addEventListener('mouseenter', function () { paused = true; stop(); });
-    container.addEventListener('mouseleave', function () { paused = false; start(); });
-    container.addEventListener('focusin', function () { paused = true; stop(); });
-    container.addEventListener('focusout', function () { paused = false; start(); });
+    /* Paused while the pointer is over it or keyboard focus is inside it; resumes only when both have left */
+    var hovered = false, focused = false;
+    function sync() { paused = hovered || focused; if (paused) stop(); else start(); }
+    container.addEventListener('mouseenter', function () { hovered = true; sync(); });
+    container.addEventListener('mouseleave', function () { hovered = false; sync(); });
+    container.addEventListener('focusin', function () { focused = true; sync(); });
+    container.addEventListener('focusout', function (ev) { focused = container.contains(ev.relatedTarget); sync(); });
     start();
   }
 

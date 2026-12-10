@@ -703,3 +703,6 @@ a.sold-item:hover b { color: var(--brass-deep); }
 /* Fix: at 360px the three "pillars" on the home page ran 13px past the screen edge (also on main) */
 .split > *, .prop-layout > *, .agent-layout > *, .pillars > * { min-width: 0; }
 @media (max-width: 420px) { .pillars { grid-template-columns: 1fr; gap: 18px; } }
+/* Form fields may shrink with their column, so a two-column form never pushes past its card */
+.form-grid > * { min-width: 0; }
+.field input, .field select, .field textarea { min-width: 0; max-width: 100%; }

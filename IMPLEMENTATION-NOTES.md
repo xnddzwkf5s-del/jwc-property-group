@@ -6,7 +6,7 @@ Branch `spec-v1`, built on `design-holger` (which is built on `main`). Nothing h
 
 | # | Feature | Where | Status |
 |---|---|---|---|
-| 1 | Rotating testimonials | `index.html`, `renderTestimonials` | Built. 4 items, 6 s auto-advance, pauses on hover and focus, arrows, dots, arrow keys, `aria-live="polite"`, fade. |
+| 1 | Rotating testimonials | `index.html`, `renderTestimonials` | Built. 4 items, 6 s auto-advance, pauses while the pointer is over it or focus is inside it, arrows, dots, arrow keys, `aria-live="polite"`, fade. |
 | 2 | FAQ accordion | `contact.html#faq`, `renderFaqs` | Built. 7 questions, one open at a time, real buttons with `aria-expanded`, height transition. |
 | 3 | Agent profiles | `team.html`, `renderTeam` | Built. Card opens a modal: photo, name, role, phone, email, bio. Focus is trapped, Esc and click-outside close, focus returns to the card. Without JavaScript the static cards remain. |
 | 4 | Sold listings | `sold.html` | Built. Renders `JWC.listings.sold`; empty data shows "Recently sold properties coming soon." "Sold" is in the header between Buy and Lease on every page, and in the footer. |
