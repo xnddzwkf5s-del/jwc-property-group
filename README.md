@@ -101,6 +101,9 @@ assets/img/         Photography, logo, team
 assets/img/listings/ Property images
 listing.html        Property page: one template for every listing
 sold.html           Sold results
+inspections.html    Open-for-inspection times, drawn from the data
+currently-renting.html  Tenant information and the maintenance request form
+rental-provider.html    Property management page for rental providers
 assets/data/mock.json  Development data (same shape as the live endpoint)
 assets/js/data.js   window.JWC: data source, testimonials, FAQs
 assets/js/render.js Renders cards, team, carousel, FAQ, property page
@@ -120,7 +123,7 @@ Any commit to `main` is published automatically by GitHub Pages (branch `main`, 
 
 Every form is sent in the background and confirms on the page ("Thank you. …"); if that fails the visitor sees an error with the office number and their entries are kept. Each form has a hidden `_gotcha` field, which Formspree uses to discard submissions from bots. Formspree's free plan allows 50 submissions a month across all forms, so check which plan the account is on.
 
-Forms post to Formspree (`https://formspree.io/f/xjgaeynz`) — the same endpoint used by the previous JWC site. Submissions arrive by email. If a new Formspree form is created later, update the `action` attribute in `sell.html`, `contact.html`, the appraisal form in `index.html`, `FORM` in `assets/js/render.js`, and `FORM` in `tools/build_pages.py` (then rebuild).
+Forms post to Formspree (`https://formspree.io/f/xjgaeynz`) — the same endpoint used by the previous JWC site. Submissions arrive by email. If a new Formspree form is created later, update the `action` attribute in `sell.html`, `contact.html`, the appraisal form in `index.html`, the maintenance form in `currently-renting.html`, `FORM` in `assets/js/render.js`, and `FORM` in `tools/build_pages.py` (then rebuild).
 
 ## Domain cutover (later step)
 

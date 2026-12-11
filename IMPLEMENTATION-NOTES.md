@@ -93,3 +93,19 @@ Run over `python3 -m http.server`, in Chromium, with the map tiles, Leaflet CDN,
 - All nine features exercised by script: carousel timing, arrows, dots, hover pause and keyboard; FAQ open/close by click and keyboard; modal content, focus trap, Esc, click-outside and focus return; Sold page with data, with a search, with `?suburb=`, and with empty data; filters singly and combined on buy and lease with count and empty state; detail page for a sale, a rental with no local photo, a sold result and an unknown id; lightbox with photos and floorplan; map by coordinates and by geocoding; enquiry form content and confirmation.
 - 16 pages at 360, 768 and 1240 px: no horizontal overflow and no script errors.
 - Not checked: the pages with the real photos, map tiles and Leaflet loaded from their own servers, and a real form submission.
+
+## Addendum, 11 December 2026: three pages from jwc.com.au (branch `pages-v1`)
+
+Built from `main` at `dc28a10`, in reply to the follow-up of 11 December. Content was read from the live pages on 11 December 2026 and is reproduced as published; only headings are restyled to match the rest of the site.
+
+| Page | Mirrors | Notes |
+|---|---|---|
+| `inspections.html` | jwc.com.au/inspections/ | Every upcoming open home for sale and for lease, grouped by day, soonest first, each linking to `listing.html`. Drawn by `renderInspections` in `render.js` from the same `inspections` arrays the cards and property page use (`data-render-inspections`). Buttons show all, for sale or for lease. With no upcoming times it reads "No open inspections are scheduled at the moment." |
+| `currently-renting.html` | jwc.com.au/currently-renting/ | Non-urgent repairs text, the maintenance request form, the urgent repairs contacts (six trades, phone numbers as links) and the list of what counts as urgent. |
+| `rental-provider.html` | jwc.com.au/rental-provider/ | "Why choose JWC to manage your investment?", the five services, "Request an appraisal" (to `sell.html?type=lease`) and the Rental Provider Portal link (id.propertyme.com, as on the live site). |
+
+- **Maintenance form.** Same Formspree endpoint and conventions as the other forms. Fields match the live form: `first_name`, `last_name`, `email`, `phone`, `property_address`, `message`, plus `_subject` ("JWC website — maintenance request") and the `_gotcha` spam trap. On the live site the form is for non-urgent repairs and urgent repairs are handled by the phone list; this is reproduced, so the form has no urgency selector.
+- **Navigation.** The live header does not list these pages; its footer does ("Open for inspection", "Lease my property", "Current renters"). The same three links are added to the footer of every page, including the generated agent, project and suburb pages. The Lease page's "Currently renting" and "Rental provider" cards and its maintenance button now lead to the new pages, and the Buy page has an "Open for inspection" link. The two summary sections on the Lease page are kept.
+- **Confirmation text.** `main.js` accepts `data-thanks-only` on a form, which shows the form's own `data-thanks` text without the general "for anything urgent, call the office" line. The maintenance form uses it to point to the urgent repair contacts instead.
+- **Not changed.** `suburbs/`, `agents/` and the listing-alert forms are as they were on `main`; only their footers gained the three links.
+- **Checked.** By script in Chromium with stand-ins for outside servers: 28 inspection rows match the data, order and day grouping, the three buttons, the link to the property page, the empty state; maintenance form validation, posted fields and confirmation; the provider page's links; footer links on all 30 pages; no sideways scrolling at 360, 768 and 1240 pixels; no script errors. Not checked: a real form submission (it would email JWC) and the pages with photos served from the listing system.

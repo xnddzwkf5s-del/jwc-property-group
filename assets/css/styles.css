@@ -706,3 +706,52 @@ a.sold-item:hover b { color: var(--brass-deep); }
 /* Form fields may shrink with their column, so a two-column form never pushes past its card */
 .form-grid > * { min-width: 0; }
 .field input, .field select, .field textarea { min-width: 0; max-width: 100%; }
+
+/* ==========================================================================
+   Added 11 Dec 2026: inspections, currently-renting and rental-provider pages
+   ========================================================================== */
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.form-lead { color: var(--muted); font-size: .9rem; margin: -6px 0 22px; }
+.lead-copy { color: var(--muted); max-width: 820px; margin-bottom: 44px; }
+
+/* inspections list */
+.insp-day { margin-bottom: 46px; }
+.insp-day h2 { font-family: var(--serif); font-weight: 400; font-size: 1.6rem; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+.insp-list { list-style: none; margin: 0; padding: 0; }
+.insp-row { display: grid; grid-template-columns: 132px 150px minmax(0, 1fr) auto; gap: 26px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.insp-row[hidden], .insp-day[hidden] { display: none; }
+.insp-thumb { display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--paper-2); }
+.insp-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.insp-time { font-family: var(--serif); font-size: 1.15rem; white-space: nowrap; }
+.insp-info h3 { font-family: var(--serif); font-weight: 400; font-size: 1.2rem; line-height: 1.25; margin-bottom: 4px; }
+.insp-info h3 a:hover { text-decoration: underline; }
+.insp-sub { font-size: .88rem; color: var(--muted); margin-bottom: 6px; }
+.insp-tag { font-size: .62rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); border: 1px solid var(--line); padding: 3px 8px; margin-right: 10px; }
+.insp-info .meta { display: flex; gap: 16px; font-size: .86rem; color: var(--muted); }
+.insp-info .meta span { display: inline-flex; align-items: center; gap: 6px; }
+.insp-info .meta svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.insp-link { font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; border: 1px solid var(--ink); padding: 12px 18px; white-space: nowrap; transition: background .2s, color .2s; }
+.insp-link:hover, .insp-link:focus-visible { background: var(--ink); color: #fff; }
+.insp .empty-state { display: none; }
+.insp-links { display: flex; flex-wrap: wrap; gap: 12px 34px; margin-top: 10px; }
+@media (max-width: 860px) {
+  .insp-row { grid-template-columns: 96px minmax(0, 1fr); gap: 6px 16px; align-items: start; }
+  .insp-thumb { grid-row: 1 / span 3; }
+  .insp-time, .insp-info, .insp-link { grid-column: 2; }
+  .insp-link { justify-self: start; margin-top: 8px; padding: 10px 14px; }
+}
+
+/* currently renting */
+.trades { display: grid; gap: 26px; }
+.trade h3, .urgent-list h3 { font-family: var(--serif); font-weight: 400; font-size: 1.3rem; margin-bottom: 10px; }
+.trade ul { list-style: none; margin: 0; padding: 0; background: var(--white); border: 1px solid var(--line); }
+.trade li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 20px; padding: 14px 18px; border-bottom: 1px solid var(--line); font-size: .94rem; }
+.trade li:last-child { border-bottom: 0; }
+.trade li a { font-weight: 600; white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
+.urgent-list ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.urgent-list li { padding: 5px 0; }
+
+/* rental provider */
+.pillars.services { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px 34px; margin-bottom: 0; }
+@media (min-width: 861px) { .path-grid.two { grid-template-columns: repeat(2, 1fr); } }
+.path-card .btn { align-self: flex-start; }

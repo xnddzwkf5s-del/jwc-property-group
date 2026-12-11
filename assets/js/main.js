@@ -157,7 +157,7 @@
         const done = document.createElement('div');
         done.className = 'form-done'; done.setAttribute('role', 'status'); done.setAttribute('tabindex', '-1');
         const h = document.createElement('h3'); h.textContent = 'Thank you.';
-        const p = document.createElement('p'); p.textContent = thanks.replace(/^Thank you\.\s*/, '') + ' For anything urgent, call 03 9028 8592.';
+        const p = document.createElement('p'); p.textContent = thanks.replace(/^Thank you\.\s*/, '') + (form.hasAttribute('data-thanks-only') ? '' : ' For anything urgent, call 03 9028 8592.');
         done.appendChild(h); done.appendChild(p);
         form.innerHTML = ''; form.appendChild(done); form.removeAttribute('aria-busy'); done.focus();
       })

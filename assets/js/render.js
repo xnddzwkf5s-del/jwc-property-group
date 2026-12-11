@@ -258,6 +258,75 @@
     start();
   }
 
+  /* ---------- open-for-inspection list (inspections.html) ---------- */
+  var LONG_DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var LONG_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  /**
+   * renderInspections(containerEl)
+   * Every upcoming open home across sales and rentals, grouped by day, soonest first.
+   * Reads the same `inspections` arrays the cards and the property page use.
+   */
+  function renderInspections(container) {
+    if (!container) return;
+    var rows = [];
+    ['sales', 'rentals'].forEach(function (key) {
+      (JWC.listings[key] || []).forEach(function (l) {
+        upcoming(l).forEach(function (i) { rows.push({ l: l, i: i }); });
+      });
+    });
+    rows.sort(function (a, b) { return (a.i.date + a.i.start + a.l.address).localeCompare(b.i.date + b.i.start + b.l.address); });
+    var empty = container.querySelector('.empty-state');
+    Array.prototype.forEach.call(container.querySelectorAll('.insp-day, noscript'), function (n) { n.parentNode.removeChild(n); });
+    var html = '', day = null;
+    rows.forEach(function (r) {
+      if (r.i.date !== day) {
+        if (day !== null) html += '</ul></section>';
+        day = r.i.date;
+        var dt = parseDate(day);
+        html += '<section class="insp-day reveal" data-insp-day><h2>' + esc(LONG_DAYS[dt.getDay()] + ' ' + dt.getDate() + ' ' + LONG_MONTHS[dt.getMonth()]) + '</h2><ul class="insp-list">';
+      }
+      var l = r.l, url = detailUrl(l);
+      html += '<li class="insp-row" data-insp data-insp-type="' + esc(l.type) + '">' +
+        '<a class="insp-thumb" href="' + url + '" tabindex="-1" aria-hidden="true"><img src="' + esc(JWC.url((l.images || [])[0])) + '" alt="" loading="lazy"></a>' +
+        '<p class="insp-time">' + esc(fmtRange(r.i)) + '</p>' +
+        '<div class="insp-info"><h3><a href="' + url + '">' + esc(l.address) + '</a></h3>' +
+        '<p class="insp-sub"><span class="insp-tag">' + esc(tagText(l)) + '</span>' + esc(l.price) + '</p>' +
+        '<div class="meta">' + metaHtml(l) + '</div></div>' +
+        '<a class="insp-link" href="' + url + '" aria-label="View ' + esc(l.address) + '">View property</a></li>';
+    });
+    if (day !== null) html += '</ul></section>';
+    container.insertAdjacentHTML('afterbegin', html);
+    container.setAttribute('data-rendered', String(rows.length));
+
+    var scope = container.closest('[data-insp-scope]') || document;
+    var buttons = Array.prototype.slice.call(scope.querySelectorAll('[data-insp-filter]'));
+    var count = scope.querySelector('[data-insp-count]');
+    function apply(which) {
+      var shown = 0;
+      container.querySelectorAll('[data-insp-day]').forEach(function (sec) {
+        var any = false;
+        sec.querySelectorAll('[data-insp]').forEach(function (li) {
+          var ok = which === 'all' || li.getAttribute('data-insp-type') === which;
+          li.hidden = !ok; if (ok) { any = true; shown++; }
+        });
+        sec.hidden = !any;
+      });
+      buttons.forEach(function (b) {
+        var on = b.getAttribute('data-insp-filter') === which;
+        b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      if (count) count.textContent = shown + (shown === 1 ? ' inspection' : ' inspections');
+      if (empty) empty.style.display = shown ? 'none' : 'block';
+    }
+    if (!container.__inspWired) {
+      container.__inspWired = true;
+      buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b.getAttribute('data-insp-filter')); }); });
+    }
+    apply('all');
+    reveal(container);
+    announce('jwc:rendered', { container: container, type: 'inspections', count: rows.length });
+  }
+
   /* ---------- FAQ accordion ---------- */
   function renderFaqs(container) {
     var items = JWC.faqs || [];
@@ -525,6 +594,7 @@
     document.querySelectorAll('[data-render-team]').forEach(function (el) { renderTeam(el); });
     document.querySelectorAll('[data-render-testimonials]').forEach(renderTestimonials);
     document.querySelectorAll('[data-render-faqs]').forEach(renderFaqs);
+    document.querySelectorAll('[data-render-inspections]').forEach(renderInspections);
     if (document.querySelector('[data-listing-detail]')) renderListingDetail();
     announce('jwc:ready');
   }
@@ -533,8 +603,9 @@
   window.renderTeam = renderTeam;
   window.renderTestimonials = renderTestimonials;
   window.renderFaqs = renderFaqs;
+  window.renderInspections = renderInspections;
   window.renderListingDetail = renderListingDetail;
-  window.JWCRender = { listings: renderListings, team: renderTeam, testimonials: renderTestimonials, faqs: renderFaqs, detail: renderListingDetail, soldSummary: renderSoldSummary, openViewer: openViewer };
+  window.JWCRender = { listings: renderListings, team: renderTeam, testimonials: renderTestimonials, faqs: renderFaqs, inspections: renderInspections, detail: renderListingDetail, soldSummary: renderSoldSummary, openViewer: openViewer };
 
   function boot() { JWC.ready.then(init); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();

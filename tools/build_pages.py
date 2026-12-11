@@ -87,7 +87,10 @@ def foot(pre, data=True):
         <h4>Explore</h4>
         <ul>
           <li><a href="{pre}buy.html">Properties for sale</a></li>
+          <li><a href="{pre}inspections.html">Open for inspection</a></li>
           <li><a href="{pre}lease.html">Properties for lease</a></li>
+          <li><a href="{pre}rental-provider.html">Lease my property</a></li>
+          <li><a href="{pre}currently-renting.html">Current renters</a></li>
           <li><a href="{pre}sold.html">Sold results</a></li>
           <li><a href="{pre}projects.html">Projects</a></li>
           <li><a href="{pre}sell.html">Request an appraisal</a></li>
