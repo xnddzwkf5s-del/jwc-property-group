@@ -50,7 +50,7 @@
         <li><a href="/buy.html">Properties for sale</a></li>
         <li><a href="/lease.html">Properties for lease</a></li>
         <li><a href="/sold.html">Sold results</a></li>
-        <li><a href="/inspections.html">Open for inspection</a></li>
+        <li><a href="/inspections/">Open for inspection</a></li>
         <li><a href="/sell.html">Request an appraisal</a></li>
         <li><a href="/contact.html">Contact us</a>, or call <a href="tel:0390288592">03 9028 8592</a></li>
       </ul>
@@ -63,7 +63,7 @@
   var p = location.pathname.replace(/\/?$/, '/');
   var m = p.match(/^\/real-estate\/property\/(\d+)\//);
   if (m) { location.replace('/listing.html?id=' + m[1]); return; }
-  var r = {"/lease/": "/lease.html", "/appraisal/": "/sell.html", "/projects/": "/projects.html", "/projects/page/2/": "/projects.html", "/contact/": "/contact.html", "/inspections/": "/inspections.html", "/rental-provider/": "/rental-provider.html", "/currently-renting/": "/currently-renting.html", "/our-story/": "/team.html", "/privacy-policy/": "/privacy.html", "/properties/": "/buy.html", "/project/fareham/": "/projects/fareham.html", "/project/sth-bnk/": "/projects/sth-bnk.html", "/project/provenance/": "/projects/provenance.html", "/project/como-terraces/": "/projects/como-terraces.html", "/project/seafarers/": "/projects/seafarers.html", "/project/sapphire-by-the-gardens/": "/projects/sapphire-by-the-gardens.html", "/project/aspire-melbourne/": "/projects/aspire-melbourne.html", "/project/the-lansell-toorak/": "/projects/the-lansell-toorak.html"};
+  var r = {"/lease/": "/lease.html", "/appraisal/": "/sell.html", "/projects/": "/projects.html", "/projects/page/2/": "/projects.html", "/contact/": "/contact.html", "/our-story/": "/team.html", "/privacy-policy/": "/privacy.html", "/properties/": "/buy.html", "/project/fareham/": "/projects/fareham.html", "/project/sth-bnk/": "/projects/sth-bnk.html", "/project/provenance/": "/projects/provenance.html", "/project/como-terraces/": "/projects/como-terraces.html", "/project/seafarers/": "/projects/seafarers.html", "/project/sapphire-by-the-gardens/": "/projects/sapphire-by-the-gardens.html", "/project/aspire-melbourne/": "/projects/aspire-melbourne.html", "/project/the-lansell-toorak/": "/projects/the-lansell-toorak.html"};
   if (r[p]) location.replace(r[p] + location.hash);
 })();
 </script>
@@ -80,10 +80,10 @@
         <h4>Explore</h4>
         <ul>
           <li><a href="/buy.html">Properties for sale</a></li>
-          <li><a href="/inspections.html">Open for inspection</a></li>
+          <li><a href="/inspections/">Open for inspection</a></li>
           <li><a href="/lease.html">Properties for lease</a></li>
-          <li><a href="/rental-provider.html">Lease my property</a></li>
-          <li><a href="/currently-renting.html">Current renters</a></li>
+          <li><a href="/rental-provider/">Lease my property</a></li>
+          <li><a href="/currently-renting/">Current renters</a></li>
           <li><a href="/sold.html">Sold results</a></li>
           <li><a href="/projects.html">Projects</a></li>
           <li><a href="/sell.html">Request an appraisal</a></li>
