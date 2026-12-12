@@ -80,21 +80,35 @@
     if (l.type === 'sold') return 'Sold' + (l.soldDate ? ' ' + fmtDate(l.soldDate) : '');
     return l.type === 'rental' ? (l.status === 'leased' ? 'Leased' : 'For lease') : 'For sale';
   }
+  /** "3 bed · 2 bath · 2 car" */
+  function metaText(l) {
+    var bits = [];
+    if (l.beds) bits.push(l.beds + ' bed');
+    if (l.baths) bits.push(l.baths + ' bath');
+    if (l.cars) bits.push(l.cars + ' car');
+    return bits.join(' · ');
+  }
+  /** The address without its suburb, which the card shows on its own line. */
+  function streetOf(l) {
+    var tail = ', ' + (l.suburb || '');
+    return l.suburb && l.address.slice(-tail.length) === tail ? l.address.slice(0, -tail.length) : l.address;
+  }
   function cardHtml(l) {
     var url = detailUrl(l), next = upcoming(l)[0];
     var open = next ? '<p class="listing-open">Open ' + esc(fmtDate(next.date)) + ', ' + esc(fmtRange(next)) + '</p>' : '';
     var actions = l.type === 'sold'
-      ? '<div class="listing-foot"><span class="listing-caption">' + esc(l.headline) + '</span><a href="' + url + '">View</a></div>'
-      : '<div class="listing-foot"><span class="listing-caption">' + esc(l.headline) + '</span></div>' +
-        '<div class="listing-actions"><a class="primary" href="' + url + '#enquire">Enquire</a><a href="' + url + '&amp;intent=inspect#enquire">Book inspection</a></div>';
+      ? '<div class="listing-actions"><a href="' + url + '" aria-label="View ' + esc(l.address) + '">View details</a></div>'
+      : '<div class="listing-actions"><a class="primary" href="' + url + '#enquire">Enquire</a><a href="' + url + '&amp;intent=inspect#enquire">Book inspection</a></div>';
+    var meta = metaText(l);
     return '<article class="listing reveal" data-listing data-id="' + esc(l.id) + '"' +
       ' data-address="' + esc(l.address + ' ' + l.price) + '" data-category="' + esc(l.category || 'other') + '"' +
       ' data-price="' + (l.priceValue || '') + '" data-beds="' + (l.beds || 0) + '" data-baths="' + (l.baths || 0) + '" data-type="' + esc(l.propertyType || '') + '">' +
-      '<div class="listing-media"><a href="' + url + '"><img src="' + esc(JWC.url((l.images || [])[0])) + '" alt="' + esc(l.address) + '" loading="lazy"></a>' +
+      '<div class="listing-media"><a href="' + url + '" tabindex="-1" aria-hidden="true"><img src="' + esc(JWC.url((l.images || [])[0])) + '" alt="" loading="lazy"></a>' +
       '<span class="listing-tag">' + esc(tagText(l)) + '</span></div>' +
-      '<div class="listing-body"><p class="listing-price">' + esc(l.price) + '</p>' + open +
-      '<h3><a href="' + url + '">' + esc(l.address) + '</a></h3>' +
-      '<div class="meta">' + metaHtml(l) + '</div>' + actions + '</div></article>';
+      '<div class="listing-body">' + (l.suburb ? '<p class="listing-suburb">' + esc(l.suburb) + '</p>' : '') +
+      '<h3><a href="' + url + '" title="' + esc(l.address) + '">' + esc(streetOf(l)) + '</a></h3>' +
+      (meta ? '<p class="meta">' + esc(meta) + '</p>' : '') + open +
+      '<p class="listing-price">' + esc(l.price) + '</p>' + actions + '</div></article>';
   }
 
   /**
@@ -224,7 +238,7 @@
     container.innerHTML =
       '<div class="carousel-stage" aria-live="polite">' + items.map(function (t, i) {
         return '<figure class="quote carousel-slide' + (i === 0 ? ' active' : '') + '" role="group" aria-roledescription="slide" aria-label="' + (i + 1) + ' of ' + items.length + '"' + (i === 0 ? '' : ' aria-hidden="true"') + '>' +
-          '<p>“' + esc(t.quote) + '”</p><cite>' + esc(t.name) + (t.detail ? ' — ' + esc(t.detail) : '') + '</cite></figure>';
+          '<p>“' + esc(t.quote) + '”</p><cite><b>' + esc(t.name) + '</b>' + (t.detail ? ' · ' + esc(t.detail) : '') + '</cite></figure>';
       }).join('') + '</div>' +
       (items.length > 1 ? '<div class="carousel-nav"><button type="button" class="carousel-btn" data-dir="-1" aria-label="Previous testimonial">&larr;</button>' +
         '<div class="carousel-dots">' + items.map(function (t, i) {
@@ -291,7 +305,7 @@
         '<p class="insp-time">' + esc(fmtRange(r.i)) + '</p>' +
         '<div class="insp-info"><h3><a href="' + url + '">' + esc(l.address) + '</a></h3>' +
         '<p class="insp-sub"><span class="insp-tag">' + esc(tagText(l)) + '</span>' + esc(l.price) + '</p>' +
-        '<div class="meta">' + metaHtml(l) + '</div></div>' +
+        '<p class="meta">' + esc(metaText(l)) + '</p></div>' +
         '<a class="insp-link" href="' + url + '" aria-label="View ' + esc(l.address) + '">View property</a></li>';
     });
     if (day !== null) html += '</ul></section>';
@@ -537,23 +551,24 @@
       '</div><button class="btn btn-brass btn-block" type="submit" style="margin-top:18px">Send enquiry</button>' + agents + '</form>';
 
     var suburbCta = sold ? 'Own something similar in ' + esc(l.suburb) + '?' : sale ? 'Own a home in ' + esc(l.suburb) + '?' : 'Own a rental in ' + esc(l.suburb) + '?';
+    var ctaHead = sold ? 'The buyers who missed this one are still looking' : sale ? 'Buyers for this property may be buyers for yours' : 'Renters for this property may be renters for yours';
+    var ctaText = sale || sold ? 'Every enquiry on a listing tells us who is looking in your area right now. Ask what yours would sell for.' : 'Every enquiry on a listing tells us who is looking in your area right now. Ask what yours would lease for.';
     var callFirst = people.filter(function (p) { return p.phone; })[0];
 
     container.innerHTML =
-      '<section class="prop-top"><div class="container"><a class="crumb" href="' + JWC.url(back[0]) + '">&larr; Back to results</a>' + gallery + '</div></section>' +
+      '<section class="prop-top"><div class="container"><a class="crumb" href="' + JWC.url(back[0]) + '">&larr; All ' + back[1] + '</a>' + gallery + '</div></section>' +
       '<section class="section-sm section-paper"><div class="container"><div class="prop-layout">' +
       '<div class="prop-main"><span class="eyebrow">' + esc(kind) + (l.propertyType ? ' · ' + esc(l.propertyType.charAt(0).toUpperCase() + l.propertyType.slice(1)) : '') + ' · ' + esc(l.suburb) + '</span>' +
-      '<h1>' + esc(l.address) + '</h1><p class="prop-price">' + esc(l.price) + '</p>' +
+      '<h1>' + esc(streetOf(l)) + '</h1><p class="prop-price">' + esc(l.price) + '</p>' +
       (facts ? '<div class="prop-facts meta">' + facts + '</div>' : '') +
       (l.headline ? '<h2>' + esc(l.headline) + '</h2>' : '') +
       (l.description && l.description !== l.headline ? '<div class="prop-desc">' + paragraphs(l.description) + '</div>' : '') +
       features + (links ? '<div class="prop-links">' + links + '</div>' : '') + inspHtml + plan + map + '</div>' +
       '<aside class="enquiry" id="enquire">' + form + '</aside></div></div></section>' +
-      '<section class="cta-band"><div class="bg"><img src="' + JWC.url('assets/img/lease.jpg') + '" alt="" loading="lazy"></div><div class="container">' +
-      '<span class="eyebrow" style="justify-content:center">' + (sale || sold ? 'Thinking of selling?' : 'Rental providers') + '</span><h2>' + suburbCta + '</h2>' +
-      '<p>' + (sale || sold ? 'Ask what yours would sell for. An appraisal costs nothing and commits you to nothing.' : 'Ask what yours would lease for. An appraisal costs nothing and commits you to nothing.') + '</p>' +
-      '<div class="cta-actions"><a class="btn btn-brass" href="' + JWC.url('sell.html') + '">Request a free appraisal</a><a class="btn btn-outline-light" href="tel:0390288592">Call 03 9028 8592</a></div></div></section>' +
-      (sold ? '' : '<section class="section section-paper"><div class="container"><div class="section-head"><div><span class="eyebrow">Keep looking</span><h2>You may also like.</h2></div>' +
+      '<section class="cta-band"><div class="container">' +
+      '<span class="eyebrow">' + suburbCta + '</span><h2>' + ctaHead + '</h2><p>' + ctaText + '</p>' +
+      '<div class="cta-actions"><a class="btn btn-brass" href="' + JWC.url('sell.html') + '">Book a free appraisal</a><a class="btn btn-outline-light" href="tel:0390288592">Call 03 9028 8592</a></div></div></section>' +
+      (sold ? '' : '<section class="section section-paper"><div class="container"><div class="section-head"><div><h2>You may also like</h2></div>' +
         '<a class="btn btn-outline" href="' + JWC.url(back[0]) + '">All ' + back[1] + '</a></div><div class="listing-grid" data-similar></div></div></section>') +
       (sold ? '' : '<div class="prop-bar"><a class="btn btn-brass" href="#enquire">Enquire</a><a class="btn btn-outline-light" href="tel:' + (callFirst ? esc(callFirst.phone) : '0390288592') + '">Call the agent</a></div>');
 

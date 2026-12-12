@@ -44,26 +44,31 @@ def head(title, desc, pre, path, current='', image='assets/img/hero.jpg'):
   <link rel="icon" type="image/png" href="{pre}assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{pre}assets/css/styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header solid">
+<header class="site-header">
   <div class="header-inner">
     <a class="logo" href="{pre}index.html" aria-label="JWC Property Group home">
-      <img src="{pre}assets/img/logo.png" alt="JWC Property Group">
+      <img src="{pre}assets/img/logo-navy.png" alt="JWC" width="266" height="88"><span class="logo-word">Property Group</span>
     </a>
     <nav class="nav" aria-label="Primary">
       <a href="{pre}buy.html"{cur('buy')}>Buy</a>
+      <a href="{pre}sell.html"{cur('sell')}>Sell</a>
       <a href="{pre}sold.html"{cur('sold')}>Sold</a>
       <a href="{pre}lease.html"{cur('lease')}>Lease</a>
-      <a href="{pre}sell.html"{cur('sell')}>Sell</a>
       <a href="{pre}projects.html"{cur('projects')}>Projects</a>
-      <a href="{pre}team.html"{cur('team')}>Our Story</a>
-      <a href="{pre}contact.html">Contact</a>
+      <a href="{pre}team.html"{cur('team')}>Team</a>
+      <a href="{pre}contact.html"{cur('contact')}>Contact</a>
+      <a class="nav-extra" href="{pre}sell.html">Free appraisal</a>
+      <a class="nav-extra" href="tel:0390288592">Call 03 9028 8592</a>
     </nav>
-    <a class="header-cta" href="{pre}sell.html">Book an appraisal</a>
+    <div class="header-actions">
+      <a class="header-tel" href="tel:0390288592">03 9028 8592</a>
+      <a class="header-cta" href="{pre}sell.html">Free appraisal</a>
+    </div>
     <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -80,41 +85,45 @@ def foot(pre, data=True):
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="{pre}assets/img/logo.png" alt="JWC Property Group">
-        <p>A boutique real estate agency in South Yarra — sales, leasing and property management, delivered with honesty and care.</p>
+        <img src="{pre}assets/img/logo.png" alt="JWC Property Group" width="266" height="88">
+        <p>Shop 1, 209 Toorak Road<br>South Yarra VIC 3141</p>
+        <p><a href="tel:0390288592">03 9028 8592</a><br><a href="mailto:info@jwc.com.au">info@jwc.com.au</a></p>
       </div>
       <div class="footer">
-        <h4>Explore</h4>
+        <h4>Buy</h4>
         <ul>
           <li><a href="{pre}buy.html">Properties for sale</a></li>
           <li><a href="{pre}inspections/">Open for inspection</a></li>
-          <li><a href="{pre}lease.html">Properties for lease</a></li>
-          <li><a href="{pre}rental-provider/">Lease my property</a></li>
-          <li><a href="{pre}currently-renting/">Current renters</a></li>
-          <li><a href="{pre}sold.html">Sold results</a></li>
-          <li><a href="{pre}projects.html">Projects</a></li>
-          <li><a href="{pre}sell.html">Request an appraisal</a></li>
+          <li><a href="{pre}projects.html">Current projects</a></li>
         </ul>
       </div>
       <div class="footer">
-        <h4>Company</h4>
+        <h4>Sell</h4>
         <ul>
-          <li><a href="{pre}team.html">Our story</a></li>
-          <li><a href="{pre}team.html#team">Our team</a></li>
-          <li><a href="{pre}contact.html">Contact</a></li>
-          <li><a href="{pre}privacy.html">Privacy policy</a></li>
+          <li><a href="{pre}sell.html">Request an appraisal</a></li>
+          <li><a href="{pre}sold.html">Sold properties</a></li>
         </ul>
       </div>
-      <div class="footer footer-contact">
-        <h4>Visit</h4>
-        <p>Shop 1, 209 Toorak Road<br>South Yarra VIC 3141<br>
-        <a href="tel:0390288592">03 9028 8592</a><br>
-        <a href="mailto:info@jwc.com.au">info@jwc.com.au</a></p>
+      <div class="footer">
+        <h4>Lease</h4>
+        <ul>
+          <li><a href="{pre}lease.html">Properties for lease</a></li>
+          <li><a href="{pre}rental-provider/">Lease my property</a></li>
+          <li><a href="{pre}currently-renting/">Current renters</a></li>
+        </ul>
+      </div>
+      <div class="footer">
+        <h4>About</h4>
+        <ul>
+          <li><a href="{pre}team.html">Our team</a></li>
+          <li><a href="{pre}contact.html">Contact us</a></li>
+          <li><a href="{pre}privacy.html">Privacy policy</a></li>
+        </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <span>© <span data-year>2026</span> JWC Property Group Pty Ltd · ABN 19 616 974 086</span>
-      <span><a href="{pre}privacy.html">Privacy</a> · <a href="https://maps.google.com/?q=209+Toorak+Road+South+Yarra+VIC" target="_blank" rel="noopener">Find us</a></span>
+      <span class="footer-social"><a href="https://www.facebook.com/JWCPropertyGroup" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/jwcpropertygroup/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/jwc-property-group/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@jwcpropertygroup1092" target="_blank" rel="noopener">YouTube</a><a href="https://maps.google.com/?q=209+Toorak+Road+South+Yarra+VIC" target="_blank" rel="noopener">Find us</a></span>
     </div>
   </div>
 </footer>
