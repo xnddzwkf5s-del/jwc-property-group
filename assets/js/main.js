@@ -128,9 +128,46 @@
     // sold.html?suburb=South%20Yarra (from the suburb pages) starts with that search
     const want = params.get('suburb') || params.get('q');
     if (want && search) search.value = want;
+    // buy.html?q=Kew&beds=2&max=1000000 (from the search panel on the home page)
+    const wantBeds = params.get('beds'), wantMax = params.get('max');
+    if (wantBeds && beds) beds.value = wantBeds;
+    if (wantMax && priceMax && parseFloat(wantMax) > 0) priceMax.value = wantMax;
 
     document.addEventListener('jwc:rendered', function (ev) { if (ev.detail && ev.detail.container === filterRoot) apply(); });
     apply();
+  }
+
+  // Search panel on the home page: the tabs choose Buy, Lease or Sold; the form opens that page with the search applied
+  const homeSearch = document.querySelector('[data-home-search]');
+  if (homeSearch) {
+    const tabs = Array.from(homeSearch.querySelectorAll('[data-search-tab]'));
+    const maxSel = homeSearch.querySelector('[name="max"]'), bedSel = homeSearch.querySelector('[name="beds"]');
+    const priceLabel = homeSearch.querySelector('[data-price-label]'), go = homeSearch.querySelector('[type="submit"]');
+    const PRICES = {
+      'buy.html': [['', 'Any'], ['500000', '$500,000'], ['750000', '$750,000'], ['1000000', '$1,000,000'], ['2000000', '$2,000,000'], ['3000000', '$3,000,000']],
+      'lease.html': [['', 'Any'], ['500', '$500 a week'], ['650', '$650 a week'], ['800', '$800 a week'], ['1000', '$1,000 a week'], ['1500', '$1,500 a week']]
+    };
+    function choose(tab) {
+      const page = tab.getAttribute('data-search-tab');
+      tabs.forEach(function (t) { const on = t === tab; t.classList.toggle('active', on); t.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      homeSearch.setAttribute('action', page);
+      const sold = page === 'sold.html';
+      [maxSel, bedSel].forEach(function (el) { if (el) { el.disabled = sold; if (sold) el.selectedIndex = 0; } });
+      if (maxSel && PRICES[page]) {
+        maxSel.innerHTML = '';
+        PRICES[page].forEach(function (o) { const opt = document.createElement('option'); opt.value = o[0]; opt.textContent = o[1]; maxSel.appendChild(opt); });
+      }
+      if (priceLabel) priceLabel.textContent = page === 'lease.html' ? 'Rent up to' : 'Price up to';
+      if (go) go.textContent = sold ? 'Search sold' : page === 'lease.html' ? 'Search rentals' : 'Search homes';
+    }
+    tabs.forEach(function (t) { t.addEventListener('click', function () { choose(t); }); });
+    homeSearch.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      const out = new URLSearchParams();
+      Array.from(homeSearch.elements).forEach(function (el) { if (el.name && !el.disabled && el.value.trim()) out.set(el.name, el.value.trim()); });
+      const qs = out.toString();
+      window.location.href = homeSearch.getAttribute('action') + (qs ? '?' + qs : '');
+    });
   }
 
   // Prefill contact message from ?property=

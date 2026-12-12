@@ -120,3 +120,53 @@ In reply to Vincent's review of update 5 and his answer MRT-V-2026-12-11-48. Bui
 - **`404.html`**, the site's own "page not found": an old listing address (`/real-estate/property/<id>/<address>/`) goes to `listing.html?id=<id>`, which finds the listing among for sale, for lease and sold (`render.js`); anything else offers the main pages. The web server shows it only when told to (`error_page 404 /404.html;` in nginx).
 - **Checked.** The link check (every `href` and `src` inside the site resolves to a file): 1,032 links on `main`, now 1,174 across 51 pages, none broken. In Chromium over a local server: the three pages at both addresses show the page itself with its canonical `/<name>/`, its data and no failed loads (`/inspections/` lists its 28 open homes); 7 other old addresses land on their new page; no sideways scrolling at 360 and 1240 pixels; no script errors.
 - **Before cutover (Vincent's gate, MRT-V-2026-12-11-48):** points 1 and 2 (sitemap, URL shape and a clean link check) are done here. Still to do: 3, a real Formspree submission with a test form or a test submission, not a live enquiry to JWC; 4, one property page looked at with its listing photos and map from their own servers; 5, JWC's review and approval, including the FAQ answers and the project descriptions in their own words.
+
+## Addendum, 12 December 2026: the design of 8 December applied to the whole site (branch `design-v2`)
+
+Built from `main` at `6e6a381`. The mock-up Holger prepared on 8 December (two static pages, kept in history as `holger-design/` at commit `922386a^`) is now the look of every page. Nothing a visitor can do has been removed; this is a change of appearance, plus the items listed under "New".
+
+### What changed
+
+| Part | Before (`main`) | Now (`design-v2`) |
+|---|---|---|
+| Typefaces | Fraunces and Inter | Cormorant Garamond (headings) and Manrope (text), from Google Fonts |
+| Colours | Ivory pages, brass accents, navy blocks | White pages, soft grey-blue panels (`#EDF0F5`), navy blocks (`#0E1B33`), brown eyebrow text (`#8C5A2B`), tan buttons on navy (`#E3C29B`) |
+| Header | Transparent over a photograph, uppercase menu | White and fixed to the top of the window; navy logo with "Property Group"; menu Buy, Sell, Sold, Lease, Projects, Team, Contact; the office phone number and a "Free appraisal" button |
+| Buttons and links | Small uppercase with wide letter-spacing | Sentence case, bold |
+| Home page | Full-screen photograph, "Who we are", four service tiles | The mock-up's order: navy hero with the office photograph; search panel; six homes for sale; appraisal form on navy; four recent sales; three leasing links; four projects; testimonials; the team; an enquiry form |
+| Inner-page headers | Full-width photograph with dark overlay | Navy band with the heading on the left and the photograph on the right |
+| Listing cards | Borderless, price first, icons | Bordered card: suburb, street address, "3 bed · 2 bath · 2 car", open time, price, Enquire and Book inspection |
+| Footer | Explore / Company / Visit | Buy / Sell / Lease / About, address and contact under the logo, links to JWC's Facebook, Instagram, LinkedIn and YouTube pages (the addresses in the live site's footer) |
+
+### New
+
+- **Search panel on the home page.** Tabs for Buy, Lease and Sold; suburb or address, bedrooms and a price limit. It opens `buy.html`, `lease.html` or `sold.html` with the search applied (`?q=`, `?beds=`, `?max=`), which `main.js` now reads alongside the existing `?suburb=` and `?q=`.
+- **Enquiry form on the home page.** Same Formspree endpoint and field names as the contact page, with one added field, `enquiry_type`.
+- **The team on the home page** is drawn from `window.JWC.team` (all eight people, with the same pop-up as the team page). The four static cards remain as the no-JavaScript fallback.
+- `assets/img/logo-navy.png`: the existing logo recoloured navy for the white header.
+
+### Where the mock-up was not followed, and why
+
+- **Wording that promises a service level** ("a clear report on your campaign every week", "A JWC agent will call you within …", office hours, languages spoken) was a placeholder in the mock-up and is not used. The home page uses statements already on the site.
+- **Team.** The mock-up listed a person who is not in the current team data; the page shows the eight people in `mock.json`.
+- **Testimonials** stay a rotating carousel (feature 1 of the specification) and are not two fixed quotes; they are styled as in the mock-up.
+- **Property page enquiry panel** keeps the specification's fields (name, phone, email, message) and not the mock-up's tick-boxes, so the Formspree fields are unchanged. The bed, bath and car icons required by the specification remain on the property page; cards use the mock-up's text line.
+- **"Staff login (Box+Dice)"** in the mock-up's footer is left out: there is no address for it.
+- The property page heading is the street address, with the suburb in the line above it, as in the mock-up. The back link reads "← All properties for sale" (or rentals, or sold results).
+
+### How it is built, and how to undo it
+
+- All styling is one block at the end of `assets/css/styles.css`, headed "DESIGN V2". The earlier rules are untouched above it.
+- The header, footer and font link are changed in the 13 hand-written pages and in `head()` and `foot()` of `tools/build_pages.py`; the generated pages were rebuilt with `build_pages.py` and `build_urls.py`.
+- `index.html` has a new body; `render.js` has the new card markup and small wording changes on the property page; `main.js` has the search panel.
+- To return to the earlier look, do not merge this branch; `main` is unchanged. After a merge, reverting the single commit restores it.
+
+### Checked
+
+By script in Chromium, with stand-ins for outside servers (fonts, photo CDN, map tiles and Formspree are not reachable from the test machine):
+
+- The feature tests of 10 and 11 December were run again on this branch and pass: carousel, FAQ, team pop-up, sold page, filters on buy and lease, property page for a sale, a rental, a sold result and an unknown id, lightbox, map, enquiry form, inspections page, maintenance form.
+- New: home search for Buy, Lease and Sold, including an empty search; both home-page forms (posted fields and confirmation); the team pop-up from the home page; the header staying at the top while scrolling; the phone menu opening, showing nine links and closing after a choice.
+- 22 page types at 360, 768, 1100, 1240 and 1440 pixels: no sideways scrolling, no script errors.
+- Colour contrast of every text and background pair in the new palette is 5.0:1 or higher.
+- Not checked: the two typefaces as served by Google Fonts (the test machine drew fallback typefaces), real photographs from the listing system, and a real form submission.

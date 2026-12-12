@@ -39,6 +39,10 @@ Copy an existing `<article class="listing">…</article>` block in `buy.html` or
 
 Keep the `data-category` value as one of: `south-yarra`, `inner-east`, `melbourne`, `other` — that is what the filter buttons use.
 
+## The look
+
+The design in use is the block headed "DESIGN V2" at the end of `assets/css/styles.css`: white pages, navy blocks, Cormorant Garamond headings and Manrope text. The rules above that block are the earlier look and are kept so the change can be undone. The header and footer are the same on every page; for the generated pages they come from `head()` and `foot()` in `tools/build_pages.py`. See the addendum of 12 December in `IMPLEMENTATION-NOTES.md`.
+
 ## Where the content comes from
 
 Listings and team are **not** written into the pages. Every page reads them from one data object, `window.JWC`, defined in `assets/js/data.js`:
