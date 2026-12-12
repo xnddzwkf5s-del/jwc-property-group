@@ -1,0 +1,147 @@
+name: Auto-merge Holger's branches into main
+
+# Anything Holger pushes on a branch is merged into main, rebuilt and deployed
+# to dev.jwc.com.au straight away (Vincent, 13 Dec 2026).
+#
+# Two triggers:
+#   push      runs only when the branch contains this file, which is the case
+#             for any branch created from main after this commit.
+#   schedule  a 5-minute sweep for branches created before this file existed:
+#             a push event only runs a workflow file already on the pushed branch.
+#
+# The deploy is repeated here because a push made with GITHUB_TOKEN does not
+# trigger another workflow (GitHub's recursion guard), so deploy.yml would not
+# run for the merge commit this job pushes.
+
+on:
+  push:
+    branches-ignore: [main]
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: auto-merge-holger
+  cancel-in-progress: false
+
+jobs:
+  merge-and-deploy:
+    if: >-
+      github.event_name == 'schedule' ||
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'push' &&
+       (github.actor == 'Holger-Lichte' || startsWith(github.ref_name, 'holger/')))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge into main, rebuild and push
+        id: merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+          PUSHED_REF: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "JWC Auto-merge"
+          git config user.email "actions@users.noreply.github.com"
+          git fetch origin '+refs/heads/*:refs/remotes/origin/*' --prune
+          git checkout -B main origin/main
+
+          is_holger() {
+            local sha="$1" login name
+            login=$(gh api "repos/$REPO/commits/$sha" --jq '.author.login // empty' 2>/dev/null || true)
+            [ "$login" = "Holger-Lichte" ] && return 0
+            name=$(git log -1 --format=%an "$sha")
+            case "$name" in *Holger*) return 0 ;; esac
+            return 1
+          }
+
+          candidates=""
+          if [ "$EVENT" = "push" ] && [ "$PUSHED_REF" != "main" ]; then
+            candidates="$PUSHED_REF"
+          else
+            for ref in $(git for-each-ref --format='%(refname:short)' refs/remotes/origin | sed 's#^origin/##'); do
+              case "$ref" in main|HEAD) continue ;; esac
+              sha=$(git rev-parse "origin/$ref")
+              git merge-base --is-ancestor "$sha" main && continue
+              if is_holger "$sha"; then candidates="$candidates $ref"; fi
+            done
+          fi
+
+          merged=""
+          for ref in $candidates; do
+            [ -z "$ref" ] && continue
+            if ! git rev-parse --verify --quiet "origin/$ref" >/dev/null; then
+              echo "::warning::Branch $ref no longer exists"
+              continue
+            fi
+            sha=$(git rev-parse "origin/$ref")
+            if git merge-base --is-ancestor "$sha" main; then
+              echo "$ref is already in main"
+              continue
+            fi
+            echo "Merging $ref"
+            if git merge --no-ff --no-edit "origin/$ref"; then
+              merged="$merged $ref"
+            else
+              echo "::error::Merge conflict in $ref; left for a human to resolve"
+              git merge --abort || true
+            fi
+          done
+
+          merged=$(echo "$merged" | xargs)
+          if [ -z "$merged" ]; then
+            echo "Nothing to merge"
+            exit 0
+          fi
+
+          python3 tools/build_pages.py
+          python3 tools/build_urls.py
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Rebuild generated pages after auto-merge of $merged"
+          fi
+          git push origin main
+          echo "merged=$merged" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy to dev.jwc.com.au
+        if: steps.merge.outputs.merged != ''
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+          DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 644 ~/.ssh/known_hosts
+          rsync -az --delete \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            --exclude='.well-known/' \
+            --exclude='tools/' \
+            --exclude='IMPLEMENTATION-NOTES.md' \
+            --exclude='README.md' \
+            --exclude='.gitignore' \
+            -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o BatchMode=yes" \
+            ./ "$DEPLOY_USER@$DEPLOY_HOST:/opt/jwc/site/"
+          sleep 3
+          curl -fsS -o /dev/null -w "dev.jwc.com.au -> HTTP %{http_code}\n" https://dev.jwc.com.au/
+
+      - name: Refresh the GitHub Pages preview
+        if: steps.merge.outputs.merged != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: gh api -X POST "repos/$REPO/pages/builds" >/dev/null || echo "::warning::Pages preview rebuild request failed; dev deploy is unaffected"
