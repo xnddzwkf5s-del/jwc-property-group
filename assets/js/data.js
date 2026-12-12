@@ -112,7 +112,10 @@
   };
 
   /** Resolves when the data is loaded. Never rejects: on failure JWC.error is set and the lists stay empty. */
-  JWC.ready = fetch(config.endpoint || base + 'assets/data/mock.json', { headers: { Accept: 'application/json' } })
+  // the fixture carries the same version as this script's own address (?v=...), because the server lets browsers
+  // keep assets/ files for 30 days without asking again
+  var stamp = script && script.src ? new URL(script.src).search : '';
+  JWC.ready = fetch(config.endpoint || base + 'assets/data/mock.json' + stamp, { headers: { Accept: 'application/json' } })
     .then(function (res) {
       if (!res.ok) throw new Error('Data request failed: ' + res.status);
       return res.json();

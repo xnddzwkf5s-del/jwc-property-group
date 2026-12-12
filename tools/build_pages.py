@@ -310,6 +310,9 @@ def suburbs():
 def main():
     a = agents(); p = projects(); s = suburbs()
     print(f'Built {a} agent pages, {p} project pages and {len(s)} suburb pages ({", ".join(s)})')
+    # every page's stylesheet and scripts get a version in their address (see stamp_assets.py)
+    import stamp_assets
+    stamp_assets.main()
 
 
 if __name__ == '__main__':

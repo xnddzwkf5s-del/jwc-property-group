@@ -159,6 +159,9 @@ def main():
         + ''.join(f'  <url><loc>{e(SITE + u)}</loc></url>\n' for u in urls) + '</urlset>\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n')
     print(f'{len(SAME_PAGE)} pages also at /<name>/, {len(REDIRECTS)} old addresses serving their page, 404.html, sitemap.xml with {len(urls)} pages on {SITE}')
+    # the pages written here (404.html above all) get the version in their stylesheet and script addresses too
+    import stamp_assets
+    stamp_assets.main()
 
 
 if __name__ == '__main__':
