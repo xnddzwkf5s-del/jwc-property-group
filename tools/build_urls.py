@@ -11,15 +11,16 @@ Vincent's review of update 5, and his answer MRT-V-2026-12-11-48 (11 Dec 2026):
                           page as <name>.html, written here from it. Both addresses work; the canonical tag, every
                           internal link and the sitemap use the /<name>/ form. Edit <name>.html; this keeps the copy.
   <old path>/index.html   the live site's other addresses (/lease/, /project/fareham/ ...), whose page has a new name:
-                          a small forwarding page at each (works on any web server, no settings), so nothing 404s; it
-                          keeps a #part of the address, and /search/?... goes to Buy, Lease or Sold as the old search
-                          asked. noindex, with the new page as canonical.
+                          the page itself is served there too (Vincent, MRT-V-2026-12-12-52), a copy of the new page with
+                          its relative addresses adjusted to the folder; its canonical stays the new page's address, so
+                          search engines file both under the one page. /search/ is the Buy page; an old search for sold
+                          (?sold=1) or rentals (?show_in_rental=true) goes on to Sold or Lease.
   404.html                for an old address that is not a fixed page (a listing: /real-estate/property/<id>/...):
                           forwards a listing to listing.html?id=<id>, anything else offers the main pages. The web
                           server shows it only when told to (nginx: error_page 404 /404.html;)
   sitemap.xml, robots.txt the production domain (site_url in data/site.json)
 """
-import html, json, os, re, sys
+import html, json, os, posixpath, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_pages as bp   # head(), foot(), SITE, the data
@@ -51,26 +52,34 @@ SEARCH_JS = ("var q=new URLSearchParams(location.search);"
              "var t=q.get('sold')==='1'?'sold.html':q.get('show_in_rental')==='true'?'lease.html':'buy.html';")
 
 
-def stub(old, new):
-    """A forwarding page at the old address. Root-relative links, so it works on www and on dev alike."""
-    target = f"'/{new}'" if old != 'search/' else "'/'+t"
-    pre = SEARCH_JS if old == 'search/' else ''
-    return f'''<!DOCTYPE html>
-<html lang="en-AU">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>This page has moved · JWC Property Group</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="{SITE}{new}">
-<script>{pre}location.replace({target}+location.hash);</script>
-<noscript><meta http-equiv="refresh" content="0; url=/{new}"></noscript>
-</head>
-<body style="font-family:system-ui,sans-serif;padding:2rem">
-<p>This page has moved: <a href="/{new}">continue to the new page</a>.</p>
-</body>
-</html>
-'''
+REL = re.compile(r'((?:href|src|action)=")(?!https?:|//|/|#|mailto:|tel:|data:|javascript:)([^"]*)"')
+
+
+def served_at(old, new):
+    """The page <new> served at the old address <old> (a folder): its relative addresses re-aimed from the old folder,
+    so the same files load; the canonical and og:url stay the new page's. /search/: the Buy page, and an old search for
+    sold or rentals goes on to Sold or Lease."""
+    page = open(os.path.join(ROOT, new), encoding='utf-8').read()
+    here, there = posixpath.dirname(new), old.rstrip('/')
+
+    def aim(m):
+        url = m.group(2)
+        path, sep, rest = re.match(r'([^?#]*)([?#]?)(.*)', url).groups()
+        if not path:
+            return m.group(0)
+        target = posixpath.normpath(posixpath.join(here, path))
+        rel = posixpath.relpath(target, there)
+        if path.endswith('/') and not rel.endswith('/'):
+            rel += '/'
+        return f'{m.group(1)}{rel}{sep}{rest}"'
+    page = REL.sub(aim, page)
+    page = re.sub(r'srcset="([^"]*)"', lambda m: 'srcset="' + ', '.join(
+        REL.sub(aim, f'src="{part.strip().split(" ")[0]}"')[5:-1] + (' ' + ' '.join(part.strip().split(' ')[1:]) if len(part.strip().split(' ')) > 1 else '')
+        for part in m.group(1).split(',')) + '"', page)
+    if old == 'search/':
+        page = page.replace('<head>', '<head>\n<script>' + SEARCH_JS
+                            + "if(t!=='buy.html')location.replace('/'+t+location.hash);</script>", 1)
+    return page
 
 
 def not_found():
@@ -140,7 +149,7 @@ def main():
         assert os.path.exists(os.path.join(ROOT, new)), f'{old} -> {new}: no such page'
         d = os.path.join(ROOT, old)
         os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(stub(old, new))
+        open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(served_at(old, new))
     open(os.path.join(ROOT, '404.html'), 'w', encoding='utf-8').write(not_found())
     for name in SAME_PAGE:
         same_page(name)
@@ -149,7 +158,7 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + ''.join(f'  <url><loc>{e(SITE + u)}</loc></url>\n' for u in urls) + '</urlset>\n')
     open(os.path.join(ROOT, 'robots.txt'), 'w', encoding='utf-8').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n')
-    print(f'{len(SAME_PAGE)} pages also at /<name>/, {len(REDIRECTS)} old addresses forwarded, 404.html, sitemap.xml with {len(urls)} pages on {SITE}')
+    print(f'{len(SAME_PAGE)} pages also at /<name>/, {len(REDIRECTS)} old addresses serving their page, 404.html, sitemap.xml with {len(urls)} pages on {SITE}')
 
 
 if __name__ == '__main__':
