@@ -121,7 +121,9 @@ IMPLEMENTATION-NOTES.md  Decisions, placeholders, data contract
 
 ## Publishing
 
-Any commit to `main` is published automatically by GitHub Pages (branch `main`, folder `/`). No build step.
+Any commit to `main` is published automatically by GitHub Pages (branch `main`, folder `/`). No build step. A push to `main` also deploys https://dev.jwc.com.au/.
+
+**Holger: push your work on any branch — it goes live on its own.** The `auto-merge-holger` workflow merges the branch into `main`, rebuilds the generated pages and deploys https://dev.jwc.com.au/ within a minute or two (a five-minute sweep catches branches created before 13 December 2026). If the merge conflicts, nothing is published and the workflow run goes red; resolve it on `main` as usual.
 
 ## Forms
 
