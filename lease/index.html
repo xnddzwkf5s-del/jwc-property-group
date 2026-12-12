@@ -1,15 +1,166 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>This page has moved · JWC Property Group</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://www.jwc.com.au/lease.html">
-<script>location.replace('/lease.html'+location.hash);</script>
-<noscript><meta http-equiv="refresh" content="0; url=/lease.html"></noscript>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties for Lease | JWC Property Group</title>
+  <meta name="description" content="Browse rental properties and property management services with JWC Property Group, South Yarra.">
+  <link rel="canonical" href="https://www.jwc.com.au/lease.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Properties for Lease | JWC Property Group">
+  <meta property="og:description" content="Browse rental properties and property management services with JWC Property Group, South Yarra.">
+  <meta property="og:image" content="https://www.jwc.com.au/assets/img/hero.jpg">
+  <link rel="icon" type="image/png" href="../assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
-<body style="font-family:system-ui,sans-serif;padding:2rem">
-<p>This page has moved: <a href="/lease.html">continue to the new page</a>.</p>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header solid">
+  <div class="header-inner">
+    <a class="logo" href="../index.html" aria-label="JWC Property Group home"><img src="../assets/img/logo.png" alt="JWC Property Group"></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="../buy.html">Buy</a>
+      <a href="../sold.html">Sold</a>
+      <a href="../lease.html" aria-current="page">Lease</a>
+      <a href="../sell.html">Sell</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../team.html">Our Story</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <a class="header-cta" href="../sell.html">Book an appraisal</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="bg"><img src="../assets/img/lease.jpg" alt=""></div>
+  <div class="page-hero-inner"><div class="container">
+    <span class="eyebrow">Lease with confidence</span>
+    <h1>A place to call home.</h1>
+    <p>Browse current rental listings, manage your tenancy, or talk to us about managing your investment property.</p>
+  </div></div>
+</section>
+
+<section class="section section-paper">
+  <div class="container">
+    <div class="paths path-grid" style="margin-bottom:64px">
+      <div class="path-card reveal"><span class="glyph">⌂</span><h3>Looking to rent</h3><p>Browse our available rental listings and find the right home in South Yarra and surrounding suburbs.</p><a class="link-arrow" href="#rentals">Explore listings →</a></div>
+      <div class="path-card reveal"><span class="glyph">✎</span><h3>Currently renting</h3><p>Already a tenant with us? Maintenance requests, urgent repairs and tenancy information.</p><a class="link-arrow" href="../currently-renting/">Tenant information →</a></div>
+      <div class="path-card reveal"><span class="glyph">◈</span><h3>Rental provider</h3><p>Let us manage your investment with transparent reporting, careful tenant selection and local expertise.</p><a class="link-arrow" href="../rental-provider/">How we can help →</a></div>
+    </div>
+
+    <div id="rentals">
+      <div class="section-head reveal"><div><span class="eyebrow">Available now</span><h2>Properties for lease.</h2></div></div>
+      <div class="filters reveal">
+        <button type="button" aria-pressed="true" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="south-yarra">South Yarra</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="melbourne">Melbourne</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="inner-east">Inner east</button>
+        <button type="button" aria-pressed="false" class="filter-btn" data-filter="other">Other</button>
+        <label class="search-box" for="listing-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 4.5 4.5"/></svg><input id="listing-search" type="search" placeholder="Search suburb or address" autocomplete="off"></label>
+      </div>
+      <div class="filters filters-more reveal" role="group" aria-label="More filters">
+        <div class="filter-field"><label for="filter-price-min">Min price ($ per week)</label><input id="filter-price-min" type="number" inputmode="numeric" min="0" max="10000" step="50" placeholder="Any"></div>
+        <div class="filter-field"><label for="filter-price-max">Max price ($ per week)</label><input id="filter-price-max" type="number" inputmode="numeric" min="0" max="10000" step="50" placeholder="Any"></div>
+        <div class="filter-field"><label for="filter-beds">Bedrooms</label><select id="filter-beds"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></div>
+        <div class="filter-field"><label for="filter-baths">Bathrooms</label><select id="filter-baths"><option value="0">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option></select></div>
+        <div class="filter-field"><label for="filter-type">Property type</label><select id="filter-type"><option value="">Any</option><option value="house">House</option><option value="apartment">Apartment</option><option value="townhouse">Townhouse</option><option value="unit">Unit</option><option value="land">Land</option></select></div>
+        <button type="button" class="filter-reset" id="filter-reset">Clear filters</button>
+        <span class="filter-count" id="listing-count" role="status" aria-live="polite"></span>
+      </div>
+      <div class="listing-grid" data-listings data-render-listings="rentals" data-noun="rental|rentals">
+      <noscript><p>Our listings need JavaScript to display. Please call 03 9028 8592 or email info@jwc.com.au and we will send you what is available.</p></noscript>
+      <p class="empty-state">No properties match that search. Try another suburb, or <a href="../contact.html" style="text-decoration:underline">ask us directly</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream" id="tenants">
+  <div class="container">
+    <div class="split">
+      <div class="split-copy reveal">
+        <span class="eyebrow">Currently renting</span>
+        <h2>Tenant support, without the run-around.</h2>
+        <p>As a renter, having the right information and contacts matters. Request non-urgent maintenance below, or use our after-hours trades for anything urgent.</p>
+        <p style="margin-bottom:10px"><strong>Urgent repairs</strong></p>
+        <p style="font-size:.9rem">Electricians — Miller Watts 0406 053 372 · Briggs Electricals 0412 361 203<br>
+        Plumbing — Kamara Plumbing 0448 773 949 · Mccarthy Plumbing 03 9931 0905<br>
+        Locksmith — Wynns Locksmith 03 9690 8888 · MCS South Yarra 03 9867 5958</p>
+        <p style="font-size:.82rem;color:var(--muted)">If you are unsure whether an issue is urgent, call the relevant tradesperson to assess it.</p>
+        <a class="btn btn-dark" href="../currently-renting/#maintenance">Submit a maintenance request</a>
+      </div>
+      <div class="split-media reveal"><img src="../assets/img/renter.jpg" alt="Rental apartment interior"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-paper" id="providers">
+  <div class="container">
+    <div class="split">
+      <div class="split-media reveal"><img src="../assets/img/provider.jpg" alt="Property management"></div>
+      <div class="split-copy reveal">
+        <span class="eyebrow">Rental providers</span>
+        <h2>Your investment, actively protected.</h2>
+        <p>Your investment is one of your most valuable assets. We are dedicated to maximising its value with a transparent, results-oriented approach.</p>
+        <div class="pillars" style="grid-template-columns:1fr">
+          <div class="pillar"><strong>Rent collection & financial management</strong><span>Regular statements and clear visibility of your investment's performance.</span></div>
+          <div class="pillar"><strong>Maintenance coordination</strong><span>Trusted contractors, prompt attention and properties kept in top condition.</span></div>
+          <div class="pillar"><strong>Tenant screening & compliance</strong><span>Careful placement and up-to-date Consumer Affairs Victoria requirements.</span></div>
+          <div class="pillar"><strong>Tribunal representation</strong><span>Experienced representation at VCAT when disputes arise.</span></div>
+        </div>
+        <a class="btn btn-brass" href="../sell.html?type=lease">Request a rental appraisal</a> <a class="link-arrow" href="../rental-provider/" style="margin-left:18px">More about our management service →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream" id="alerts">
+  <div class="container">
+    <div class="split" style="align-items:start">
+      <div class="split-copy reveal">
+        <span class="eyebrow">Listing alerts</span>
+        <h2>Hear about new rentals first.</h2>
+        <p>Tell us what you are looking for and we will email you when a match comes up, including homes before they are advertised.</p>
+        <p style="font-size:.9rem">We use your details only to send you listings. Ask us to stop at any time.</p>
+      </div>
+      <div class="reveal"><form class="form-card" action="https://formspree.io/f/xjgaeynz" method="POST" data-thanks="Thank you. We will email you when a matching rental comes up.">
+        <p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="_subject" value="JWC website — listing alert request (renting)">
+        <div class="form-grid">
+          <div class="field"><label for="al-name">Name</label><input id="al-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="al-email">Email</label><input id="al-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field full"><label for="al-area">Suburbs or areas</label><input id="al-area" name="areas" placeholder="South Yarra, Hawthorn…" required></div>
+          <div class="field"><label for="al-beds">Bedrooms</label><select id="al-beds" name="bedrooms"><option>Any</option><option>1+</option><option>2+</option><option>3+</option><option>4+</option></select></div>
+          <div class="field"><label for="al-budget">Weekly rent up to</label><input id="al-budget" name="budget" inputmode="numeric"></div>
+        </div>
+        <button class="btn btn-brass btn-block" type="submit" style="margin-top:18px">Send me new listings</button>
+      </form></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="bg"><img src="../assets/img/team.jpg" alt="" loading="lazy"></div>
+  <div class="container reveal"><h2>Ready to make your next move?</h2><p>Whether you are renting, leasing out a property or simply weighing up options, we are happy to talk it through.</p><div class="cta-actions"><a class="btn btn-brass" href="../contact.html">Contact the team</a><a class="btn btn-outline-light" href="../buy.html">Buy a property</a></div></div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="../assets/img/logo.png" alt="JWC Property Group"><p>A boutique real estate agency in South Yarra — sales, leasing and property management, delivered with honesty and care.</p></div>
+      <div class="footer"><h4>Explore</h4><ul><li><a href="../buy.html">Properties for sale</a></li><li><a href="../inspections/">Open for inspection</a></li><li><a href="../lease.html">Properties for lease</a></li><li><a href="../rental-provider/">Lease my property</a></li><li><a href="../currently-renting/">Current renters</a></li><li><a href="../sold.html">Sold results</a></li><li><a href="../projects.html">Projects</a></li><li><a href="../sell.html">Request an appraisal</a></li></ul></div>
+      <div class="footer"><h4>Company</h4><ul><li><a href="../team.html">Our story</a></li><li><a href="../team.html#team">Our team</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../privacy.html">Privacy policy</a></li></ul></div>
+      <div class="footer footer-contact"><h4>Visit</h4><p>Shop 1, 209 Toorak Road<br>South Yarra VIC 3141<br><a href="tel:0390288592">03 9028 8592</a><br><a href="mailto:info@jwc.com.au">info@jwc.com.au</a></p></div>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> JWC Property Group Pty Ltd · ABN 19 616 974 086</span><span><a href="../privacy.html">Privacy</a> · <a href="https://maps.google.com/?q=209+Toorak+Road+South+Yarra+VIC" target="_blank" rel="noopener">Find us</a></span></div>
+  </div>
+</footer>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/render.js"></script>
+<script src="../assets/js/main.js"></script>
 </body>
 </html>
