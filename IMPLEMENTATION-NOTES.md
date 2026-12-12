@@ -170,3 +170,12 @@ By script in Chromium, with stand-ins for outside servers (fonts, photo CDN, map
 - 22 page types at 360, 768, 1100, 1240 and 1440 pixels: no sideways scrolling, no script errors.
 - Colour contrast of every text and background pair in the new palette is 5.0:1 or higher.
 - Not checked: the two typefaces as served by Google Fonts (the test machine drew fallback typefaces), real photographs from the listing system, and a real form submission.
+
+## Addendum, 13 December 2026: versioned stylesheet and script addresses
+
+The server sends `assets/` files with `Cache-Control: max-age=2592000, public, immutable` (30 days, no re-check).
+After Design v2 went live, a browser that already held the old `styles.css` showed the new pages with the old look
+(Holger's Safari). Every page now asks for `styles.css?v=…`, `main.js?v=…`, `render.js?v=…` and `data.js?v=…`, the
+version being the first 10 characters of the file's md5; the development fixture `mock.json` carries data.js's version.
+`tools/stamp_assets.py` writes the versions; `build_pages.py` and `build_urls.py` call it at their end, so the
+auto-merge rebuild keeps them. A changed file gets a new address and is fetched at once; an unchanged one stays cached.
