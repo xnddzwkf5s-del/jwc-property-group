@@ -449,7 +449,12 @@
     var params = new URLSearchParams(window.location.search);
     var type = params.get('type') || 'sale', id = params.get('id');
     if (['sale', 'rental', 'sold'].indexOf(type) === -1) type = 'sale';
-    var l = id ? JWC.findListing(type, id) : null, back = backFor(type);
+    var l = id ? JWC.findListing(type, id) : null;
+    // an old jwc.com.au listing address carries only the id (404.html): look in for sale, for lease and sold
+    if (!l && id && !params.get('type')) {
+      ['rental', 'sold'].some(function (t) { l = JWC.findListing(t, id); if (l) type = t; return !!l; });
+    }
+    var back = backFor(type);
 
     if (!l) {
       container.innerHTML = '<section class="prop-top section-paper notfound"><div class="container"><span class="eyebrow">Listing not found</span>' +

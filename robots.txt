@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xnddzwkf5s-del.github.io/jwc-property-group/sitemap.xml
+Sitemap: https://www.jwc.com.au/sitemap.xml
