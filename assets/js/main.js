@@ -72,10 +72,21 @@
     const reset = document.getElementById('filter-reset');
     const noun = filterRoot.getAttribute('data-noun') || 'property|properties';
     let active = 'all';
+    // a long list (sold results: data-page-size="24") shows that many, then "Show more"; a new search starts again from the top
+    const pageSize = parseInt(filterRoot.getAttribute('data-page-size'), 10) || 0;
+    let visible = pageSize;
+    let more = null;
+    if (pageSize) {
+      more = document.createElement('div'); more.className = 'show-more'; more.hidden = true;
+      more.innerHTML = '<button type="button" class="btn btn-outline"></button>';
+      filterRoot.parentNode.insertBefore(more, filterRoot.nextSibling);
+      more.querySelector('button').addEventListener('click', function () { visible += pageSize; apply(true); });
+    }
 
     const num = function (el) { const v = el ? parseFloat(el.value) : NaN; return isNaN(v) ? 0 : v; };
 
-    function apply() {
+    function apply(keepPage) {
+      if (keepPage !== true) visible = pageSize;
       const items = Array.from(filterRoot.querySelectorAll('[data-listing]'));
       const q = (search && search.value || '').trim().toLowerCase();
       const lo = num(priceMin), hi = num(priceMax), minBeds = num(beds), minBaths = num(baths);
@@ -93,9 +104,14 @@
         const okBaths = !minBaths || (parseInt(item.getAttribute('data-baths'), 10) || 0) >= minBaths;
         const okType = !wantType || (item.getAttribute('data-type') || '') === wantType;
         const show = okCat && okText && okPrice && okBeds && okBaths && okType;
-        item.style.display = show ? '' : 'none';
         if (show) shown++;
+        item.style.display = show && (!pageSize || shown <= visible) ? '' : 'none';
       });
+      if (more) {
+        const left = shown - visible;
+        more.hidden = left <= 0;
+        if (left > 0) more.querySelector('button').textContent = 'Show ' + Math.min(left, pageSize) + ' more (' + left + ' not shown yet)';
+      }
       if (empty) {
         const none = empty.getAttribute('data-none');
         if (none && !empty.hasAttribute('data-some')) empty.setAttribute('data-some', empty.innerHTML);

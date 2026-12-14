@@ -1142,3 +1142,27 @@ a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visib
 .person .contact a { overflow-wrap: anywhere; }
 .gallery .view-all { aspect-ratio: auto; height: auto; width: auto; }
 @media (max-width: 1180px) and (min-width: 881px) { .listing-actions a { font-size: .8125rem; padding: 13px 4px; } .listing-body { padding: 16px; } }
+
+/* ---------- Phones (14 Dec 2026): what a phone test found ---------- */
+@media (max-width: 880px) {
+  /* iPhone zooms the whole page into any field whose text is under 16px, and stays zoomed */
+  input, select, textarea, .field input, .field select, .field textarea, .search-box input, .filter-field input, .filter-field select { font-size: 16px; }
+  .field { min-width: 0; }   /* with 16px text a field must still shrink to the screen (the home search on a 320px iPhone) */
+  .field input, .field select, .field textarea { width: 100%; }
+  /* the closed menu is invisible and untouchable, but VoiceOver still read its links: now hidden for real */
+  .nav { visibility: hidden; transition: opacity .3s, visibility 0s linear .3s; }
+  .menu-open .nav { visibility: visible; transition: opacity .3s, visibility 0s; }
+  /* footer and social links: a 44px finger target */
+  .footer a, .footer-social a, .footer-brand a { display: inline-block; padding: 12px 0; }
+  /* team cards: the email breaks after the @ (render.js puts the break there), the phone number never */
+  .person .contact a[href^="mailto:"] { word-break: normal; overflow-wrap: anywhere; white-space: normal; }
+  .person .contact a[href^="tel:"] { white-space: nowrap; }
+}
+@media (max-width: 359px) {
+  /* the smallest phones: one person per row, so names, numbers and emails have room */
+  .team-grid { grid-template-columns: 1fr; }
+}
+/* "Show more" under a long list (sold results): 24 at a time instead of every card at once */
+.show-more { display: flex; justify-content: center; margin-top: 32px; }
+.show-more .btn { min-height: 48px; }
+
