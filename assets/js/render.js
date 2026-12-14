@@ -163,7 +163,7 @@
   function personHtml(p) {
     var contact = '';
     if (p.phone) contact += '<a href="tel:' + esc(p.phone) + '">' + esc(phone(p.phone)) + '</a>';
-    if (p.email) contact += '<a href="mailto:' + esc(p.email) + '">' + esc(p.email) + '</a>';
+    if (p.email) contact += '<a href="mailto:' + esc(p.email) + '">' + esc(p.email).replace('@', '@<wbr>') + '</a>';
     return '<div class="person reveal" data-person="' + esc(p.id) + '">' +
       '<div class="person-photo"><img src="' + esc(JWC.url(p.photo)) + '" alt="' + esc(p.name) + '" loading="lazy"></div>' +
       '<h3><button type="button" class="person-open" aria-haspopup="dialog">' + esc(p.name) + '</button></h3>' +
