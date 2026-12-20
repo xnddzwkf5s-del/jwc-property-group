@@ -42,9 +42,6 @@ def head(title, desc, pre, path, current='', image='assets/img/hero.jpg'):
   <meta property="og:description" content="{e(desc[:158])}">
   <meta property="og:image" content="{SITE}{image}">
   <link rel="icon" type="image/png" href="{pre}assets/img/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{pre}assets/css/styles.css">
 </head>
 <body>
@@ -311,6 +308,8 @@ def main():
     a = agents(); p = projects(); s = suburbs()
     print(f'Built {a} agent pages, {p} project pages and {len(s)} suburb pages ({", ".join(s)})')
     # every page's stylesheet and scripts get a version in their address (see stamp_assets.py)
+    import harden          # no style attributes or inline scripts in the pages (see harden.py)
+    harden.main()
     import stamp_assets
     stamp_assets.main()
 
