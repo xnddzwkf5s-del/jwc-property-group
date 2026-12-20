@@ -139,3 +139,12 @@ Forms post to Formspree (`https://formspree.io/f/xjgaeynz`) — the same endpoin
 2. Putting Cloudflare in front of GitHub Pages — the same pattern used for strayaco.com.au.
 
 Do not change DNS until the new site has been reviewed and the old site's content is fully migrated.
+
+## Security (OWASP ZAP baseline, 20 Dec 2026)
+
+The pages load nothing from another address except listing photos (cdn.idashboard.com.au), map tiles and place
+look-ups (OpenStreetMap), the office map (Google Maps, in a frame) and the forms (Formspree). Fonts are in
+`assets/fonts`, Leaflet in `assets/vendor/leaflet`. No page has a `style="…"` attribute or a script inside it:
+`tools/harden.py` turns them into classes and files (the build tools run it), so the site works under a strict
+Content-Security-Policy sent by the web server. If you edit a page by hand and add a style attribute, run
+`python3 tools/harden.py && python3 tools/stamp_assets.py` before committing.

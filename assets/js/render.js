@@ -1,7 +1,7 @@
 /* JWC Property Group — render functions.
  * Reads window.JWC (see data.js) and builds the listing cards, team, testimonials,
  * FAQs and the property detail page. Vanilla JS, no dependencies.
- * Leaflet is loaded from its CDN only on the detail page, only when a map is drawn.
+ * Leaflet (assets/vendor/leaflet, 1.9.4) is loaded only on the detail page, only when a map is drawn.
  */
 (function () {
   'use strict';
@@ -417,12 +417,10 @@
     if (leafletPromise) return leafletPromise;
     leafletPromise = new Promise(function (resolve, reject) {
       var css = document.createElement('link');
-      css.rel = 'stylesheet'; css.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
-      css.integrity = 'sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY='; css.crossOrigin = '';
+      css.rel = 'stylesheet'; css.href = JWC.url('assets/vendor/leaflet/leaflet.css');   // Leaflet 1.9.4, served from this site
       document.head.appendChild(css);
       var js = document.createElement('script');
-      js.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-      js.integrity = 'sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo='; js.crossOrigin = '';
+      js.src = JWC.url('assets/vendor/leaflet/leaflet.js');
       js.onload = function () { resolve(window.L); };
       js.onerror = function () { reject(new Error('Leaflet could not be loaded')); };
       document.head.appendChild(js);
@@ -538,6 +536,7 @@
 
     // enquiry form: same endpoint and the same fields as contact.html
     var form = '<form class="form-card" action="' + FORM + '" method="POST" data-thanks="Thank you. Your enquiry is with ' + esc(names) + ', who will be in touch shortly.">' +
+      '<input type="text" name="_gotcha" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">' +
       '<p class="hp" aria-hidden="true"><label>Leave this field empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>' +
       '<input type="hidden" name="_subject" value="JWC website — ' + (sold ? 'sold property' : sale ? 'sale' : 'rental') + ' enquiry: ' + esc(l.fullAddress || l.address) + '">' +
       '<input type="hidden" name="property" value="' + esc(l.fullAddress || l.address) + '">' +
@@ -548,7 +547,7 @@
       '<div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>' +
       '<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>' +
       '<div class="field full"><label for="message">Message</label><textarea id="message" name="message" rows="4" required>' + esc(message) + '</textarea></div>' +
-      '</div><button class="btn btn-brass btn-block" type="submit" style="margin-top:18px">Send enquiry</button>' + agents + '</form>';
+      '</div><button class="btn btn-brass btn-block is-4a909e" type="submit">Send enquiry</button>' + agents + '</form>';
 
     var suburbCta = sold ? 'Own something similar in ' + esc(l.suburb) + '?' : sale ? 'Own a home in ' + esc(l.suburb) + '?' : 'Own a rental in ' + esc(l.suburb) + '?';
     var ctaHead = sold ? 'The buyers who missed this one are still looking' : sale ? 'Buyers for this property may be buyers for yours' : 'Renters for this property may be renters for yours';

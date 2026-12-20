@@ -142,12 +142,14 @@
     });
 
     // sold.html?suburb=South%20Yarra (from the suburb pages) starts with that search
-    const want = params.get('suburb') || params.get('q');
-    if (want && search) search.value = want;
+    // (values from the address are checked first: a place name of letters, spaces, hyphens and apostrophes, and
+    // whole numbers for bedrooms and price; anything else is ignored — security scan, 20 Dec 2026)
+    const want = (params.get('suburb') || params.get('q') || '').trim();
+    if (want && search && /^[A-Za-z0-9][A-Za-z0-9' .,-]{0,59}$/.test(want)) search.value = want;
     // buy.html?q=Kew&beds=2&max=1000000 (from the search panel on the home page)
     const wantBeds = params.get('beds'), wantMax = params.get('max');
-    if (wantBeds && beds) beds.value = wantBeds;
-    if (wantMax && priceMax && parseFloat(wantMax) > 0) priceMax.value = wantMax;
+    if (wantBeds && beds && /^[0-9]{1,2}$/.test(wantBeds)) beds.value = wantBeds;
+    if (wantMax && priceMax && /^[0-9]{1,9}$/.test(wantMax) && parseFloat(wantMax) > 0) priceMax.value = wantMax;
 
     document.addEventListener('jwc:rendered', function (ev) { if (ev.detail && ev.detail.container === filterRoot) apply(); });
     apply();
@@ -188,7 +190,7 @@
 
   // Prefill contact message from ?property=
   const msg = document.getElementById('message');
-  const property = params.get('property');
+  const property = (params.get('property') || '').slice(0, 200);
   if (msg && property && !msg.value) {
     msg.value = 'I would like more information about ' + property + '.';
   }
